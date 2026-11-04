@@ -6,7 +6,7 @@ Security matters for lennyobez.com. The site handles contact forms, session mana
 
 ## Supported versions
 
-This project is currently in pre-release development. Security fixes are provided for the `main` branch (latest commit). Once the site reaches general availability, we'll publish a more detailed support matrix.
+Only the live site and the latest commit of `main` are supported: fixes ship as a new release, never as a patch to an older one.
 
 ## Reporting a vulnerability
 

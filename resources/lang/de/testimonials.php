@@ -1,0 +1,42 @@
+<?php
+
+declare(strict_types=1);
+
+// Client testimonials (faithful FR source -> EN/NL/DE). Authors/roles in App\Support\Testimonials.
+return [
+    'heading' => 'Was andere sagen',
+    'rating_score' => '4,3 / 5',
+    'rating_aria' => 'Bewertet 4,3 von 5, 3 Bewertungen auf Pages d\'Or, externer Link',
+    'rating_google_score' => '4,8 / 5',
+    'rating_google_word' => 'Bewertungen auf Google',
+    'rating_word' => 'Bewertungen auf Pages d\'Or',
+    'rating_google_aria' => '4,8 / 5, 17 Bewertungen auf Google, externer Link',
+    't_gallez' => 'Ich hatte die Gelegenheit, mit Lenny Obez bei der Entwicklung mehrerer Websites zusammenzuarbeiten, als er Webmaster bei YnnovaSport war. Wir waren sehr zufrieden mit seiner Arbeit und den Ergebnissen dieser Zusammenarbeit. Wir schätzten seine Reaktionsfähigkeit und sein gutes Verständnis für die Webumgebung und das Brand Marketing. Ich empfehle ihn daher bei seiner Suche nach einer neuen Stelle.',
+    't_grignard' => 'Lenny ist ohne Zweifel ein Must-Have in einem Team. Lächelnd, dynamisch und lustig, mit seinem eigenwilligen Stil wird er einen positiven Einfluss auf dein Business haben. Indem er sich in die Webentwicklung mit enger Zusammenarbeit mit anderen Abteilungen einbrachte, bewies Lenny Teamgeist und eine besonders schätzbare Kreativität. Als Inhaber zahlreicher Zusatzkompetenzen ist er ein echtes Universaltalent in digitalen Belangen. Social Media hat keine Geheimnisse für ihn und er produziert selbst Videoinhalte, die Zukunft der Kommunikation.',
+    't_lefebvre' => 'Lenny neigt zur Effizienz und Kreativität, während er die Briefings und die Identität seiner Kunden respektiert. Ich empfehle sehr seine Fähigkeiten als Webmaster und sein persönliches Engagement in seiner Mission.',
+    't_rousselle' => 'Sehr glücklich über diese Zusammenarbeit mit Herrn Lenny Obez. Großartige Arbeit!',
+    't_didot' => 'In meinem letzten Studienjahr absolvierte ich mein Praktikum bei YnnovaSport.be. Ich wurde zu einem Vorstellungsgespräch mit dem Arbeitgeber in Begleitung von Lenny empfangen, der mich über die Werkzeuge und Arbeitsmethoden für meine Position als Grafikdesigner informierte. Während meines gesamten Praktikums hat Lenny meine Arbeiten beaufsichtigt, meine Fehler korrigiert und erklärt und mir Tipps gegeben, wie ich effizienter arbeiten kann, bevor er mir einige Verantwortungen übertrug, die mir Unabhängigkeit ermöglichten. Er sorgte auch dafür, dass ich professionell dachte und mich nicht von Gefühlen bei Konflikten überwältigen ließ. Ich danke Lenny sehr dafür, dass er mich ausgebildet und meine Fähigkeiten bestätigt hat.',
+    't_tricot' => 'Kompetent, gewissenhaft, kreativ: Das sind drei Wörter, die Lenny in seiner Arbeit repräsentieren.',
+    't_gooris' => 'Lenny ist der Ursprung der visuellen Identität des Bieres La THArée. Talentierte und äußerst vielversprechende junge Person! Professionell und gewissenhaft, ich empfehle Lenny für die echten Kompetenzen, die er unter Beweis stellt.',
+    't_libert' => 'Lenny hat kreative und grafische Arbeiten für das Projekt Visit Ardenne durchgeführt. Diese Arbeit wurde schnell und präzise ausgeführt. Es ging darum, Instrumente für Tourismusprofessionals zu schaffen. Neben der Grafik bewies Lenny auch Verständnis für die Herausforderungen und Erwartungen unseres Projekts!',
+    't_vandeneede' => 'Lenny hat sich meinem professionellen Logo-Design angenommen. Ich habe ihn mit zwei Entwürfen kontaktiert, die ich anlässlich einer Silvesterfeier schnell skizziert hatte. Lenny nahm sich Zeit, mir zuzuhören und kümmerte sich um die Ausarbeitung dieses Logos, wobei er meine Wünsche berücksichtigte und seine persönliche und professionelle Note hinzufügte; das Ergebnis ist beeindruckend, alles, was ich mir wünschte, findet sich darin. Viele Menschen haben mich zum Thema meines Logos beglückwünscht, und das verdanke ich ihm. Dank Lenny hat POM SUPPORT eine visuelle Identität gefunden, und dieses Logo hat mir geholfen, in bestimmten Fachkreisen bekannt zu werden. Ich empfehle seine Fähigkeiten herzlich.',
+    't_morleghem' => 'Für einen Werbefilm suchten wir einen Ort, um unsere Szenen zu drehen. Lenny wurde uns per Mundpropaganda empfohlen; wir engagierten ihn, um eine Lokalbegehung durchzuführen. Zusätzlich zu dem relevanten Ort für unser Projekt hat er uns das gesamte Gelände geführt und uns zu bestimmten Aufnahmen beraten; darüber hinaus sorgte er dafür, dass kein Mitarbeiter die Aufnahmen störte, was weit über das hinausging, worum wir ihn gebeten hatten. Er zeigte zu keinem Moment einen Mangel an Motivation für den Erfolg unseres Projekts. Ich danke ihm auch dafür, dass er uns einen kompatiblen Akku für unsere Drohne lieh, der uns zusätzliches Rohmaterial ermöglichte.',
+    't_guiot' => 'Angenehm, einen Profi zu beauftragen, der sofort die Vision dessen hat, was seine Kunden suchen. Bei der Entwicklung musste ich nur eine grobe Richtung vorgeben, und das Ergebnis war sofort da, mit Funktionen, die ich nicht einmal erhofft hatte. Bei der Fotografie fühlte ich mich sofort wohl bei jemandem mit einem hoch entwickelten Sinn für Details, der sein Modell gekonnt führt, um die schönsten Bilder zu bekommen. Ich bin ebenso stolz, meine wunderschönen Fotos zu zeigen wie meine brandneue Website für meine selbstständige Tätigkeit.',
+    't_sawalda' => 'Ich hatte die Gelegenheit, mehrere Shootings mit ihm zu machen, und habe sehr gute Erinnerungen daran. Er ist professionell, aufmerksam und nimmt einem schnell die Anspannung, was für natürliche, hochwertige Fotos sorgt. Sein kreativer Blick und sein Sinn fürs Detail machen wirklich den Unterschied. Ich empfehle ihn allen, die einen seriösen, leidenschaftlichen Fotografen suchen.',
+    't_schmitz' => 'Tolle Fotos und eine große Freundlichkeit. Danke, dass du mich einen Vormittag lang aus meiner Komfortzone geholt hast, etwas, das ich noch nie gemacht hatte.',
+    't_deghislage' => 'Ich habe mehrmals mit Lenny gearbeitet. Unglaubliche Fotos, immer top, nie enttäuscht. Ich empfehle ihn aufrichtig.',
+    't_wilmet' => 'Ich empfehle qualitativ hochwertige und sehr professionelle Arbeit.',
+    't_pascolo' => 'Wirklich professionell und herzlich. Er ist mühelos mit meinem recht lebhaften Sohn umgegangen. Nochmals vielen Dank.',
+    't_andries' => 'Nochmals danke für diese großartige Arbeit. Ich werde nicht zögern, wieder auf dich zurückzukommen und dich weiterzuempfehlen.',
+    't_colpin' => 'Lenny hat mich in die Fotografie eingeführt und mir die Grundlagen beigebracht, und vieles mehr. Wenn man keine Ahnung hat, ist er ein echter Pädagoge: Er hilft dir, wunderschöne Aufnahmen aller Art zu machen. Sehr zu empfehlen.',
+    't_pierre' => 'Was für ein Talent. Danke für die wunderschönen Fotos.',
+    't_samson' => 'Nach mehreren Zusammenarbeiten mit Lenny an Foto-, Video-, Web- und Erkundungsprojekten kann ich nur die bemerkenswerte Arbeit feststellen. Echter technischer Anspruch, vollständiger Respekt für das Motiv und den Ort. Ich empfehle ihn ohne zu zögern.',
+    't_rossoux' => 'Sehr seriöse Arbeit, top Qualität, sympathisch, ein super professionelles Shooting.',
+    't_vanransbeeck' => 'Lenny ist sehr erfahren, professionell und effizient in seiner Arbeit. Ich empfehle ihn wärmstens.',
+    'kicker' => 'Referenzen',
+    'page_lead' => 'Ein Jahrzehnt Arbeit hinterlässt Spuren. Das haben Kunden, Vorgesetzte und Mitarbeiter geschrieben, unverändert.',
+    'see_all' => 'Alle Referenzen ansehen',
+    'cta_heading' => 'Lust, die nächste Referenz zu sein?',
+    'cta_text' => 'Erzählen Sie mir von Ihrem Projekt, und wir schaffen etwas, worüber man spricht.',
+    'cta_button' => 'Ein Gespräch beginnen',
+];

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Lenny Obez">
+  <defs>
+    <linearGradient id="lo-combined" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0039CB"></stop>
+      <stop offset="0.5" stop-color="#D4A843"></stop>
+      <stop offset="1" stop-color="#2D8F47"></stop>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#0D0D1A"></rect>
+  <g transform="translate(256 256) scale(15) translate(-16.25 -15.5)">
+    <path fill="url(#lo-combined)" fill-rule="evenodd" d="M12.5 15.5A6.5 6.5 0 1 1 25.5 15.5A6.5 6.5 0 1 1 12.5 15.5Z M15.7 15.5A3.3 3.3 0 1 1 22.3 15.5A3.3 3.3 0 1 1 15.7 15.5Z"></path>
+    <path fill="#E2E8F0" d="M7 9H10.5V18.5H15V22H7Z"></path>
+  </g>
+</svg>

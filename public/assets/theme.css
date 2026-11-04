@@ -1,0 +1,667 @@
+@charset "UTF-8";
+
+/* ------------------------------------------------------------------------
+   Canonical breakpoint grid, resolved at build time by postcss-custom-media (build-css.mjs),
+   so browsers only get standard media queries. Each step has a -down / -up pair (N / N+1 px).
+   Off-grid on purpose: 360, 400, 420, 36rem, 600, 860, 980, 1023/1024 (desktop nav), 1100, 1499.
+   ------------------------------------------------------------------------ */
+@custom-media --bp-xs-down (max-width: 480px); /* small phones: stacked cards, minimal padding */
+@custom-media --bp-xs-up (min-width: 481px);
+@custom-media --bp-sm-down (max-width: 540px); /* large phones */
+@custom-media --bp-sm-up (min-width: 541px);
+@custom-media --bp-md-down (max-width: 640px); /* mobile / phablet boundary */
+@custom-media --bp-md-up (min-width: 641px);
+@custom-media --bp-ml-down (max-width: 700px); /* phablets */
+@custom-media --bp-ml-up (min-width: 701px);
+@custom-media --bp-lg-down (max-width: 767px); /* portrait tablet boundary */
+@custom-media --bp-lg-up (min-width: 768px);
+@custom-media --bp-xl-down (max-width: 900px); /* landscape tablet / single column */
+@custom-media --bp-xl-up (min-width: 901px);
+
+:root {
+  /* Tell the UA which scheme its widgets use, or select popups, autofill and pickers stay
+     light on the dark default. The theme is a server-side cookie choice, never the OS
+     preference; the [data-theme='light'] block flips it below. */
+  color-scheme: dark;
+  --color-dev: #0039cb;
+  /* Light shade at 5.6:1 on --color-surface, enough for 14px text. Shades may be
+     tuned; the brand reference --color-dev #0039cb may not. */
+  --color-dev-light: #6f8fee;
+  --color-dev-dark: #002a99;
+  --color-dev-faint: rgba(0, 57, 203, 0.08);
+  --color-dev-glow: rgba(0, 57, 203, 0.15);
+
+  --color-photo: #d4a843;
+  --color-photo-light: #e8c872;
+  --color-photo-dark: #b8922e;
+  --color-photo-faint: rgba(212, 168, 67, 0.08);
+  --color-photo-glow: rgba(212, 168, 67, 0.12);
+
+  --color-explore: #2d8f47;
+  --color-explore-light: #4caf50;
+  --color-explore-dark: #1e6b33;
+  --color-explore-faint: rgba(45, 143, 71, 0.08);
+  --color-explore-glow: rgba(45, 143, 71, 0.12);
+
+  --accent: var(--color-dev);
+  --accent-light: var(--color-dev-light);
+  --accent-dark: var(--color-dev-dark);
+  --accent-faint: var(--color-dev-faint);
+  --accent-glow: var(--color-dev-glow);
+  /* Filled-accent surfaces (section bar, primary button) carry --on-accent text, so
+     --accent-fill must stay dark enough for WCAG AA. It is redeclared in each
+     [data-section] block so var(--accent) resolves to the section's own accent. */
+  --accent-fill: var(--accent);
+  --accent-fill-hover: var(--accent-dark);
+  --on-accent: #ffffff;
+
+  --color-bg: #0d0d1a;
+  --color-bg-alt: #1a1a2e;
+  --color-surface: #1a1a2e;
+  --color-surface-raised: #242440;
+  --color-border: #334155;
+  --color-border-subtle: #1e293b;
+  --color-text: #e2e8f0;
+  --color-text-secondary: #94a3b8;
+  --color-text-tertiary: #828ea0; /* AA: 5.81:1 on bg, 5.14:1 on surface */
+  --color-text-inverse: #0d0d1a;
+  --color-link: var(--accent-light);
+  --color-link-hover: var(--accent);
+
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #3b82f6;
+
+  --color-gallery-bg: #000000;
+  --color-lightbox-bg: rgba(0, 0, 0, 0.96);
+
+  /* The '* Fallback' families are the metrics-compensated local fallbacks
+     declared in fonts.css (size-adjust/ascent-override): they only reduce the
+     swap CLS if they sit in these stacks, right after the webfont. */
+  --font-body: 'Red Hat Text', 'Red Hat Text Fallback', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Montserrat', 'Montserrat Fallback', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'JetBrains Mono Fallback', ui-monospace, 'Cascadia Code', monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+  --text-7xl: 4.5rem;
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.3;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.75;
+
+  --tracking-tight: -0.025em;
+  --tracking-display: 0;
+  --tracking-normal: 0;
+  --tracking-wide: 0.025em;
+  --tracking-wider: 0.05em;
+  --tracking-widest: 0.1em;
+
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-black: 900;
+
+  /* Spacing scale, Tailwind convention: --space-N = N × 0.25rem, strictly
+     monotone. Never add a --space-N whose value is not N × 0.25rem. */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-11: 2.75rem;
+  --space-12: 3rem;
+  --space-14: 3.5rem;
+  --space-16: 4rem;
+  --space-18: 4.5rem;
+  --space-20: 5rem;
+  --space-22: 5.5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  --max-w-prose: 72ch;
+  --max-w-content: 83rem;
+  --max-w-wide: 90rem;
+  --max-w-full: 120rem;
+  --gutter: clamp(var(--space-4), 5vw, var(--space-16));
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.6);
+
+  --ease-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 125ms;
+  --duration-normal: 250ms;
+  --duration-slow: 375ms;
+
+  --z-base: 0;
+  --z-above: 10;
+  --z-nav: 100;
+  --z-mega-menu: 200;
+  --z-overlay: 300;
+  --z-lightbox: 400;
+  --z-modal: 500;
+  --z-toast: 600;
+  --z-cookie: 700;
+
+  --section-bar-h: 36px;
+  --nav-h: 64px;
+  --header-h: calc(var(--section-bar-h) + var(--nav-h));
+}
+
+[data-section='development'] {
+  --accent: var(--color-dev);
+  --accent-light: var(--color-dev-light);
+  --accent-dark: var(--color-dev-dark);
+  --accent-faint: var(--color-dev-faint);
+  --accent-glow: var(--color-dev-glow);
+  --accent-fill: var(--accent); /* dev blue carries white text (≈8.6:1) */
+  --accent-fill-hover: var(--accent-dark);
+  --on-accent: #ffffff; /* dev blue is dark → white text passes contrast; set explicitly so the entry-page hover swap does not inherit neutral's dark on-accent */
+}
+
+[data-section='photography'] {
+  --accent: var(--color-photo);
+  --accent-light: var(--color-photo-light);
+  --accent-dark: var(--color-photo-dark);
+  --accent-faint: var(--color-photo-faint);
+  --accent-glow: var(--color-photo-glow);
+  --accent-fill: var(--accent); /* gold fill carries near-black text (≈7.5:1) */
+  --accent-fill-hover: var(--accent-dark);
+  --on-accent: #1a1a2e; /* gold accent fails white-text contrast → near-black on it */
+}
+
+[data-section='explore'] {
+  --accent: var(--color-explore);
+  --accent-light: var(--color-explore-light);
+  --accent-dark: var(--color-explore-dark);
+  --accent-faint: var(--color-explore-faint);
+  --accent-glow: var(--color-explore-glow);
+  /* The mid-green --accent (#2d8f47) is too light for white text on small UI
+     (≈4.1:1). Filled surfaces use the darker green so white passes (≈6.5:1);
+     --accent itself stays the brighter green for text/icons on the dark page. */
+  --accent-fill: var(--color-explore-dark);
+  --accent-fill-hover: #15532a;
+  --on-accent: #ffffff; /* brand choice: dark accents (dev blue, explore green) carry white text; only the amber photography accent keeps dark text */
+}
+
+[data-section='neutral'] {
+  --accent: #94a3b8;
+  --accent-light: #cbd5e1;
+  --accent-dark: #64748b;
+  --accent-faint: rgba(148, 163, 184, 0.1);
+  --accent-glow: rgba(148, 163, 184, 0.12);
+  /* The slate --accent (#94a3b8) carries neither white (2.56:1) nor dark text well, so
+     filled surfaces use a dark charcoal slate (white ≈9.7:1); --accent stays slate-400
+     for text/icons on the dark page (≈5.9:1). */
+  --accent-fill: #334155; /* slate-700 */
+  --accent-fill-hover: #1e293b; /* slate-800 */
+  --on-accent: #ffffff;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --color-bg: #ffffff;
+  --color-bg-alt: #eef1f6;
+  --color-surface: #e9edf4;
+  --color-surface-raised: #ffffff;
+  --color-border: #8a93a3;
+  --color-border-subtle: #c3ccd9;
+  --color-text: #1a1a2e;
+  --color-text-secondary: #565f6e;
+
+  --color-text-tertiary: #626a79; /* AA: 5.44:1 on white, 4.64:1 on surface */
+  --color-text-inverse: #ffffff;
+  /* Links use the DARK accent on light surfaces (AA 1.4.3): dev 10.0:1, explore 5.6:1.
+     The mid accents fall short there, and the photo gold-dark (#b8922e) only reaches
+     2.5:1, so the photography world gets its own bronze below. */
+  --color-link: var(--accent-dark);
+  --color-link-hover: var(--color-text);
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.12);
+}
+
+/* Photography links in light theme (and every token derived from --color-link) drop to
+   this bronze: 5.2:1 on --color-surface, 6.1:1 on white. Both selector forms because
+   <html> and .page each carry the section attribute (world transitions swap the .page one). */
+[data-theme='light'][data-section='photography'],
+[data-theme='light'] [data-section='photography'] {
+  --color-link: #7a5f10;
+}
+
+/* Neutral pages in light theme: slate-500 (#64748b) only reaches 4.05:1 on
+   --color-surface, so links drop to slate-600 (6.5:1 surface, 7.6:1 white). */
+[data-theme='light'][data-section='neutral'],
+[data-theme='light'] [data-section='neutral'] {
+  --color-link: #475569;
+}
+
+/* Success green as TEXT (live-status chips): #22c55e is 2.1:1 on the light
+   surfaces; green-800 holds 6.4:1 there and stays green in spirit. Dot fills
+   keep enough presence at this depth too. */
+[data-theme='light'] {
+  --color-success: #166534;
+}
+
+[data-section='photography'] .gallery,
+[data-section='photography'] .lightbox {
+  --color-bg: #000000;
+  --color-surface: #0a0a0a;
+  --color-text: #e2e8f0;
+  --color-text-secondary: #94a3b8;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  hanging-punctuation: first last;
+  scroll-behavior: smooth;
+  /* keep a keyboard-focused / anchored target clear of the sticky header (WCAG 2.4.11/2.4.12) */
+  scroll-padding-block-start: calc(var(--header-h, 4.5rem) + var(--space-4));
+  /* Themed scrollbar: Firefox & Chrome 121+. Subtle, adapts to dark/light via tokens. */
+  scrollbar-color: color-mix(in oklab, var(--color-text) 45%, transparent) transparent;
+  scrollbar-width: thin;
+  -webkit-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* Themed scrollbar: WebKit/Blink fallback (older Safari/Chrome). Padded thumb, accent on hover. */
+::-webkit-scrollbar {
+  height: 12px;
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-clip: padding-box;
+  background-color: color-mix(in oklab, var(--color-text) 45%, transparent);
+  border: 3px solid var(--color-bg);
+  border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--accent, #0039cb);
+}
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    /* !important so the reset wins over class-level `animation:` shorthands
+       (e.g. spinners, skeleton shimmer, lightbox in) which otherwise keep
+       running under reduced-motion despite the universal rule. */
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: var(--leading-normal);
+  min-block-size: 100dvh;
+  text-rendering: optimizeLegibility;
+
+  transition:
+    background-color var(--duration-slow) var(--ease-out),
+    color var(--duration-slow) var(--ease-out);
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  block-size: auto;
+  display: block;
+  max-inline-size: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  color: inherit;
+  font: inherit;
+  /* Never a tiny 26px control next to the 48px text inputs; also clears the
+     WCAG 2.2 AAA 44px target size (2.5.5) on touch. */
+  min-block-size: 44px;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+a {
+  color: var(--color-link);
+  text-decoration: none;
+  transition: color var(--duration-fast) var(--ease-out);
+}
+
+a:hover {
+  color: var(--color-link-hover);
+}
+
+:where(a, button, input, select, textarea, [tabindex], summary):focus-visible {
+  /* ring colour = --color-link: identical to --accent-light in dark, and it
+     keeps >= 3:1 against the light surfaces (1.4.11) where the mid accents
+     wash out (photo gold 1.6:1 on white) */
+  border-radius: var(--radius-sm);
+  box-shadow: 0 0 0 4px color-mix(in oklab, var(--accent) 45%, transparent);
+  outline: 2px solid var(--color-link);
+  outline-offset: 2px;
+}
+
+.gallery-page :focus-visible,
+.lightbox :focus-visible {
+  box-shadow: 0 0 0 4px var(--accent);
+  outline-color: #fff;
+}
+
+html {
+  scroll-padding-block-start: calc(var(--nav-h, 64px) + var(--section-bar-h, 36px) + 8px);
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-tight);
+  line-height: var(--leading-tight);
+  text-wrap: balance;
+}
+
+p {
+  max-inline-size: var(--max-w-prose);
+  text-wrap: pretty;
+}
+
+blockquote {
+  border-inline-start: 3px solid var(--accent);
+  color: var(--color-text-secondary);
+  font-style: italic;
+  padding-inline-start: var(--space-4);
+}
+
+code,
+pre {
+  font-family: var(--font-mono);
+}
+
+code {
+  background: var(--color-surface);
+  border-radius: var(--radius-sm);
+  color: var(--color-link);
+  font-size: 0.9em;
+  padding: 0.15em 0.35em;
+}
+
+pre {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  line-height: var(--leading-relaxed);
+  overflow-x: auto;
+  padding: var(--space-4);
+  tab-size: 4;
+}
+
+pre code {
+  background: none;
+  border-radius: 0;
+  color: var(--color-text);
+  font-size: var(--text-sm);
+  padding: 0;
+}
+
+hr {
+  border: none;
+  border-block-start: 1px solid var(--color-border);
+  margin-block: var(--space-12);
+}
+
+table {
+  border-collapse: collapse;
+  inline-size: 100%;
+}
+
+th,
+td {
+  border-block-end: 1px solid var(--color-border);
+  padding: var(--space-3) var(--space-4);
+  text-align: start;
+}
+
+th {
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--on-accent, #ffffff);
+}
+
+/* abbreviations get a discreet dotted underline (the title expansion is wired by
+   screens.js for the first occurrence of each acronym, WCAG 3.1.4). */
+abbr[title] {
+  cursor: help;
+  text-decoration: underline dotted;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.page-wrapper {
+  min-block-size: 100dvh;
+  position: relative;
+}
+
+.page-wrapper::before {
+  background: radial-gradient(ellipse 80% 50% at 50% 0%, var(--accent-glow), transparent);
+  block-size: 40vh;
+  content: '';
+  inline-size: 100%;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  pointer-events: none;
+  position: fixed;
+  transition: background var(--duration-slow) var(--ease-out);
+  z-index: -1;
+}
+
+[data-theme='light'] .page-wrapper::before {
+  block-size: 30vh;
+  opacity: 0.5;
+}
+
+.prose {
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  max-inline-size: var(--max-w-prose);
+}
+
+.prose > * + * {
+  margin-block-start: var(--space-4);
+}
+
+.prose h2 {
+  border-block-end: 1px solid var(--color-border-subtle);
+  font-size: var(--text-2xl);
+  margin-block-end: var(--space-4);
+  margin-block-start: var(--space-12);
+  padding-block-end: var(--space-2);
+}
+
+.prose h3 {
+  font-size: var(--text-xl);
+  margin-block-end: var(--space-3);
+  margin-block-start: var(--space-8);
+}
+
+.prose h4 {
+  font-size: var(--text-lg);
+  margin-block-start: var(--space-6);
+}
+
+.prose ul,
+.prose ol {
+  padding-inline-start: var(--space-6);
+}
+
+.prose ul {
+  list-style: disc;
+}
+
+.prose ol {
+  list-style: decimal;
+}
+
+.prose li + li {
+  margin-block-start: var(--space-2);
+}
+
+.prose a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.prose img {
+  border-radius: var(--radius-md);
+  margin-block: var(--space-6);
+}
+
+.prose figure {
+  margin-block: var(--space-8);
+}
+
+.prose figcaption {
+  color: var(--color-text-tertiary);
+  font-size: var(--text-sm);
+  margin-block-start: var(--space-2);
+  text-align: center;
+}
+
+.prose blockquote {
+  margin-block: var(--space-6);
+}
+
+.prose pre {
+  margin-block: var(--space-6);
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  animation: reveal-up var(--duration-slow) var(--ease-out) forwards;
+  opacity: 0;
+}
+
+.reveal--d1 {
+  animation-delay: 100ms;
+}
+.reveal--d2 {
+  animation-delay: 200ms;
+}
+.reveal--d3 {
+  animation-delay: 300ms;
+}
+.reveal--d4 {
+  animation-delay: 400ms;
+}
+.reveal--d5 {
+  animation-delay: 500ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+/* Higher contrast on request (OS "increase contrast"): muted text and borders move toward the
+   primary tokens. The theme is a cookie choice, not prefers-color-scheme, so the dark :root and
+   [data-theme='light'] are each re-metered. Complements the forced-colors block in screens.css. */
+@media (prefers-contrast: more) {
+  :root {
+    --color-border: #475569;
+    --color-border-subtle: #334155;
+    --color-text-secondary: #cbd5e1;
+    --color-text-tertiary: #aeb9c8;
+  }
+  [data-theme='light'] {
+    --color-border: #5b6472;
+    --color-border-subtle: #99a2b0;
+    --color-text-secondary: #333a45;
+    --color-text-tertiary: #3d4451;
+  }
+}

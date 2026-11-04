@@ -1,0 +1,57 @@
+<?php
+
+namespace Psr\Http\Message;
+
+// Visitor-controlled request data, declared as taint sources so Psalm's taint analysis follows it to every sink.
+interface ServerRequestInterface extends RequestInterface
+{
+    /** @psalm-taint-source input */
+    public function getParsedBody();
+
+    /**
+     * @psalm-taint-source input
+     * @return array
+     */
+    public function getQueryParams(): array;
+
+    /**
+     * @psalm-taint-source input
+     * @return array
+     */
+    public function getCookieParams(): array;
+
+    /**
+     * @psalm-taint-source input
+     * @return mixed
+     */
+    public function getAttribute(string $name, $default = null);
+
+    /**
+     * Holds the request headers (HTTP_*), which the visitor controls.
+     *
+     * @psalm-taint-source input
+     * @return array
+     */
+    public function getServerParams(): array;
+}
+
+interface UriInterface
+{
+    /** @psalm-taint-source input */
+    public function getPath(): string;
+
+    /** @psalm-taint-source input */
+    public function getQuery(): string;
+}
+
+interface MessageInterface
+{
+    /**
+     * @psalm-taint-source input
+     * @return string[]
+     */
+    public function getHeader(string $name): array;
+
+    /** @psalm-taint-source input */
+    public function getHeaderLine(string $name): string;
+}

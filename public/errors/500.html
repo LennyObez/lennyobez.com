@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>500 - Something went wrong | Lenny Obez</title>
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color: #0D0D1A;
+            color: #E0E0E8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 2rem;
+            text-align: center;
+        }
+        .container { max-width: 520px; }
+        .error-code {
+            font-size: 5rem;
+            font-weight: 800;
+            color: #0039CB;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.04em;
+        }
+        h1 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: #FFFFFF;
+            margin-bottom: 1rem;
+        }
+        p {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: #A0A0B8;
+            margin-bottom: 1.5rem;
+        }
+        a {
+            color: #0039CB;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+        a:hover, a:focus { color: #4D7AFF; }
+        .home-link {
+            display: inline-block;
+            margin-top: 0.5rem;
+            padding: 0.65rem 1.75rem;
+            border: 1px solid #0039CB;
+            border-radius: 4px;
+            color: #FFFFFF;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+        .home-link:hover, .home-link:focus {
+            background-color: #0039CB;
+            color: #FFFFFF;
+        }
+        .divider {
+            width: 48px;
+            height: 2px;
+            background-color: #1A1A2E;
+            margin: 2rem auto;
+        }
+        .contact {
+            font-size: 0.85rem;
+            color: #6B6B80;
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <div class="error-code">500</div>
+        <h1>Something went wrong</h1>
+        <p>
+            We're sorry &mdash; an unexpected error occurred on our end.
+            The issue has been noted, and we're working to resolve it.
+            Please try again in a moment.
+        </p>
+        <a href="/" class="home-link">Back to home</a>
+        <div class="divider"></div>
+        <p class="contact">
+            If the problem persists, reach out at
+            <a href="mailto:contact@lennyobez.com">contact@lennyobez.com</a>
+        </p>
+    </main>
+</body>
+</html>

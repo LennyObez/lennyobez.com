@@ -1,0 +1,49 @@
+# robots.txt - lennyobez.com: discoverability is the goal, so every well-behaved crawler is welcome,
+# AI answer engines and training bots included (presence in models helps a personal brand).
+# To opt out of training, set the five training-crawler blocks below to "Disallow: /".
+
+User-agent: *
+Allow: /
+
+# --- AI answer / search engines (surface + cite content) ---
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# --- AI training crawlers (also welcomed) ---
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# Aggressive scraper with a poor reputation: blocked.
+User-agent: Bytespider
+Disallow: /
+
+Sitemap: https://lennyobez.com/sitemap.xml
+# Curated guide for AI answer engines (emerging convention)
+# LLM: https://lennyobez.com/llms.txt

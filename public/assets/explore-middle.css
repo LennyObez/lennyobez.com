@@ -1,0 +1,323 @@
+@charset "UTF-8";
+/* ============================================================
+   PRECISION NOIR · Explore hub, missing-middle bands
+   1) field log telemetry  2) latest field notes  3) locations teaser
+   Green accent via [data-section="explore"]. Instrument-panel voice.
+   ============================================================ */
+
+/* ---------- section rhythm ---------- */
+.fieldlog + .section { padding-block-start: clamp(56px, 7vw, 96px); }
+.sec--loct { padding-block-start: clamp(48px, 6vw, 80px); }
+
+/* ---------- 1 · field log ---------- */
+.fieldlog {
+  border-block: 1px solid var(--color-border-subtle);
+  background: color-mix(in oklab, var(--color-surface) 40%, transparent);
+  padding-block: clamp(36px, 5vw, var(--space-14));
+}
+.flog__head {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-block-end: clamp(var(--space-6), 3vw, 36px);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.14em;
+  color: var(--color-text-tertiary);
+}
+.flog__head b { font-weight: 500; color: var(--color-text-secondary); }
+.flog__head::after {
+  content: "";
+  order: 1;
+  flex: 1;
+  block-size: 1px;
+  background: linear-gradient(90deg, var(--accent) 0 40px, var(--color-border-subtle) 40px);
+}
+.flog__since { flex: none; order: 2; }
+
+.flog__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+.flog__cell {
+  display: grid;
+  gap: var(--space-2);
+  align-content: start;
+  padding-inline: clamp(var(--space-4), 2vw, 28px);
+}
+.flog__cell:first-child { padding-inline-start: 0; }
+.flog__cell + .flog__cell { border-inline-start: 1px solid var(--color-border-subtle); }
+
+.flog__k {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-text-tertiary);
+}
+.flog__v {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: clamp(26px, 2.6vw, 34px);
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--color-text);
+  font-variant-numeric: tabular-nums;
+}
+.flog__v small {
+  font-size: 0.5em;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--color-text-secondary);
+  margin-inline-start: 2px;
+}
+/* quiet baseline with a single profile point, echo of the elevation svg */
+.flog__base {
+  position: relative;
+  block-size: 9px;
+  margin-block-start: 2px;
+}
+.flog__base::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  inset-block-start: 4px;
+  block-size: 1px;
+  background: var(--color-border-subtle);
+}
+.flog__base::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: var(--x, 60%);
+  inset-block-start: 1px;
+  inline-size: 7px;
+  block-size: 7px;
+  border-radius: 50%;
+  background: var(--accent-light);
+  box-shadow: 0 0 8px var(--accent-glow);
+}
+.flog__sub {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: var(--color-text-tertiary);
+}
+
+/* ---------- 2 · field notes ---------- */
+.fnotes-head {
+  max-inline-size: none;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+.fnotes-all {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.fnotes-all:hover { color: var(--accent-light); }
+
+.fnotes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+.fnote {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: clamp(18px, 2vw, var(--space-6));
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 12px;
+  background: linear-gradient(180deg, var(--color-surface-raised), var(--color-surface));
+  color: var(--color-text);
+  text-decoration: none;
+  transition: border-color 0.25s var(--ease-out), transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
+}
+.fnote:hover,
+.fnote:focus-visible {
+  border-color: color-mix(in oklab, var(--accent-light) 60%, var(--color-border));
+  transform: translateY(-3px);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 22px 44px -30px rgba(45, 143, 71, 0.45);
+}
+.fnote__kicker {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-light);
+}
+.fnote__title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  line-height: 1.35;
+  text-wrap: pretty;
+}
+.fnote__line {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--color-text-secondary);
+}
+.fnote__foot {
+  margin-block-start: auto;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-block-start: var(--space-3);
+  border-block-start: 1px solid var(--color-border-subtle);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  color: var(--color-text-tertiary);
+  font-variant-numeric: tabular-nums;
+}
+.fnote__foot .arr { display: inline-block; transition: transform 0.25s var(--ease-out); }
+.fnote:hover .fnote__foot .arr { transform: translateX(4px); color: var(--accent-light); }
+
+/* honest empty variant */
+.fnotes-state {
+  display: grid;
+  gap: var(--space-2);
+}
+.fnotes-state__label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  color: var(--color-text-tertiary);
+}
+.fnote--empty {
+  border-style: dashed;
+  border-color: var(--color-border);
+  background: transparent;
+  max-inline-size: 460px;
+}
+.fnote--empty:hover { transform: none; box-shadow: none; }
+.fnote__pending {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: var(--color-text-secondary);
+}
+.fnote__pending i {
+  inline-size: 7px;
+  block-size: 7px;
+  border-radius: 50%;
+  background: var(--accent-light);
+  animation: fnote-pulse 2.2s var(--ease-out) infinite;
+}
+@keyframes fnote-pulse {
+  0% { box-shadow: 0 0 0 0 var(--accent-glow); }
+  70% { box-shadow: 0 0 0 7px rgba(45, 143, 71, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(45, 143, 71, 0); }
+}
+@media (prefers-reduced-motion: reduce) { .fnote__pending i { animation: none; } }
+.fnote--empty a {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--accent-light);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.fnote--empty a:hover { color: var(--color-text); }
+
+/* ---------- 3 · locations teaser ---------- */
+.loct {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  align-items: center;
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 16px;
+  overflow: hidden;
+  background:
+    radial-gradient(110% 100% at 12% 50%, var(--accent-faint), transparent 55%),
+    linear-gradient(180deg, var(--color-surface-raised), var(--color-surface));
+}
+.loct__motif {
+  align-self: stretch;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  border-inline-end: 1px dashed var(--color-border-subtle);
+  color: var(--accent-light);
+}
+.loct__motif svg {
+  inline-size: min(190px, 100%);
+  block-size: auto;
+  display: block;
+}
+.loct__motif path { fill: none; stroke: currentColor; }
+.loct__body {
+  padding: clamp(22px, 3vw, 34px);
+  display: grid;
+  gap: var(--space-3);
+  justify-items: start;
+}
+.loct__meta {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  color: var(--color-text-tertiary);
+}
+.loct__title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(20px, 2.2vw, 26px);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+.loct__line {
+  margin: 0;
+  max-inline-size: 52ch;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+}
+.loct__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+  margin-block-start: var(--space-2);
+}
+.loct__coords {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--color-text-tertiary);
+}
+.loct__coords i {
+  inline-size: 7px;
+  block-size: 7px;
+  border-radius: 50%;
+  border: 1.5px solid var(--accent-light);
+  flex: none;
+}
+
+/* ---------- responsive ---------- */
+@media (--bp-xl-down) {
+  .flog__grid { grid-template-columns: repeat(2, 1fr); row-gap: var(--space-8); }
+  .flog__cell { padding-inline: 0 clamp(16px, 3vw, 24px); }
+  .flog__cell + .flog__cell { border-inline-start: 0; }
+  .flog__cell:nth-child(even) { border-inline-start: 1px solid var(--color-border-subtle); padding-inline-start: clamp(16px, 3vw, 24px); }
+  .fnotes { grid-template-columns: 1fr; }
+  .loct { grid-template-columns: 1fr; }
+  .loct__motif { border-inline-end: 0; border-block-end: 1px dashed var(--color-border-subtle); padding: 22px; }
+  .loct__motif svg { inline-size: 150px; }
+}

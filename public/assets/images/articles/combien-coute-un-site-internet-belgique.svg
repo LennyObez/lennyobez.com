@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img">
+  <defs>
+    <radialGradient id="g" cx="80%" cy="18%" r="75%">
+      <stop offset="0" stop-color="#4D7AE8" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#4D7AE8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#0D0D1A"/>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <rect x="48" y="48" width="1504" height="904" rx="20" fill="none" stroke="#4D7AE8" stroke-opacity="0.18" stroke-width="2"/>
+  <g fill="none" stroke="#4D7AE8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <!-- the quote: itemised lines and a marked total -->
+    <rect x="530" y="270" width="380" height="460" rx="18"/>
+    <g stroke-opacity="0.5">
+      <line x1="586" y1="360" x2="854" y2="360"/>
+      <line x1="586" y1="424" x2="800" y2="424"/>
+      <line x1="586" y1="488" x2="830" y2="488"/>
+      <line x1="586" y1="552" x2="770" y2="552"/>
+    </g>
+    <line x1="586" y1="648" x2="854" y2="648" stroke-width="9"/>
+    <!-- the coin: a circle and a euro sign (open arc and two bars) -->
+    <circle cx="1080" cy="560" r="120"/>
+    <path d="M1136 505 A 82 82 0 1 0 1136 615" stroke-width="9"/>
+    <g stroke-width="9" stroke-opacity="0.5">
+      <line x1="1000" y1="540" x2="1096" y2="540"/>
+      <line x1="1000" y1="580" x2="1082" y2="580"/>
+    </g>
+    <!-- the price range: discreet rising bars -->
+    <g stroke-opacity="0.5">
+      <line x1="1010" y1="342" x2="1010" y2="300"/>
+      <line x1="1064" y1="342" x2="1064" y2="272"/>
+      <line x1="1118" y1="342" x2="1118" y2="244"/>
+    </g>
+  </g>
+</svg>

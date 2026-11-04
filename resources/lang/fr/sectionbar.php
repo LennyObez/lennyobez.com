@@ -1,0 +1,37 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'dev_clients' => 'Clients nommés',
+    'dev_index' => 'Ingénierie à toute épreuve',
+    'dev_projects' => 'Travaux choisis',
+    'dev_open_source' => 'À découvert',
+    'dev_services' => 'Ma façon de travailler',
+    'dev_migration' => 'Reprise de votre présence en ligne',
+    'dev_support' => 'Un interlocuteur, des réponses rapides',
+    'dev_tech_stack' => 'Les outils, et pourquoi',
+    'dev_stack' => 'Les technologies et outils du quotidien',
+    'dev_uses' => 'Au quotidien',
+    'dev_articles' => 'Notes de développement',
+    'photo_index' => 'Art de la lumière',
+    'photo_galleries' => 'Les œuvres, sur fond noir',
+    'photo_bts' => 'Préparation et résultats',
+    'photo_services' => 'Séances et livrables',
+    'quote_calculator' => 'Calculateur de devis',
+    'plans' => 'Plans et tarifs',
+    'photo_booking' => 'Demande de réservation',
+    'photo_articles' => 'Notes de terrain et de studio',
+    'explore_index' => 'Maîtrise de l’imprévu',
+    'explore_articles' => 'Notes de terrain',
+    'explore_locations' => 'Lieux repérés',
+    'explore_gear' => 'Ce que j’emporte',
+    'about' => 'Un esprit, trois disciplines',
+    'resume' => 'Curriculum vitae',
+    'colophon' => 'Comment c’est construit',
+    'legal' => 'Confidentialité et conditions',
+    'sitemap' => 'Tout, au même endroit',
+    'blog' => 'Notes et comptes rendus',
+    'contact' => 'Parlons-en',
+    'status' => 'État opérationnel en direct',
+];

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img">
+  <defs>
+    <radialGradient id="g" cx="80%" cy="18%" r="75%">
+      <stop offset="0" stop-color="#4D7AE8" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#4D7AE8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#0D0D1A"/>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <rect x="48" y="48" width="1504" height="904" rx="20" fill="none" stroke="#4D7AE8" stroke-opacity="0.18" stroke-width="2"/>
+  <g fill="none" stroke="#4D7AE8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <!-- the tool's window: a list of quotes -->
+    <rect x="520" y="300" width="420" height="400" rx="16"/>
+    <line x1="520" y1="366" x2="940" y2="366"/>
+    <circle cx="564" cy="334" r="7"/><circle cx="600" cy="334" r="7"/>
+    <g stroke-opacity="0.5">
+      <line x1="576" y1="430" x2="884" y2="430"/>
+      <line x1="576" y1="494" x2="830" y2="494"/>
+      <line x1="576" y1="558" x2="860" y2="558"/>
+      <line x1="576" y1="622" x2="800" y2="622"/>
+    </g>
+    <!-- the gear: software that automates -->
+    <circle cx="1090" cy="540" r="86"/>
+    <circle cx="1090" cy="540" r="34" stroke-opacity="0.5"/>
+    <g stroke-width="9">
+      <line x1="1090" y1="424" x2="1090" y2="454"/>
+      <line x1="1090" y1="626" x2="1090" y2="656"/>
+      <line x1="974" y1="540" x2="1004" y2="540"/>
+      <line x1="1176" y1="540" x2="1206" y2="540"/>
+      <line x1="1008" y1="458" x2="1029" y2="479"/>
+      <line x1="1151" y1="601" x2="1172" y2="622"/>
+      <line x1="1172" y1="458" x2="1151" y2="479"/>
+      <line x1="1029" y1="601" x2="1008" y2="622"/>
+    </g>
+  </g>
+</svg>

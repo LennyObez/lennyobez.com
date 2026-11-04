@@ -1,0 +1,408 @@
+[
+  {
+    "slug": "site-gebel",
+    "kind": "contract",
+    "confidence": "verified",
+    "online": true,
+    "url": "https://gebel.be",
+    "role": "Développeur full-stack & webmaster",
+    "engagement_type": "Imprimerie Wallonne des Communes",
+    "year": "2024",
+    "sources": [
+      "https://gebel.be"
+    ],
+    "tech": [
+      "Laravel",
+      "PHP",
+      "PostgreSQL",
+      "Redis",
+      "OpenAI"
+    ],
+    "facts": [
+      {
+        "value": "2024",
+        "labels": {
+          "fr": "Année",
+          "en": "Year",
+          "nl": "Jaar",
+          "de": "Jahr"
+        }
+      },
+      {
+        "value": "100%",
+        "labels": {
+          "fr": "Disponibilité (objectif 99,99 %)",
+          "en": "Uptime (99.99% target)",
+          "nl": "Beschikbaarheid (doel 99,99%)",
+          "de": "Verfügbarkeit (Ziel 99,99%)"
+        }
+      },
+      {
+        "value": "123",
+        "labels": {
+          "fr": "Communes développées",
+          "en": "Municipalities built for",
+          "nl": "Ontwikkelde gemeenten",
+          "de": "Entwickelte Gemeinden"
+        }
+      },
+      {
+        "value": "2",
+        "labels": {
+          "fr": "Équipe de développement",
+          "en": "Development team",
+          "nl": "Ontwikkelteam",
+          "de": "Entwicklungsteam"
+        }
+      },
+      {
+        "value": "OVH",
+        "labels": {
+          "fr": "Hébergement cloud public",
+          "en": "Public cloud hosting",
+          "nl": "Public-cloudhosting",
+          "de": "Public-Cloud-Hosting"
+        }
+      }
+    ],
+    "translations": {
+      "fr": {
+        "title": "GEBEL",
+        "excerpt": "Plateforme de publication des résultats des élections communales belges de 2024, développée pour le SPF Intérieur via l'Imprimerie Wallonne des Communes.",
+        "body": "<h2>Contexte</h2><p>GEBEL (GEstion des Bureaux ELectoraux, gebel.be) est la plateforme de publication des résultats des élections communales belges de 2024, développée pour le SPF Intérieur via l'Imprimerie Wallonne des Communes.</p><h2>Ma contribution</h2><p>Développeur full-stack et webmaster du projet, au sein d'une équipe de deux personnes. J'ai pris en charge le développement applicatif, la mise en production et la maintenance de la plateforme.</p><h2>Fiabilité et sécurité</h2><p>La plateforme visait une disponibilité de 99,99 % et a tenu 100 % durant la période électorale. La sécurité reposait sur l'authentification multifacteur et le chiffrement des données en transit et au repos, le tout hébergé sur le cloud public OVH.</p><h2>Adoption</h2><p>Développée pour 123 communes, la plateforme a été adoptée par 63 des 133 communes concernées, puis maintenue en production derrière une bannière d'indisponibilité jusqu'aux élections de 2028.</p>"
+      },
+      "en": {
+        "title": "GEBEL",
+        "excerpt": "Results-publishing platform for Belgium's 2024 municipal elections, built for the SPF Intérieur through the Imprimerie Wallonne des Communes.",
+        "body": "<h2>Context</h2><p>GEBEL (GEstion des Bureaux ELectoraux, gebel.be) is the platform that published the results of Belgium's 2024 municipal elections, built for the SPF Intérieur (the federal interior ministry) through the Imprimerie Wallonne des Communes.</p><h2>What I did</h2><p>Full-stack developer and webmaster on the project, in a two-person team. I handled the application development, the production rollout and the platform's maintenance.</p><h2>Reliability and security</h2><p>The platform targeted 99.99% availability and held 100% through the election period. Security relied on multi-factor authentication and encryption of data in transit and at rest, hosted on the OVH public cloud.</p><h2>Adoption</h2><p>Built for 123 municipalities, it was adopted by 63 of the 133 municipalities concerned, then kept in production behind an unavailability banner until the 2028 elections.</p>"
+      },
+      "nl": {
+        "title": "GEBEL",
+        "excerpt": "Platform voor de publicatie van de resultaten van de Belgische gemeenteraadsverkiezingen van 2024, gebouwd voor de FOD Binnenlandse Zaken via de Imprimerie Wallonne des Communes.",
+        "body": "<h2>Context</h2><p>GEBEL (GEstion des Bureaux ELectoraux, gebel.be) is het platform dat de resultaten van de Belgische gemeenteraadsverkiezingen van 2024 publiceerde, gebouwd voor de FOD Binnenlandse Zaken via de Imprimerie Wallonne des Communes.</p><h2>Mijn bijdrage</h2><p>Full-stack ontwikkelaar en webmaster van het project, in een team van twee personen. Ik nam de applicatieontwikkeling, de productie-uitrol en het onderhoud van het platform voor mijn rekening.</p><h2>Betrouwbaarheid en beveiliging</h2><p>Het platform mikte op 99,99% beschikbaarheid en haalde 100% tijdens de verkiezingsperiode. De beveiliging steunde op multifactorauthenticatie en versleuteling van gegevens onderweg en in rust, gehost op de OVH public cloud.</p><h2>Gebruik</h2><p>Ontwikkeld voor 123 gemeenten, werd het platform overgenomen door 63 van de 133 betrokken gemeenten en daarna in productie gehouden achter een onbeschikbaarheidsbanner tot de verkiezingen van 2028.</p>"
+      },
+      "de": {
+        "title": "GEBEL",
+        "excerpt": "Plattform zur Veröffentlichung der Ergebnisse der belgischen Kommunalwahlen 2024, entwickelt für den FÖD Inneres über die Imprimerie Wallonne des Communes.",
+        "body": "<h2>Kontext</h2><p>GEBEL (GEstion des Bureaux ELectoraux, gebel.be) ist die Plattform, die die Ergebnisse der belgischen Kommunalwahlen 2024 veröffentlichte, entwickelt für den FÖD Inneres über die Imprimerie Wallonne des Communes.</p><h2>Mein Beitrag</h2><p>Full-Stack-Entwickler und Webmaster des Projekts, in einem Zweierteam. Ich verantwortete die Anwendungsentwicklung, den Produktiv-Rollout und die Wartung der Plattform.</p><h2>Zuverlässigkeit und Sicherheit</h2><p>Die Plattform strebte 99,99% Verfügbarkeit an und hielt während des Wahlzeitraums 100%. Die Sicherheit beruhte auf Mehrfaktor-Authentifizierung und Verschlüsselung der Daten bei der Übertragung und im Ruhezustand, gehostet in der OVH Public Cloud.</p><h2>Akzeptanz</h2><p>Entwickelt für 123 Gemeinden, wurde die Plattform von 63 der 133 betroffenen Gemeinden übernommen und danach hinter einem Nichtverfügbarkeits-Banner bis zu den Wahlen 2028 in Produktion gehalten.</p>"
+      }
+    }
+  },
+  {
+    "slug": "site-caralliance",
+    "kind": "corporate",
+    "confidence": "verified",
+    "online": true,
+    "url": "https://www.caralliance.be",
+    "role": "Développeur web",
+    "engagement_type": "eTeamsys",
+    "year": "2022",
+    "sources": [
+      "https://www.caralliance.be"
+    ],
+    "tech": [
+      "PHP",
+      "JavaScript",
+      "HubSpot"
+    ],
+    "facts": [
+      {
+        "value": "HubSpot",
+        "labels": {
+          "fr": "Liaison CRM",
+          "en": "CRM integration",
+          "nl": "CRM-koppeling",
+          "de": "CRM-Anbindung"
+        }
+      },
+      {
+        "value": "Achat / réservation",
+        "labels": {
+          "fr": "Module développé",
+          "en": "Module built",
+          "nl": "Ontwikkelde module",
+          "de": "Entwickeltes Modul"
+        }
+      }
+    ],
+    "translations": {
+      "fr": {
+        "title": "Car Alliance",
+        "excerpt": "Développement du formulaire dynamique d'achat et de réservation, et de sa liaison au CRM HubSpot, pour la plateforme de vente en ligne du groupe Centracar.",
+        "body": "<h2>Contexte</h2><p>Car Alliance est la plateforme de vente en ligne de véhicules du groupe Centracar.</p><h2>Ma contribution</h2><p>En poste chez eTeamsys, j'ai développé le <strong>formulaire dynamique d'achat et de réservation</strong> (compte client, coordonnées, reprise, financement, livraison, confirmation et paiement) ainsi que sa <strong>liaison avec le CRM HubSpot</strong>.</p><p>Aucun développeur de l'équipe ne voulait reprendre ce projet, sujet à un fort turnover. Je suis le seul à l'avoir demandé, et je l'ai mené à terme.</p>"
+      },
+      "en": {
+        "title": "Car Alliance",
+        "excerpt": "Built the dynamic purchase and reservation form and its HubSpot CRM integration for the Centracar group's online sales platform.",
+        "body": "<h2>Context</h2><p>Car Alliance is the Centracar group's online vehicle-sales platform.</p><h2>What I did</h2><p>While on staff at eTeamsys, I built the <strong>dynamic purchase and reservation form</strong> (customer account, details, trade-in, financing, delivery, confirmation and payment) and its <strong>integration with the HubSpot CRM</strong>.</p><p>No developer on the team wanted to take on this project, which had a high turnover. I was the only one to ask for it, and I saw it through to completion.</p>"
+      },
+      "nl": {
+        "title": "Car Alliance",
+        "excerpt": "Ontwikkeling van het dynamische aankoop- en reserveringsformulier en de koppeling met het HubSpot-CRM, voor het online verkoopplatform van de Centracar-groep.",
+        "body": "<h2>Context</h2><p>Car Alliance is het online verkoopplatform voor voertuigen van de Centracar-groep.</p><h2>Mijn bijdrage</h2><p>In dienst bij eTeamsys ontwikkelde ik het <strong>dynamische aankoop- en reserveringsformulier</strong> (klantaccount, gegevens, inruil, financiering, levering, bevestiging en betaling) en de <strong>koppeling met het HubSpot-CRM</strong>.</p><p>Geen enkele ontwikkelaar in het team wilde dit project oppakken, dat een hoog verloop kende. Ik was de enige die erom vroeg en heb het tot een goed einde gebracht.</p>"
+      },
+      "de": {
+        "title": "Car Alliance",
+        "excerpt": "Entwicklung des dynamischen Kauf- und Reservierungsformulars und seiner Anbindung an das HubSpot-CRM, für die Online-Verkaufsplattform der Centracar-Gruppe.",
+        "body": "<h2>Kontext</h2><p>Car Alliance ist die Online-Verkaufsplattform für Fahrzeuge der Centracar-Gruppe.</p><h2>Mein Beitrag</h2><p>Als Angestellter bei eTeamsys entwickelte ich das <strong>dynamische Kauf- und Reservierungsformular</strong> (Kundenkonto, Daten, Inzahlungnahme, Finanzierung, Lieferung, Bestätigung und Zahlung) und seine <strong>Anbindung an das HubSpot-CRM</strong>.</p><p>Kein Entwickler im Team wollte dieses Projekt übernehmen, das eine hohe Fluktuation hatte. Ich war der Einzige, der danach fragte, und führte es zum Abschluss.</p>"
+      }
+    }
+  },
+  {
+    "slug": "site-spookyso",
+    "kind": "freelance",
+    "confidence": "verified",
+    "online": true,
+    "url": "https://spookyso.be",
+    "role": "Conception, design & développement full-stack",
+    "year": "2026",
+    "sources": [
+      "https://spookyso.be"
+    ],
+    "tech": [
+      "Pulsar",
+      "PHP",
+      "PostgreSQL"
+    ],
+    "facts": [
+      {
+        "value": "2026",
+        "labels": {
+          "fr": "Année",
+          "en": "Year",
+          "nl": "Jaar",
+          "de": "Jahr"
+        }
+      },
+      {
+        "value": "4",
+        "labels": {
+          "fr": "Langues (FR/NL/DE/EN)",
+          "en": "Languages (FR/NL/DE/EN)",
+          "nl": "Talen (FR/NL/DE/EN)",
+          "de": "Sprachen (FR/NL/DE/EN)"
+        }
+      },
+      {
+        "value": "5 étapes",
+        "labels": {
+          "fr": "Demande de rendez-vous",
+          "en": "Appointment request",
+          "nl": "Afspraakaanvraag",
+          "de": "Terminanfrage"
+        }
+      },
+      {
+        "value": "48 h",
+        "labels": {
+          "fr": "Réservation d'un flash",
+          "en": "Flash reservation hold",
+          "nl": "Flashreservering",
+          "de": "Flash-Reservierung"
+        }
+      },
+      {
+        "value": "6",
+        "labels": {
+          "fr": "Styles documentés",
+          "en": "Styles documented",
+          "nl": "Gedocumenteerde stijlen",
+          "de": "Dokumentierte Stile"
+        }
+      }
+    ],
+    "translations": {
+      "fr": {
+        "title": "SpookySo",
+        "excerpt": "Site vitrine et de réservation sur mesure pour une tatoueuse indépendante. Pulsar (PHP 8.5), 4 langues (FR/NL/DE/EN), demande de rendez-vous en 5 étapes et réservation de flashes 48 h ; acompte réglé par virement SEPA, hors ligne.",
+        "body": "<h2>La situation</h2><p>SpookySo est le studio de Sophie Guiot, tatoueuse indépendante à Andenne (The Backrooms Studio). En 2026, elle lance son activité et il lui faut un site à son image, sombre et élégant, capable de gérer les demandes de rendez-vous et la vente de flashs sans alourdir son quotidien de tatoueuse.</p><h2>Ma mission</h2><p>Concevoir, designer et développer le site de bout en bout, en quatre langues (FR, NL, DE, EN), avec une contrainte posée dès le départ : de la réservation en ligne, mais sans paiement en ligne, l'acompte se règle par virement SEPA. J'ai aussi réalisé les photographies de la tatoueuse, lors d'une séance dédiée.</p><h2>Ce que j'ai construit</h2><p>Un site sur mesure sous Pulsar (PHP 8.5) et PostgreSQL, avec des adresses localisées par langue. Le cœur est un parcours de demande de rendez-vous en cinq étapes, qui cadre le projet de tatouage avant le premier échange, protégé contre le spam et suivi d'e-mails de confirmation dans la langue du visiteur. Les flashs se réservent pièce par pièce depuis un tableau dédié : chaque réservation bloque le dessin 48 heures, le temps de régler l'acompte, puis la pièce se libère automatiquement. Autour, un portfolio filtrable par style, six styles documentés chacun sur sa page, une FAQ avec données structurées et des pages locales pour Namur et Huy.</p><h2>Le résultat</h2><p>Un site en quatre langues qui filtre et cadre les demandes avant le premier message, des flashs réservables sans commission ni paiement en ligne à opérer, et une image cohérente du site aux photos, avec un seul interlocuteur. Sophie le dit elle-même dans son avis : elle est aussi fière de montrer ses photos que son tout nouveau site.</p>"
+      },
+      "en": {
+        "title": "SpookySo",
+        "excerpt": "Custom showcase and booking website for an independent tattoo artist. Pulsar (PHP 8.5), four languages (FR/NL/DE/EN), a five-step appointment request and 48-hour flash reservations; deposit paid by SEPA transfer, offline.",
+        "body": "<h2>The situation</h2><p>SpookySo is the studio of Sophie Guiot, an independent tattoo artist in Andenne (The Backrooms Studio). In 2026 she launched her business and needed a site that matched her identity, dark and elegant, able to handle appointment requests and flash sales without weighing down her days at the needle.</p><h2>My brief</h2><p>Design and develop the site end to end, in four languages (FR, NL, DE, EN), with one constraint set from the start: online booking, but no online payments, the deposit is paid by SEPA transfer. I also shot the photographs of the artist, in a dedicated session.</p><h2>What I built</h2><p>A custom site on Pulsar (PHP 8.5) and PostgreSQL, with localised addresses per language. The heart is a five-step appointment request that frames the tattoo project before the first conversation, protected against spam and followed by confirmation emails in the visitor's language. Flashes are reserved piece by piece from a dedicated board: each reservation holds the design for 48 hours, long enough to pay the deposit, then the piece frees itself automatically. Around it, a portfolio filterable by style, six styles each documented on their own page, an FAQ with structured data and local pages for Namur and Huy.</p><h2>The result</h2><p>A four-language site that filters and frames requests before the first message, flashes that can be reserved with no commission and no online payments to operate, and one consistent image from the site to the photos, with a single contact. Sophie says it herself in her review: she is as proud to show her photos as her brand-new site.</p>"
+      },
+      "nl": {
+        "title": "SpookySo",
+        "excerpt": "Website op maat met boekingssysteem voor een zelfstandige tattoo-artiest. Pulsar (PHP 8.5), vier talen (FR/NL/DE/EN), afspraakaanvraag in vijf stappen en flashreserveringen van 48 uur; voorschot via SEPA-overschrijving, offline.",
+        "body": "<h2>De situatie</h2><p>SpookySo is de studio van Sophie Guiot, zelfstandig tattoo-artieste in Andenne (The Backrooms Studio). In 2026 lanceerde ze haar zaak en had ze een site nodig die bij haar identiteit past, donker en elegant, en die afspraakaanvragen en flashverkoop verwerkt zonder haar dagen achter de naald te verzwaren.</p><h2>Mijn opdracht</h2><p>De site van begin tot einde ontwerpen en ontwikkelen, in vier talen (FR, NL, DE, EN), met één voorwaarde van bij de start: online reserveren, maar geen onlinebetalingen, het voorschot wordt via SEPA-overschrijving betaald. Ik maakte ook de foto's van de artieste, tijdens een aparte sessie.</p><h2>Wat ik bouwde</h2><p>Een site op maat op Pulsar (PHP 8.5) en PostgreSQL, met gelokaliseerde adressen per taal. Het hart is een afspraakaanvraag in vijf stappen, die het tattooproject kadert vóór het eerste gesprek, beschermd tegen spam en gevolgd door bevestigingsmails in de taal van de bezoeker. Flashes reserveer je stuk per stuk vanaf een apart bord: elke reservering blokkeert het ontwerp 48 uur, tijd genoeg om het voorschot te betalen, daarna komt het stuk automatisch weer vrij. Daarrond een portfolio filterbaar per stijl, zes stijlen elk met een eigen pagina, een FAQ met gestructureerde data en lokale pagina's voor Namen en Hoei.</p><h2>Het resultaat</h2><p>Een viertalige site die aanvragen filtert en kadert vóór het eerste bericht, flashes die te reserveren zijn zonder commissie en zonder onlinebetalingen te beheren, en één coherent beeld van site tot foto's, met één aanspreekpunt. Sophie zegt het zelf in haar review: ze is even trots om haar foto's te tonen als haar gloednieuwe site.</p>"
+      },
+      "de": {
+        "title": "SpookySo",
+        "excerpt": "Maßgeschneiderte Präsentations- und Buchungswebsite für eine selbstständige Tätowiererin. Pulsar (PHP 8.5), vier Sprachen (FR/NL/DE/EN), Terminanfrage in fünf Schritten und 48-Stunden-Flash-Reservierungen; Anzahlung per SEPA-Überweisung, offline.",
+        "body": "<h2>Die Situation</h2><p>SpookySo ist das Studio von Sophie Guiot, selbstständige Tätowiererin in Andenne (The Backrooms Studio). 2026 startete sie ihre Tätigkeit und brauchte eine Website, die zu ihrer Identität passt, dunkel und elegant, und die Terminanfragen und Flash-Verkäufe verarbeitet, ohne ihren Alltag an der Nadel zu belasten.</p><h2>Mein Auftrag</h2><p>Die Website von Anfang bis Ende konzipieren, gestalten und entwickeln, in vier Sprachen (FR, NL, DE, EN), mit einer Vorgabe von Beginn an: Online-Reservierung, aber keine Online-Zahlungen, die Anzahlung wird per SEPA-Überweisung beglichen. Die Fotografien der Tätowiererin habe ich ebenfalls aufgenommen, in einer eigenen Session.</p><h2>Was ich gebaut habe</h2><p>Eine maßgeschneiderte Website auf Pulsar (PHP 8.5) und PostgreSQL, mit lokalisierten Adressen pro Sprache. Das Herzstück ist eine Terminanfrage in fünf Schritten, die das Tattoo-Projekt vor dem ersten Gespräch eingrenzt, gegen Spam geschützt und gefolgt von Bestätigungs-E-Mails in der Sprache der Besucherin oder des Besuchers. Flashes werden Stück für Stück über ein eigenes Board reserviert: Jede Reservierung sperrt das Motiv 48 Stunden, genug Zeit für die Anzahlung, danach wird das Stück automatisch wieder frei. Darum herum ein nach Stilen filterbares Portfolio, sechs Stile mit jeweils eigener Seite, eine FAQ mit strukturierten Daten und lokale Seiten für Namur und Huy.</p><h2>Das Ergebnis</h2><p>Eine viersprachige Website, die Anfragen vor der ersten Nachricht filtert und eingrenzt, Flashes, die ohne Kommission und ohne Online-Zahlungen reservierbar sind, und ein stimmiges Bild von der Website bis zu den Fotos, mit einem Ansprechpartner. Sophie sagt es selbst in ihrer Bewertung: Sie ist ebenso stolz, ihre Fotos zu zeigen wie ihre brandneue Website.</p>"
+      }
+    }
+  },
+  {
+    "slug": "site-jcr-bioenergy",
+    "kind": "freelance",
+    "confidence": "verified",
+    "online": true,
+    "url": "https://jcr-bioenergy.be",
+    "role": "Conception, design & développement",
+    "year": "2026",
+    "sources": [
+      "https://jcr-bioenergy.be"
+    ],
+    "tech": [
+      "Pulsar",
+      "PHP"
+    ],
+    "facts": [
+      {
+        "value": "2026",
+        "labels": {
+          "fr": "Refonte",
+          "en": "Rebuild",
+          "nl": "Herbouw",
+          "de": "Neuaufbau"
+        }
+      },
+      {
+        "value": "13",
+        "labels": {
+          "fr": "Pages par langue",
+          "en": "Pages per language",
+          "nl": "Pagina's per taal",
+          "de": "Seiten pro Sprache"
+        }
+      },
+      {
+        "value": "2",
+        "labels": {
+          "fr": "Langues (FR/NL)",
+          "en": "Languages (FR/NL)",
+          "nl": "Talen (FR/NL)",
+          "de": "Sprachen (FR/NL)"
+        }
+      },
+      {
+        "value": "26",
+        "labels": {
+          "fr": "Cartes Open Graph générées",
+          "en": "Open Graph cards generated",
+          "nl": "Gegenereerde Open Graph-kaarten",
+          "de": "Generierte Open-Graph-Karten"
+        }
+      },
+      {
+        "value": "2018",
+        "labels": {
+          "fr": "Infogérance depuis",
+          "en": "Managed since",
+          "nl": "In beheer sinds",
+          "de": "Betreut seit"
+        }
+      },
+      {
+        "value": "1992",
+        "labels": {
+          "fr": "Client praticien depuis",
+          "en": "Client practising since",
+          "nl": "Klant actief sinds",
+          "de": "Kunde praktiziert seit"
+        }
+      }
+    ],
+    "translations": {
+      "fr": {
+        "title": "JCR BioEnergy",
+        "excerpt": "Refonte complète du site d'un praticien en bioénergie installé à Grivegnée (Liège) : Pulsar (PHP 8.5), deux langues (FR/NL), contenu bien-être rédigé avec sobriété et formulaire de contact sécurisé, sans base de données.",
+        "body": "<h2>La situation</h2><p>Jean-Claude Rousselle pratique la bioénergie (méthode ACMOS) et le coaching à Grivegnée, dans l'agglomération liégeoise, depuis 1992. J'assure l'infogérance de sa présence en ligne depuis 2018. En 2026, son ancien site d'une page sous WordPress, hérité d'une agence précédente, ne reflétait plus ni sa pratique ni les exigences du web actuel. Et le bien-être touche à la santé : un sujet où chaque mot compte.</p><h2>Ma mission</h2><p>Refondre le site en entier : conception, design et développement d'une vitrine multi-pages en français et en néerlandais à parité complète, avec une double exigence. Un contenu rigoureux, sans promesse thérapeutique, et un site simple à entretenir pour les années qui viennent.</p><h2>Ce que j'ai construit</h2><p>Treize pages par langue sous Pulsar (PHP 8.5), avec des adresses localisées : accueil, méthode, outils, coaching, géobiologie, électrosmog, tarifs, infos pratiques. Chaque page est rédigée avec sobriété et porte un avertissement clair : l'accompagnement proposé ne se substitue pas à un avis, un diagnostic ou un traitement médical. Le formulaire de contact enchaîne sept lignes de défense (re-vérification CSRF, limitation de débit, champ piège, piège temporel signé, validation stricte, analyse anti-spam par score, consentement RGPD) et les e-mails transactionnels partent en HTML et en texte, dans les deux langues. Le tout fonctionne sans base de données : contenu versionné, cache fichiers, images WebP et 26 cartes Open Graph générées à la construction.</p><h2>Le résultat</h2><p>Chaque volet de la pratique a désormais sa page, dans les deux langues, sur un site rapide, conforme et presque sans entretien. Mise en ligne en juillet 2026, et un client qui le dit en une ligne dans son avis : très heureux de cette collaboration, magnifique travail.</p>"
+      },
+      "en": {
+        "title": "JCR BioEnergy",
+        "excerpt": "Full rebuild of the website of a bioenergy practitioner based in Grivegnée (Liège): Pulsar (PHP 8.5), two languages (FR/NL), soberly written wellbeing content and a secured contact form, with no database.",
+        "body": "<h2>The situation</h2><p>Jean-Claude Rousselle has practised bioenergy (the ACMOS method) and coaching in Grivegnée, in the Liège agglomeration, since 1992. I have managed his online presence since 2018. By 2026, his old one-page WordPress site, inherited from a previous agency, no longer reflected his practice or the expectations of the modern web. And wellbeing borders on health: a topic where every word counts.</p><h2>My brief</h2><p>Rebuild the site entirely: design and develop a multi-page brochure site in French and Dutch with full parity, under a double requirement. Rigorous content, with no therapeutic promises, and a site that stays simple to maintain for years to come.</p><h2>What I built</h2><p>Thirteen pages per language on Pulsar (PHP 8.5), with localised addresses: home, method, instruments, coaching, geobiology, electrosmog, pricing, practical information. Every page is written soberly and carries a clear notice: the support offered is no substitute for medical advice, diagnosis or treatment. The contact form chains seven lines of defence (CSRF re-check, rate limiting, honeypot field, signed time trap, strict validation, score-based spam analysis, GDPR consent) and transactional emails go out as HTML and text, in both languages. The whole site runs without a database: versioned content, file cache, WebP images and 26 Open Graph cards generated at build time.</p><h2>The result</h2><p>Every facet of the practice now has its page, in both languages, on a fast, compliant site that needs almost no upkeep. Launched in July 2026, with a client who sums it up in one line in his review: very happy with this collaboration, magnificent work.</p>"
+      },
+      "nl": {
+        "title": "JCR BioEnergy",
+        "excerpt": "Volledige herbouw van de website van een bio-energiepraktijk in Grivegnée (Luik): Pulsar (PHP 8.5), twee talen (FR/NL), sober geschreven welzijnscontent en een beveiligd contactformulier, zonder database.",
+        "body": "<h2>De situatie</h2><p>Jean-Claude Rousselle beoefent sinds 1992 bio-energie (de ACMOS-methode) en coaching in Grivegnée, in de Luikse agglomeratie. Sinds 2018 beheer ik zijn onlineaanwezigheid. In 2026 weerspiegelde zijn oude WordPress-site van één pagina, geërfd van een vorig bureau, zijn praktijk niet meer, noch de verwachtingen van het huidige web. En welzijn raakt aan gezondheid: een onderwerp waar elk woord telt.</p><h2>Mijn opdracht</h2><p>De site volledig herbouwen: een brochuresite met meerdere pagina's ontwerpen en ontwikkelen, in het Frans en het Nederlands met volledige pariteit, met een dubbele eis. Rigoureuze content, zonder therapeutische beloften, en een site die de komende jaren eenvoudig te onderhouden blijft.</p><h2>Wat ik bouwde</h2><p>Dertien pagina's per taal op Pulsar (PHP 8.5), met gelokaliseerde adressen: onthaal, methode, instrumenten, coaching, geobiologie, elektrosmog, tarieven, praktische info. Elke pagina is sober geschreven en draagt een duidelijke melding: de aangeboden begeleiding vervangt geen medisch advies, geen diagnose en geen behandeling. Het contactformulier schakelt zeven verdedigingslinies aan elkaar (CSRF-hercontrole, snelheidsbegrenzing, lokveld, ondertekende tijdval, strikte validatie, spamanalyse op score, AVG-toestemming) en transactionele e-mails vertrekken als HTML en tekst, in beide talen. Het geheel draait zonder database: geversioneerde content, bestandscache, WebP-afbeeldingen en 26 Open Graph-kaarten gegenereerd bij de build.</p><h2>Het resultaat</h2><p>Elk facet van de praktijk heeft nu zijn pagina, in beide talen, op een snelle, conforme site die bijna geen onderhoud vraagt. Online sinds juli 2026, met een klant die het in één zin samenvat in zijn review: zeer blij met deze samenwerking, prachtig werk.</p>"
+      },
+      "de": {
+        "title": "JCR BioEnergy",
+        "excerpt": "Kompletter Neuaufbau der Website eines Bioenergie-Praktikers in Grivegnée (Lüttich): Pulsar (PHP 8.5), zwei Sprachen (FR/NL), nüchtern verfasste Wellbeing-Inhalte und ein gesichertes Kontaktformular, ohne Datenbank.",
+        "body": "<h2>Die Situation</h2><p>Jean-Claude Rousselle praktiziert seit 1992 Bioenergie (ACMOS-Methode) und Coaching in Grivegnée, im Großraum Lüttich. Seit 2018 betreue ich seine Online-Präsenz. 2026 spiegelte seine alte einseitige WordPress-Website, von einer früheren Agentur geerbt, weder seine Praxis noch die Erwartungen des heutigen Webs wider. Und Wellbeing grenzt an Gesundheit: ein Thema, bei dem jedes Wort zählt.</p><h2>Mein Auftrag</h2><p>Die Website komplett neu aufbauen: eine mehrseitige Präsentationswebsite konzipieren und entwickeln, auf Französisch und Niederländisch mit voller Parität, unter einer doppelten Anforderung. Rigorose Inhalte ohne therapeutische Versprechen, und eine Website, die über Jahre einfach zu warten bleibt.</p><h2>Was ich gebaut habe</h2><p>Dreizehn Seiten pro Sprache auf Pulsar (PHP 8.5), mit lokalisierten Adressen: Startseite, Methode, Instrumente, Coaching, Geobiologie, Elektrosmog, Tarife, praktische Informationen. Jede Seite ist nüchtern verfasst und trägt einen klaren Hinweis: Die angebotene Begleitung ersetzt weder ärztlichen Rat noch Diagnose oder Behandlung. Das Kontaktformular verkettet sieben Verteidigungslinien (CSRF-Nachprüfung, Ratenbegrenzung, Honeypot-Feld, signierte Zeitfalle, strikte Validierung, punktbasierte Spam-Analyse, DSGVO-Einwilligung), und Transaktions-E-Mails gehen als HTML und Text hinaus, in beiden Sprachen. Das Ganze läuft ohne Datenbank: versionierte Inhalte, Datei-Cache, WebP-Bilder und 26 Open-Graph-Karten, die beim Build erzeugt werden.</p><h2>Das Ergebnis</h2><p>Jede Facette der Praxis hat nun ihre Seite, in beiden Sprachen, auf einer schnellen, konformen Website, die fast keine Wartung braucht. Online seit Juli 2026, mit einem Kunden, der es in seiner Bewertung in einem Satz zusammenfasst: sehr glücklich über diese Zusammenarbeit, großartige Arbeit.</p>"
+      }
+    }
+  },
+  {
+    "slug": "site-iwc-procurations",
+    "kind": "contract",
+    "confidence": "verified",
+    "online": true,
+    "url": "https://iwc-procurations.be",
+    "role": "Développeur full-stack & webmaster",
+    "engagement_type": "Imprimerie Wallonne des Communes",
+    "year": "2024",
+    "sources": [
+      "https://iwc-procurations.be"
+    ],
+    "tech": [
+      "Laravel",
+      "PHP"
+    ],
+    "facts": [
+      {
+        "value": "2024",
+        "labels": {
+          "fr": "Année",
+          "en": "Year",
+          "nl": "Jaar",
+          "de": "Jahr"
+        }
+      },
+      {
+        "value": "63",
+        "labels": {
+          "fr": "Communes ayant adopté",
+          "en": "Municipalities that adopted",
+          "nl": "Gemeenten die het invoerden",
+          "de": "Gemeinden mit Einführung"
+        }
+      },
+      {
+        "value": "133",
+        "labels": {
+          "fr": "Communes concernées",
+          "en": "Municipalities concerned",
+          "nl": "Betrokken gemeenten",
+          "de": "Betroffene Gemeinden"
+        }
+      },
+      {
+        "value": "Laravel 11",
+        "labels": {
+          "fr": "Framework",
+          "en": "Framework",
+          "nl": "Framework",
+          "de": "Framework"
+        }
+      }
+    ],
+    "translations": {
+      "fr": {
+        "title": "iwc-procurations.be",
+        "excerpt": "Plateforme d’encodage des procurations de vote pour les élections belges de 2024. Adoptée par 63 des 133 communes concernées.",
+        "body": "<h2>Contexte</h2><p>iwc-procurations.be est la plateforme d’encodage des procurations de vote pour les élections belges de 2024, développée au sein de l’Imprimerie Wallonne des Communes à destination des administrations communales.</p><h2>Ma contribution</h2><p>Développeur full-stack et webmaster du projet : développement applicatif en Laravel 11, mise en production et maintenance.</p><h2>L’assistant d’encodage</h2><p>Une procuration se remplit champ par champ, et chaque réponse conditionne les suivantes. L’application guide l’encodage pas à pas et écarte les combinaisons impossibles au moment de la saisie, plutôt que de laisser l’erreur apparaître au dépouillement.</p><h2>L’export au format de l’État</h2><p>Les données sortent en Excel dans le format attendu par l’administration belge, sans reprise manuelle entre la plateforme et le dossier officiel.</p><h2>Adoption</h2><p>63 des 133 communes concernées ont adopté la plateforme.</p>"
+      },
+      "en": {
+        "title": "iwc-procurations.be",
+        "excerpt": "Proxy-voting encoding platform for Belgium’s 2024 elections. Adopted by 63 of the 133 municipalities concerned.",
+        "body": "<h2>Context</h2><p>iwc-procurations.be is the proxy-voting encoding platform for Belgium’s 2024 elections, built within Imprimerie Wallonne des Communes for municipal administrations.</p><h2>My contribution</h2><p>Full-stack developer and webmaster on the project: application development in Laravel 11, release to production and maintenance.</p><h2>The encoding assistant</h2><p>A proxy form is filled field by field, and every answer constrains the next. The application walks the clerk through it and rules out impossible combinations at entry time, rather than letting the error surface at the count.</p><h2>Export in the state format</h2><p>Data comes out as Excel in the format the Belgian administration expects, with no manual rework between the platform and the official file.</p><h2>Adoption</h2><p>63 of the 133 municipalities concerned adopted the platform.</p>"
+      },
+      "nl": {
+        "title": "iwc-procurations.be",
+        "excerpt": "Platform voor het encoderen van stemvolmachten voor de Belgische verkiezingen van 2024. Ingevoerd door 63 van de 133 betrokken gemeenten.",
+        "body": "<h2>Context</h2><p>iwc-procurations.be is het platform voor het encoderen van stemvolmachten voor de Belgische verkiezingen van 2024, gebouwd binnen Imprimerie Wallonne des Communes voor de gemeentebesturen.</p><h2>Mijn bijdrage</h2><p>Full-stack ontwikkelaar en webmaster van het project: applicatieontwikkeling in Laravel 11, indienststelling en onderhoud.</p><h2>De invoerassistent</h2><p>Een volmacht wordt veld per veld ingevuld, en elk antwoord bepaalt het volgende. De toepassing leidt de invoer stap voor stap en sluit onmogelijke combinaties uit tijdens het invoeren, in plaats van de fout pas bij de telling te laten opduiken.</p><h2>Export in het formaat van de staat</h2><p>De gegevens komen eruit als Excel in het formaat dat de Belgische administratie verwacht, zonder handmatig overtypen tussen het platform en het officiële dossier.</p><h2>Invoering</h2><p>63 van de 133 betrokken gemeenten hebben het platform ingevoerd.</p>"
+      },
+      "de": {
+        "title": "iwc-procurations.be",
+        "excerpt": "Plattform zur Erfassung von Wahlvollmachten für die belgischen Wahlen 2024. Von 63 der 133 betroffenen Gemeinden eingeführt.",
+        "body": "<h2>Kontext</h2><p>iwc-procurations.be ist die Plattform zur Erfassung von Wahlvollmachten für die belgischen Wahlen 2024, entwickelt bei der Imprimerie Wallonne des Communes für die Gemeindeverwaltungen.</p><h2>Mein Beitrag</h2><p>Full-Stack-Entwickler und Webmaster des Projekts: Anwendungsentwicklung in Laravel 11, Produktivstellung und Wartung.</p><h2>Der Erfassungsassistent</h2><p>Eine Vollmacht wird Feld für Feld ausgefüllt, und jede Antwort bestimmt die nächste. Die Anwendung führt Schritt für Schritt durch die Eingabe und schließt unmögliche Kombinationen bereits bei der Erfassung aus, statt den Fehler erst bei der Auszählung sichtbar werden zu lassen.</p><h2>Export im Format des Staates</h2><p>Die Daten werden als Excel in dem von der belgischen Verwaltung erwarteten Format ausgegeben, ohne manuelle Nacharbeit zwischen Plattform und offizieller Akte.</p><h2>Einführung</h2><p>63 der 133 betroffenen Gemeinden haben die Plattform eingeführt.</p>"
+      }
+    }
+  }
+]

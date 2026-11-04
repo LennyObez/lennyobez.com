@@ -1,0 +1,1017 @@
+@charset "UTF-8";
+
+.hd-shell {
+  position: relative;
+}
+.hd-top {
+  align-items: center;
+  -webkit-backdrop-filter: blur(14px) saturate(1.3);
+  backdrop-filter: blur(14px) saturate(1.3);
+  background: color-mix(in oklab, var(--color-bg) 84%, transparent);
+  block-size: 56px;
+  border-block-end: 1px solid var(--color-border-subtle);
+  color: var(--color-text);
+  display: flex;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  gap: var(--space-6);
+  inset-block-start: 0;
+  justify-content: space-between;
+  letter-spacing: var(--tracking-widest);
+  padding-inline: clamp(var(--space-4), 4vw, var(--space-16));
+  position: sticky;
+  text-transform: uppercase;
+  z-index: var(--z-nav);
+}
+.hd-top__meta {
+  color: var(--color-text-tertiary);
+}
+
+.hd-rail {
+  align-items: baseline;
+  background: var(--color-bg-alt);
+  border-block: 1px solid var(--color-border-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  padding: var(--space-6) clamp(var(--space-4), 5vw, var(--space-16));
+}
+.hd-rail__no {
+  color: var(--accent-light);
+  font-family: var(--font-mono);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-tight);
+}
+.hd-rail__name {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-tight);
+}
+.hd-rail__desc {
+  color: var(--color-text-tertiary);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wide);
+  margin-inline-start: auto;
+  max-inline-size: 52ch;
+  text-align: end;
+}
+
+.hd-frame {
+  background: var(--color-bg);
+  isolation: isolate;
+  overflow: clip;
+  position: relative;
+}
+
+.home-glow {
+  background-color: var(--accent-glow);
+  block-size: 46vh;
+  inset-block-start: 0;
+  inset-inline: 0;
+  -webkit-mask-image: radial-gradient(
+    ellipse 70% 90% at var(--glow-x) var(--glow-y),
+    #000 0%,
+    transparent 68%
+  );
+  mask-image: radial-gradient(
+    ellipse 70% 90% at var(--glow-x) var(--glow-y),
+    #000 0%,
+    transparent 68%
+  );
+  min-block-size: 300px;
+  pointer-events: none;
+  position: absolute;
+  transition: background-color var(--duration-slow) var(--ease-out);
+  z-index: 0;
+  --glow-x: 50%;
+  --glow-y: 8%;
+}
+
+/* The home content frame neutralises link colour, but the global header
+   (.site-header: section-bar + main-nav) keeps its own colours and hovers. */
+.hd-frame a:not(.footer a):not(.site-header a) {
+  color: inherit;
+}
+.hd-frame a:not(.footer a):not(.site-header a):hover {
+  color: inherit;
+}
+
+.home-nav {
+  align-items: center;
+  block-size: var(--nav-h);
+  display: flex;
+  gap: var(--space-8);
+  padding-inline: clamp(var(--space-5), 4vw, var(--space-12));
+  position: relative;
+  z-index: 3;
+}
+.home-nav__logo {
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-tight);
+}
+.home-nav__logo i {
+  color: var(--accent-light);
+  font-style: normal;
+}
+.home-nav__links {
+  display: flex;
+  gap: var(--space-6);
+  margin-inline-start: auto;
+}
+.home-nav__links a {
+  color: var(--color-text-secondary);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+}
+.home-nav__links a:hover {
+  color: var(--color-text);
+}
+
+.home-positioning {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+}
+.home-positioning span {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-medium);
+}
+.home-positioning .sep {
+  color: var(--color-text-tertiary);
+}
+
+.home-cred {
+  color: var(--color-text-tertiary);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wide);
+  line-height: var(--leading-relaxed);
+  max-inline-size: 70ch;
+}
+.home-cred b {
+  color: var(--color-text-secondary);
+  font-weight: var(--weight-medium);
+}
+
+.latest {
+  background: var(--color-border);
+  border-block: 1px solid var(--color-border);
+  display: grid;
+  gap: 1px;
+  grid-template-columns: repeat(3, 1fr);
+}
+@media (--bp-lg-down) {
+  .latest {
+    grid-template-columns: 1fr;
+  }
+}
+.latest__item {
+  align-content: start;
+  background: var(--color-bg);
+  display: grid;
+  gap: var(--space-2);
+  padding: clamp(var(--space-5), 3vw, var(--space-8));
+  position: relative;
+  transition: background var(--duration-normal) var(--ease-out);
+}
+.latest__item::before {
+  background: var(--accent);
+  block-size: 2px;
+  content: '';
+  inline-size: 0;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  position: absolute;
+  transition: inline-size var(--duration-normal) var(--ease-out);
+}
+.latest__item:hover {
+  background: var(--color-surface);
+}
+.latest__item:hover::before {
+  inline-size: 100%;
+}
+.latest__kicker {
+  align-items: center;
+  color: var(--accent-light);
+  display: inline-flex;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  gap: var(--space-2);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+}
+.latest__title {
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-tight);
+}
+.latest__meta {
+  color: var(--color-text-tertiary);
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.home-wordmark {
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-weight: var(--weight-bold);
+  letter-spacing: -0.04em;
+  line-height: 0.9;
+}
+
+.triptych {
+  position: relative;
+}
+.triptych__stage {
+  block-size: calc(100vh - var(--header-h));
+  display: flex;
+}
+@media (--bp-lg-down) {
+  .triptych__stage {
+    block-size: auto;
+    flex-direction: column;
+    min-block-size: 0;
+  }
+}
+.triptych__zone {
+  background: linear-gradient(180deg, transparent 30%, var(--accent-faint)), var(--color-bg);
+  color: inherit;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-inline-size: 0;
+  overflow: hidden;
+  padding: clamp(var(--space-6), 3vw, var(--space-12));
+  position: relative;
+  text-align: start;
+  transition:
+    flex var(--duration-slow) var(--ease-out),
+    background var(--duration-normal) var(--ease-out);
+}
+@media (--bp-lg-down) {
+  .triptych__zone {
+    min-block-size: 40vh;
+  }
+}
+.triptych__zone::after {
+  background: var(--accent);
+  block-size: 3px;
+  content: '';
+  inset-block-start: 0;
+  inset-inline: 0;
+  position: absolute;
+  transform: scaleX(0.18);
+  transform-origin: left;
+  transition: transform var(--duration-slow) var(--ease-out);
+  z-index: 3;
+}
+.triptych__zone:hover,
+.triptych__zone:focus-visible {
+  background: linear-gradient(180deg, transparent 10%, var(--accent-faint)), var(--color-surface);
+  flex: 2.4;
+  outline: none;
+}
+.triptych__zone:hover .triptych__world,
+.triptych__zone:focus-visible .triptych__world {
+  font-size: clamp(var(--text-4xl), 5vw, var(--text-6xl));
+}
+/* Hovering (or keyboard-focusing) one world softly dims the other two so the
+   choice reads instantly. Pointer-hover devices only; nothing under reduced
+   motion (the brightness swing would still be a movement-like change). */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .triptych__zone {
+    transition:
+      flex var(--duration-slow) var(--ease-out),
+      background var(--duration-normal) var(--ease-out),
+      filter var(--duration-normal) var(--ease-out);
+  }
+  .triptych__stage:has(.triptych__zone:hover) .triptych__zone:not(:hover),
+  .triptych__stage:has(.triptych__zone:focus-visible) .triptych__zone:not(:focus-visible):not(:hover) {
+    filter: brightness(0.7) saturate(0.85);
+  }
+}
+.triptych__zone:hover::after,
+.triptych__zone:focus-visible::after {
+  transform: scaleX(1);
+}
+/* World photos are real <img> (indexable, with alt) behind the text; object-fit: cover on
+   the 6:5 crop reveals more WIDTH without zoom when a zone expands. Back to front: photo +
+   scrim (z0), world glow (::before, z1, flares on hover), text (z2), accent bar (::after, z3). */
+.triptych__zone[data-world] {
+  color: #fff;
+  isolation: isolate;
+}
+.triptych__photo {
+  display: block;
+  inset: 0;
+  position: absolute;
+  z-index: 0;
+}
+.triptych__photo img {
+  block-size: 100%;
+  display: block;
+  inline-size: 100%;
+  object-fit: cover;
+}
+.triptych__photo::after {
+  background: linear-gradient(
+    180deg,
+    rgba(13, 13, 26, 0.06) 0%,
+    rgba(13, 13, 26, 0.13) 42%,
+    rgba(13, 13, 26, 0.42) 78%,
+    rgba(13, 13, 26, 0.8) 100%
+  );
+  content: '';
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+}
+.triptych__zone[data-world] > :not(.triptych__photo) {
+  position: relative;
+  z-index: 2;
+}
+.triptych__zone[data-world]::before {
+  /* a living world-colour light: it flickers in intensity and breathes in
+     height like firelight (no flames), and flares brighter on hover. */
+  animation: ember 7.5s ease-in-out infinite;
+  background: radial-gradient(
+    150% 78% at 50% 125%,
+    color-mix(in oklab, var(--accent) 72%, transparent) 0%,
+    transparent 58%
+  );
+  content: '';
+  inset: 0;
+  opacity: 0.5;
+  pointer-events: none;
+  position: absolute;
+  transform-origin: 50% 100%; /* the light source sits at the bottom */
+  transition: filter var(--duration-slow) var(--ease-out);
+  z-index: 1; /* above the photo+scrim, below the text */
+}
+.triptych__zone[data-world='photography']::before {
+  animation-delay: -2.6s;
+}
+.triptych__zone[data-world='explore']::before {
+  animation-delay: -4.7s;
+}
+.triptych__zone[data-world]:hover::before,
+.triptych__zone[data-world]:focus-within::before {
+  filter: brightness(1.55) saturate(1.12);
+}
+@keyframes ember {
+  0%,
+  100% {
+    opacity: 0.42;
+    transform: scaleY(1);
+  }
+  20% {
+    opacity: 0.58;
+    transform: scaleY(1.05);
+  }
+  38% {
+    opacity: 0.4;
+    transform: scaleY(0.98);
+  }
+  56% {
+    opacity: 0.6;
+    transform: scaleY(1.07);
+  }
+  74% {
+    opacity: 0.46;
+    transform: scaleY(1.01);
+  }
+  88% {
+    opacity: 0.53;
+    transform: scaleY(1.04);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .triptych__zone[data-world]::before {
+    animation: none;
+    opacity: 0.5;
+    transition: none;
+  }
+}
+.triptych__zone[data-world] .triptych__world {
+  color: #fff;
+  text-shadow:
+    0 1px 12px rgba(0, 0, 0, 0.55),
+    0 1px 2px rgba(0, 0, 0, 0.4);
+}
+.triptych__zone[data-world] .triptych__role {
+  color: rgba(255, 255, 255, 0.82);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
+}
+.triptych__zone[data-world] .triptych__no {
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
+}
+.triptych__zone[data-world] .triptych__featured,
+.triptych__zone[data-world] .triptych__reveal {
+  color: rgba(255, 255, 255, 0.88);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
+}
+.triptych__no {
+  color: var(--accent-light);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wider);
+}
+.triptych__world {
+  font-family: var(--font-heading);
+  font-size: clamp(var(--text-xl), 2.6vw, var(--text-3xl));
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-tight);
+  line-height: 1;
+  margin-block: var(--space-4) var(--space-2);
+  transition: font-size var(--duration-slow) var(--ease-out);
+  white-space: nowrap;
+}
+.triptych__role {
+  color: var(--color-text-tertiary);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+}
+.triptych__reveal {
+  max-block-size: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition:
+    max-block-size var(--duration-slow) var(--ease-out),
+    opacity var(--duration-normal) var(--ease-out),
+    margin var(--duration-slow) var(--ease-out);
+}
+.triptych__zone:hover .triptych__reveal,
+.triptych__zone:focus-visible .triptych__reveal {
+  margin-block-start: var(--space-6);
+  max-block-size: 200px;
+  opacity: 1;
+}
+/* Touch devices have no hover: keep the pitch + CTA always visible, or mobile
+   visitors never see the world cards' argument. */
+@media (hover: none) {
+  .triptych__reveal {
+    margin-block-start: var(--space-6);
+    max-block-size: none;
+    opacity: 1;
+  }
+}
+.triptych__featured {
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+}
+.triptych__cta {
+  align-items: center;
+  color: var(--accent-light);
+  display: inline-flex;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  gap: var(--space-2);
+  letter-spacing: var(--tracking-wider);
+  margin-block-start: var(--space-4);
+  text-transform: uppercase;
+}
+
+.triptych__overlay {
+  backface-visibility: hidden;
+  inset-block-start: var(--nav-h);
+  inset-inline: 0;
+  padding: clamp(var(--space-6), 4vw, var(--space-16));
+  pointer-events: none;
+  position: absolute;
+  text-align: center;
+  /* very subtle pointer-driven 3D lean: vars set by spectilt.js, flat at rest, off under reduced motion */
+  transform: perspective(1200px) rotateX(calc(var(--rx, 0deg) * 0.6))
+    rotateY(calc(var(--ry, 0deg) * 0.6));
+  transform-style: preserve-3d;
+  will-change: transform;
+  z-index: 2;
+}
+@media (prefers-reduced-motion: reduce) {
+  .triptych__overlay {
+    transform: none;
+  }
+}
+/* desktop: center the wordmark vertically in the tri stage; mobile keeps it
+   top-pinned, where the zones stack tall */
+@media (--bp-lg-up) {
+  /* span the stage but raise the bottom by the header height so the content
+     centers on the VIEWPORT (not the below-header stage); otherwise the bottom
+     zone labels leave more empty space above and it reads as too low. */
+  .triptych__overlay {
+    align-content: center;
+    display: grid;
+    inset-block: 0 var(--header-h);
+    justify-items: center;
+  }
+}
+.triptych__overlay .home-wordmark {
+  font-size: clamp(2.6rem, 9vw, 7rem);
+}
+.triptych__overlay .home-positioning {
+  color: var(--color-text-secondary);
+  font-size: clamp(var(--text-base), 2vw, var(--text-xl));
+  justify-content: center;
+  margin-block-start: var(--space-5);
+}
+/* the wordmark overlay floats over the dimmed photo zones → force light in both
+   themes (.home-wordmark carries its own color: var(--color-text), so override it) */
+.triptych__overlay {
+  color: #fff;
+}
+.triptych__overlay .home-wordmark {
+  color: #fff;
+  text-shadow:
+    0 2px 36px rgba(0, 0, 0, 0.55),
+    0 1px 4px rgba(0, 0, 0, 0.5);
+}
+.triptych__overlay .home-positioning {
+  color: rgba(255, 255, 255, 0.88);
+  text-shadow: 0 1px 14px rgba(0, 0, 0, 0.55);
+}
+/* portrait/mobile: the zones stack vertically, so the wordmark overlay leaves its
+   absolute float and sits as a normal block ABOVE the zones (theme-aware text,
+   no white-on-photo shadows since it sits on the page background). */
+@media (--bp-lg-down) {
+  .triptych__overlay {
+    padding: var(--space-12) var(--space-6) var(--space-4);
+    position: static;
+    transform: none;
+  }
+  .triptych__overlay,
+  .triptych__overlay .home-wordmark,
+  .triptych__overlay .home-positioning {
+    color: var(--color-text);
+    text-shadow: none;
+  }
+  .triptych__overlay .home-positioning {
+    color: var(--color-text-secondary);
+  }
+}
+
+.cine__hero {
+  display: grid;
+  min-block-size: 78vh;
+  padding: clamp(var(--space-12), 8vw, var(--space-32)) var(--space-6);
+  place-items: center;
+  position: relative;
+  text-align: center;
+  z-index: 1;
+}
+.cine__kicker {
+  color: var(--accent-light);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  letter-spacing: var(--tracking-widest);
+  margin-block-end: var(--space-8);
+  text-transform: uppercase;
+}
+.cine__wordmark {
+  font-size: clamp(3.4rem, 16vw, 13rem);
+}
+.cine__positioning {
+  color: var(--color-text-secondary);
+  font-size: clamp(var(--text-base), 2.4vw, var(--text-2xl));
+  justify-content: center;
+  margin-block-start: var(--space-8);
+}
+.cine__cred {
+  margin-block-start: var(--space-8);
+  margin-inline: auto;
+  text-align: center;
+}
+.cine__worlds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  justify-content: center;
+  margin-block-start: clamp(var(--space-8), 4vw, var(--space-16));
+}
+.cine__world {
+  align-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  color: var(--color-text-secondary);
+  display: inline-flex;
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  gap: var(--space-3);
+  letter-spacing: var(--tracking-wide);
+  padding: var(--space-4) var(--space-6);
+  transition:
+    border-color var(--duration-normal) var(--ease-out),
+    color var(--duration-normal) var(--ease-out),
+    background-color var(--duration-normal) var(--ease-out);
+}
+.cine__world:hover,
+.cine__world:focus-visible {
+  background: var(--accent-faint);
+  border-color: var(--accent);
+  color: var(--color-text);
+  outline: none;
+}
+.cine__world .dot {
+  block-size: 9px;
+  border-radius: 50%;
+  inline-size: 9px;
+}
+.cine__panels {
+  background: var(--color-border);
+  display: grid;
+  gap: 1px;
+  grid-template-columns: repeat(3, 1fr);
+  position: relative;
+  z-index: 1;
+}
+@media (--bp-lg-down) {
+  .cine__panels {
+    grid-template-columns: 1fr;
+  }
+}
+.cine__panel {
+  align-content: start;
+  background: var(--color-bg);
+  display: grid;
+  gap: var(--space-4);
+  overflow: hidden;
+  padding: clamp(var(--space-8), 4vw, var(--space-16));
+  position: relative;
+  transition:
+    background var(--duration-normal) var(--ease-out),
+    transform var(--duration-normal) var(--ease-out);
+}
+.cine__panel::before {
+  background: var(--accent);
+  content: '';
+  inline-size: 3px;
+  inset-block: 0;
+  inset-inline-start: 0;
+  position: absolute;
+  transition: inline-size var(--duration-normal) var(--ease-out);
+}
+.cine__panel:hover,
+.cine__panel:focus-visible {
+  background: var(--color-surface);
+  outline: none;
+}
+.cine__panel:hover::before,
+.cine__panel:focus-visible::before {
+  inline-size: 7px;
+}
+.cine__panel-world {
+  font-family: var(--font-heading);
+  font-size: var(--text-3xl);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-tight);
+  transition: color var(--duration-normal) var(--ease-out);
+}
+.cine__panel:hover .cine__panel-world,
+.cine__panel:focus-visible .cine__panel-world {
+  color: var(--accent-light);
+}
+.cine__panel-role {
+  color: var(--accent-light);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+}
+.cine__panel-desc {
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+}
+
+.edi {
+  align-items: stretch;
+  display: grid;
+  gap: clamp(var(--space-6), 3vw, var(--space-12));
+  grid-template-columns: 1.05fr 1fr;
+  padding: clamp(var(--space-6), 4vw, var(--space-16));
+  position: relative;
+  z-index: 1;
+}
+@media (--bp-xl-down) {
+  .edi {
+    grid-template-columns: 1fr;
+  }
+}
+.edi__portrait {
+  background: #0a0a0a;
+  border-radius: var(--radius-lg);
+  min-block-size: 560px;
+  overflow: hidden;
+  position: relative;
+}
+.edi__portrait .ph {
+  align-items: flex-end;
+  background:
+    repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0 2px, transparent 2px 11px),
+    radial-gradient(ellipse 90% 70% at 50% 0%, var(--accent-glow), transparent 60%), #0a0a0a;
+  display: flex;
+  inset: 0;
+  justify-content: flex-start;
+  padding: var(--space-6);
+  position: absolute;
+}
+.edi__portrait .ph span {
+  color: rgba(255, 255, 255, 0.4);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+}
+.edi__col {
+  display: flex;
+  flex-direction: column;
+}
+.edi__wordmark {
+  font-size: clamp(2.6rem, 7vw, 5.5rem);
+}
+.edi__positioning {
+  color: var(--color-text-secondary);
+  font-size: var(--text-lg);
+  margin-block-end: var(--space-8);
+  margin-block-start: var(--space-5);
+}
+.edi__cards {
+  display: grid;
+  gap: var(--space-4);
+  margin-block-start: auto;
+}
+.edi__card {
+  align-items: center;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  display: flex;
+  gap: var(--space-5);
+  overflow: hidden;
+  padding: var(--space-6);
+  position: relative;
+  transition:
+    border-color var(--duration-normal) var(--ease-out),
+    transform var(--duration-normal) var(--ease-out),
+    background-color var(--duration-normal) var(--ease-out);
+}
+.edi__card:hover,
+.edi__card:focus-visible {
+  background: var(--accent-faint);
+  border-color: var(--accent);
+  outline: none;
+  transform: translateX(6px);
+}
+.edi__card--lg {
+  padding-block: var(--space-12);
+}
+.edi__card::before {
+  background: var(--accent);
+  content: '';
+  inline-size: 3px;
+  inset-block: 0;
+  inset-inline-start: 0;
+  position: absolute;
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform var(--duration-normal) var(--ease-out);
+}
+.edi__card:hover::before,
+.edi__card:focus-visible::before {
+  transform: scaleY(1);
+}
+.edi__card-no {
+  color: var(--accent-light);
+  flex: none;
+  font-family: var(--font-mono);
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+  inline-size: 48px;
+}
+.edi__card-body {
+  display: grid;
+  gap: var(--space-1);
+}
+.edi__card-world {
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-tight);
+}
+.edi__card-role {
+  color: var(--color-text-tertiary);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+}
+.edi__card-arrow {
+  color: var(--accent-light);
+  margin-inline-start: auto;
+  transition: transform var(--duration-fast) var(--ease-out);
+}
+.edi__card:hover .edi__card-arrow {
+  transform: translateX(4px);
+}
+
+.home-band {
+  padding-block: clamp(var(--space-8), 4vw, var(--space-16));
+  position: relative;
+  z-index: 1;
+}
+.home-band__grid {
+  align-items: center;
+  display: grid;
+  gap: clamp(var(--space-6), 4vw, var(--space-12));
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+}
+@media (max-width: 860px) {
+  .home-band__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Client logo marquee: each colour logo is tinted to a flat silhouette via CSS mask
+   (--logo-tint), real colours on hover; names sit in sr-only spans so they are crawlable.
+   Hovering a world tints every logo to that world's colour (:has, no JS). */
+.logo-marquee {
+  --logo-tint: var(--color-text-tertiary);
+  cursor: grab;
+  -webkit-mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  min-inline-size: 0;
+  overflow: hidden;
+  position: relative;
+  touch-action: pan-y;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.logo-marquee.is-grabbing {
+  cursor: grabbing;
+}
+.logo-marquee__track {
+  align-items: center;
+  animation: logo-marquee 48s linear infinite;
+  display: flex;
+  inline-size: max-content;
+  list-style: none;
+  margin: 0;
+  padding-block: var(--space-2);
+}
+.logo-marquee:hover .logo-marquee__track,
+.logo-marquee:focus-within .logo-marquee__track {
+  animation-play-state: paused;
+}
+@keyframes logo-marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Optical balance: each logo is sized to a constant AREA, not height, so wide wordmarks and
+   square marks weigh the same; width follows the aspect ratio, so the fixed trailing margin
+   is the only gap. The clamp rule is the fallback; sqrt() gives the true area fit. */
+.cl {
+  block-size: 34px;
+  flex: 0 0 auto;
+  inline-size: clamp(40px, calc(34px * var(--ar)), 120px);
+  margin-inline-end: var(--space-11);
+}
+@supports (width: calc(1px * sqrt(4))) {
+  .cl {
+    block-size: calc(34px / sqrt(var(--ar)));
+    inline-size: calc(34px * sqrt(var(--ar)));
+  }
+}
+.cl__link {
+  block-size: 100%;
+  color: inherit;
+  display: block;
+  inline-size: 100%;
+}
+.cl__link:focus-visible .cl__mono {
+  background: var(--color-text);
+}
+.cl__mono {
+  background: var(--logo-tint);
+  block-size: 100%;
+  display: block;
+  inline-size: 100%;
+  -webkit-mask: var(--logo) center / contain no-repeat;
+  mask: var(--logo) center / contain no-repeat;
+  transition: background-color var(--duration-normal) var(--ease-out);
+}
+
+.cl:hover .cl__mono {
+  background: var(--color-text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-marquee {
+    -webkit-mask: none;
+    mask: none;
+    overflow-x: auto;
+  }
+  .logo-marquee__track {
+    animation: none;
+  }
+  .cl--dup {
+    display: none;
+  }
+}
+.home-band__head {
+  color: var(--color-text-tertiary);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-widest);
+  margin-block-end: var(--space-6);
+  text-transform: uppercase;
+}
+
+.hd-frame .home-nav__logo i,
+.hd-frame .triptych__no,
+.hd-frame .triptych__cta,
+.hd-frame .cine__kicker,
+.hd-frame .cine__panel-role,
+.hd-frame .latest__kicker,
+.hd-frame .edi__card-no {
+  transition: color var(--duration-slow) var(--ease-out);
+}
+.hd-frame .edi__card-arrow {
+  transition:
+    transform var(--duration-fast) var(--ease-out),
+    color var(--duration-slow) var(--ease-out);
+}
+.hd-frame .triptych__zone::after {
+  transition:
+    transform var(--duration-slow) var(--ease-out),
+    background-color var(--duration-slow) var(--ease-out);
+}
+.hd-frame .latest__item::before {
+  transition:
+    inline-size var(--duration-normal) var(--ease-out),
+    background-color var(--duration-slow) var(--ease-out);
+}
+.hd-frame .cine__panel::before {
+  transition:
+    inline-size var(--duration-normal) var(--ease-out),
+    background-color var(--duration-slow) var(--ease-out);
+}
+.hd-frame .edi__card::before {
+  transition:
+    transform var(--duration-normal) var(--ease-out),
+    background-color var(--duration-slow) var(--ease-out);
+}
+
+.hr {
+  opacity: 0;
+  transform: translateY(22px);
+}
+.hr.in {
+  animation: hr-in 600ms var(--ease-out) forwards;
+}
+@keyframes hr-in {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.hr--d1.in {
+  animation-delay: 90ms;
+}
+.hr--d2.in {
+  animation-delay: 180ms;
+}
+.hr--d3.in {
+  animation-delay: 270ms;
+}
+.hr--d4.in {
+  animation-delay: 360ms;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hr,
+  .hr.in {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  .home-glow,
+  .triptych__zone,
+  .latest__item {
+    transition: none;
+  }
+}

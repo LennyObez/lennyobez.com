@@ -1,53 +1,34 @@
 # Contributing
 
-Thanks for your interest in contributing to lennyobez.com.
-
-This is a personal website built on the Pulsar Framework with the Pulsar CMS extension. The source code is publicly available for reference and learning, but the license does not permit cloning, forking, or redistributing the repository. Contributions are welcome through bug reports, feature suggestions, and security disclosures.
+Thanks for your interest in lennyobez.com. This is a personal website, so changes to its content and design
+stay with its author, but bug reports, suggestions and fixes to the code are welcome.
 
 ## How to contribute
 
-- **Bug reports**: open an issue using the bug report template
-- **Feature suggestions**: open an issue using the feature request template
-- **Security vulnerabilities**: report privately via [SECURITY.md](SECURITY.md)
+- **Bugs**: open an issue with the bug report template.
+- **Suggestions**: open an issue with the feature request template.
+- **Fixes**: open a pull request against `main`; small, focused changes are easiest to review.
+- **Security vulnerabilities**: never in a public issue; see [SECURITY.md](SECURITY.md).
 
-## Coding standards
+Code contributions are accepted under the MIT licence of the repository. The site's content is not open for
+reuse: see [LICENSE-CONTENT.md](../LICENSE-CONTENT.md).
 
-The following standards apply to all code in the repository. If you're referencing this project for your own Pulsar-based site, these conventions are worth adopting.
+## Before opening a pull request
 
-### PHP
+Run the checks described in the [README](../README.md#checks); CI runs them too and must pass.
 
-- Every PHP file must start with `<?php` followed by `declare(strict_types=1);`.
-- Prefer explicit dependencies (constructor injection).
-- Follow PER-CS2.0 coding style.
-- Public APIs must be typed and documented.
-- Exceptions must be typed; no silent failures.
+## Conventions
 
-### TypeScript / JavaScript
+- PHP: `declare(strict_types=1);` in every file, full type declarations, `final` and `readonly` classes where
+  possible, constructor injection only, enums over constants for finite sets.
+- JavaScript: vanilla ES modules, no inline event handlers; core content must work without JavaScript.
+- CSS: BEM class names, design tokens (custom properties) for every colour, spacing and type value, logical
+  properties, `prefers-reduced-motion` respected.
+- HTML: semantic elements, a strict heading hierarchy, ARIA only where HTML is not enough.
+- Text: every user-facing string exists in English, French, Dutch and German.
+- Comments: English, one to three lines, explaining why rather than what.
 
-- Prefer TypeScript for all new JS code.
-- Typed linting is preferred; avoid `any`.
-- Keep Node tooling optional for runtime.
+## Commit messages
 
-### HTML / UI
-
-- HTML5 semantic markup only.
-- Accessibility is mandatory: keyboard support, correct labels and focus behavior, minimal and correct ARIA usage.
-- All text-dominant pages must achieve Lighthouse 100/100.
-
-## Commit convention
-
-This project uses [Conventional Commits](https://www.conventionalcommits.org/):
-
-```
-<type>(<scope>): <imperative summary>
-```
-
-**Types:** `feat`, `fix`, `docs`, `perf`, `refactor`, `test`, `ci`, `build`, `chore`, `security`
-
-**Scopes:** `app`, `cms`, `i18n`, `gallery`, `contact`, `rss`, `infra`, `ci`, `docs`
-
-## Security issues
-
-Don't open public issues for vulnerabilities. Report them privately. See [SECURITY.md](SECURITY.md).
-
-Thanks for your interest in lennyobez.com.
+[Conventional Commits](https://www.conventionalcommits.org/): `<type>(<scope>): <imperative summary>`, with
+types `feat`, `fix`, `docs`, `perf`, `refactor`, `test`, `ci`, `build`, `chore` and `security`.

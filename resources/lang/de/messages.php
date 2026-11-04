@@ -1,0 +1,35 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'skip_to_content' => 'Zum Inhalt springen',
+    'cookie_consent_text' => 'Diese Seite verwendet Cookies, um Ihre Erfahrung zu verbessern.',
+    'cookie_consent_accept' => 'Akzeptieren',
+    'cookie_consent_more' => 'Mehr erfahren',
+    'theme_dark' => 'In den dunklen Modus wechseln',
+    'theme_light' => 'In den hellen Modus wechseln',
+    'open_page' => 'Diese Seite öffnen',
+    'open_menu' => 'Menü öffnen',
+    'close_menu' => 'Menü schließen',
+    'view_all' => 'Alle anzeigen',
+    'share' => 'Teilen',
+    'copy_link' => 'Link kopieren',
+    'related' => 'Verwandt',
+    'pagination_prev' => 'Zurück',
+    'pagination_next' => 'Weiter',
+    'all_rights_reserved' => 'Alle Rechte vorbehalten',
+    'built_with' => 'Erstellt mit Pulsar Framework',
+    'download_pdf' => 'PDF herunterladen',
+    'print' => 'Drucken',
+    'external_link' => 'Öffnet in einem neuen Tab',
+    'table_of_contents' => 'Inhaltsverzeichnis',
+    'cal_selected' => 'Ausgewählt',
+    'cal_double_rate' => 'doppelter Tarif',
+    'cal_standard_rate' => 'Standardtarif',
+    'cal_prev_month' => 'Voriger Monat',
+    'cal_next_month' => 'Nächster Monat',
+    'cal_sunday_note' => 'Sonntag / Feiertag, x2 berechnet',
+    'cal_too_soon' => 'Zu früh: Ein Projekt kann nicht innerhalb von :days Tagen geliefert werden',
+'copyright' => '© :year Obez, Lenny Ind.',
+];

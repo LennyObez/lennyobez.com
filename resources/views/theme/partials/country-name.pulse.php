@@ -1,0 +1,2 @@
+{{-- Localized country name for an ISO 3166-1 alpha-2 $code. Falls back to the code. --}}
+@if(($code ?? '') === 'BE')@t('countries.be')@elseif($code === 'LU')@t('countries.lu')@elseif($code === 'FR')@t('countries.fr')@elseif($code === 'NL')@t('countries.nl')@elseif($code === 'DE')@t('countries.de')@elseif($code === 'US')@t('countries.us')@else{{ $code }}@endif

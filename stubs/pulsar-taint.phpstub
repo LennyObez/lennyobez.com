@@ -1,0 +1,74 @@
+<?php
+
+// Framework entry points where visitor data would become dangerous, declared as taint sinks for Psalm.
+
+namespace Pulsar\Database {
+    interface ConnectionInterface
+    {
+        /** @psalm-taint-sink sql $sql */
+        public function query(string $sql, array $bindings = []): Result;
+
+        /** @psalm-taint-sink sql $sql */
+        public function execute(string $sql, array $bindings = []): int;
+    }
+}
+
+namespace Pulsar\Http {
+    final class Response
+    {
+        /** @psalm-taint-sink html $html */
+        public static function html(string $html, \Pulsar\Http\ResponseStatus $status = \Pulsar\Http\ResponseStatus::OK): self {}
+
+        /** @psalm-taint-sink header $url */
+        public static function redirect(string $url, \Pulsar\Http\ResponseStatus $status = \Pulsar\Http\ResponseStatus::Found, ?array $allowedHosts = null): self {}
+    }
+}
+
+// The PSR-7 response the application actually uses.
+namespace Pulsar\Http\Message {
+    class Response implements \Psr\Http\Message\ResponseInterface
+    {
+        /** @psalm-taint-sink html $html */
+        public static function html(string $html, int $status = 200): self {}
+
+        /** @psalm-taint-sink header $url */
+        public static function redirect(string $url, int $status = 302, array $allowedHosts = []): self {}
+
+        /** @psalm-taint-sink file $path */
+        public static function file(string $path, string $contentType = 'application/octet-stream'): self {}
+    }
+}
+
+namespace Pulsar\Mail {
+    final readonly class Message
+    {
+        /**
+         * @psalm-taint-sink header $subject
+         * @psalm-taint-sink header $headers
+         * @psalm-taint-sink html $htmlBody
+         */
+        public function __construct(
+            public Address $from,
+            public array $to,
+            public string $subject,
+            public array $cc = [],
+            public array $bcc = [],
+            public ?Address $replyTo = null,
+            public ?string $htmlBody = null,
+            public ?string $textBody = null,
+            public array $attachments = [],
+            public array $headers = [],
+            public int $priority = 3,
+            public array $metadata = [],
+        ) {}
+    }
+
+    final readonly class Address
+    {
+        /**
+         * @psalm-taint-sink header $email
+         * @psalm-taint-sink header $name
+         */
+        public function __construct(public string $email, public string $name = '') {}
+    }
+}

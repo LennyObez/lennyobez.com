@@ -1,0 +1,429 @@
+@charset "UTF-8";
+/* ============================================================
+   PRECISION NOIR · Explore discipline pages, data-driven (App\Support\Disciplines): fact
+   band, magazine field layout, safety frame, empty field log, cross-link band. The fact
+   band is omitted while every value is null; the safety frame stays sober (never red).
+   ============================================================ */
+
+/* Text-accent AA on light surfaces: the explore --accent-light (#4caf50) fails
+   contrast on the light page, so lift it to the dark green here (page-scoped:
+   this file loads only on these pages). */
+[data-theme='light'][data-section='explore'] {
+  --accent-light: #1e6b33;
+}
+
+/* ---------- hero ---------- */
+/* Identity first (indexed kicker, name, one-line definition), the full-width
+   photo after; text never sits on the photo, so legibility holds for any real
+   image swapped in later. */
+.disc-hero .wrap {
+  display: grid;
+  gap: var(--space-4, 16px);
+  justify-items: start;
+}
+.disc-hero .hero__lead {
+  max-inline-size: 56ch;
+}
+
+/* ---------- photo placeholder ---------- */
+/* Diagonal-stripe frame + mono caption, the site idiom. In production swap
+   .disc-photo__frame for a real <img>/<picture> at the same geometry and keep
+   .disc-photo__cap. */
+.disc-photo {
+  display: grid;
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md, 8px);
+  overflow: hidden;
+  background: var(--color-surface);
+  margin: 0;
+}
+.disc-photo__frame {
+  background: repeating-linear-gradient(-45deg, transparent 0 14px, color-mix(in oklab, var(--color-text-tertiary) 9%, transparent) 14px 15px);
+  display: grid;
+  place-items: center;
+}
+.disc-photo__frame span {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-text-tertiary);
+  padding: var(--space-2) 14px;
+  border: 1px dashed var(--color-border);
+  border-radius: 999px;
+  background: var(--color-bg);
+  text-align: center;
+}
+.disc-photo__cap {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-block-start: 1px dashed var(--color-border-subtle);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: var(--color-text-tertiary);
+}
+.disc-photo__cap .loc {
+  color: var(--color-link);
+}
+.disc-photo--hero {
+  margin-block: clamp(var(--space-6), 3.5vw, var(--space-11)) clamp(var(--space-1), 2vw, var(--space-3));
+  inline-size: 100%;
+  justify-self: stretch;
+}
+.disc-photo--hero .disc-photo__frame {
+  aspect-ratio: 21 / 9;
+}
+
+/* ---------- fact band ---------- */
+/* Flex + wrap, NOT a fixed grid: each fact takes its natural width, so removing
+   one leaves no hole. The template renders the band only when at least one fact
+   has a value (missing-value contract). */
+.disc-facts-sec {
+  padding-block: 0;
+}
+.disc-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px clamp(28px, 4vw, 56px);
+  padding-block: clamp(22px, 3vw, 34px);
+  border-block: 1px solid var(--color-border-subtle);
+}
+.disc-fact {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+}
+.disc-fact__k {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-text-tertiary);
+}
+.disc-fact__v {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: clamp(20px, 2vw, 26px);
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text);
+}
+.disc-fact__v small {
+  font-size: 0.55em;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+  letter-spacing: 0.04em;
+}
+.disc-fact__note {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: var(--color-text-tertiary);
+}
+
+/* ---------- 01 · on the field (magazine) ---------- */
+/* Prose column beside a sticky two-photo column of different aspect ratios.
+   Stacks on mobile. */
+.disc-field {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(var(--space-6), 4vw, var(--space-14));
+  align-items: start;
+}
+.disc-field__prose {
+  display: grid;
+  gap: 14px;
+}
+.disc-field__prose p {
+  color: var(--color-text-secondary);
+  max-inline-size: 58ch;
+}
+.disc-field__prose p b {
+  color: var(--color-text);
+  font-weight: 600;
+}
+/* Scoped under __prose so the color wins over `.disc-field__prose p` (two
+   classes beat class+type) without !important. */
+.disc-field__prose .disc-field__lead {
+  font-size: clamp(16.5px, 1.7vw, 19px);
+  color: var(--color-text);
+}
+.disc-field__photos {
+  position: sticky;
+  inset-block-start: var(--space-6);
+  display: grid;
+  gap: 14px;
+}
+.disc-field__photos .disc-photo--p1 .disc-photo__frame {
+  aspect-ratio: 3 / 4;
+}
+.disc-field__photos .disc-photo--p2 {
+  inline-size: 78%;
+  justify-self: end;
+}
+.disc-field__photos .disc-photo--p2 .disc-photo__frame {
+  aspect-ratio: 3 / 2;
+}
+
+/* ---------- 02 · where and how + safety frame ---------- */
+/* Two equal-level columns. The safety frame is a full column, not a badge. For
+   free solo / urbex the template emits it FIRST (disc-practice--safety), so it
+   leads reading order; the grid keeps two columns at every width. */
+.disc-practice {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(20px, 3vw, 36px);
+  align-items: start;
+}
+.disc-where {
+  display: grid;
+  gap: 14px;
+  align-content: start;
+}
+.disc-where p {
+  color: var(--color-text-secondary);
+  max-inline-size: 58ch;
+}
+/* Scoped under the block so the color wins over `.disc-where p` (two classes
+   beat class+type) without !important. */
+.disc-where .disc-where__note {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.04em;
+  color: var(--color-text-tertiary);
+}
+.disc-where__cta {
+  justify-self: start;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  color: var(--color-link);
+  text-decoration: none;
+}
+.disc-where__cta:hover {
+  color: var(--color-text);
+}
+
+.disc-frame {
+  display: grid;
+  gap: 14px;
+  align-content: start;
+  padding: clamp(20px, 2.4vw, 26px);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg, 12px);
+  background: linear-gradient(180deg, var(--color-surface-raised), var(--color-surface));
+}
+.disc-frame__k {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-text-tertiary);
+}
+.disc-frame p {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+/* Scoped under the block so the color wins over `.disc-frame p` (two classes
+   beat class+type) without !important; the lead keeps the shared paragraph
+   font-size above. */
+.disc-frame .disc-frame__lead {
+  color: var(--color-text);
+}
+.disc-nots {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.disc-nots li {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  font-size: 13.5px;
+  color: var(--color-text-secondary);
+}
+.disc-nots li::before {
+  content: "\00d7"; /* × : neutral, never red, no drama */
+  font-family: var(--font-mono);
+  color: var(--color-text-tertiary);
+  flex: none;
+}
+
+/* ---------- 03 · bridge to the services ---------- */
+.disc-bridge {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 18px clamp(var(--space-6), 4vw, var(--space-12));
+  align-items: center;
+  padding: clamp(24px, 3vw, 36px);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg, 12px);
+  background:
+    radial-gradient(110% 90% at 10% 0%, var(--accent-faint), transparent 55%),
+    linear-gradient(180deg, var(--color-surface-raised), var(--color-surface));
+}
+.disc-bridge__txt {
+  display: grid;
+  gap: 10px;
+}
+.disc-bridge__txt > p {
+  color: var(--color-text-secondary);
+  max-inline-size: 58ch;
+}
+.disc-bridge__list {
+  display: grid;
+  gap: 7px;
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.disc-bridge__list li {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+.disc-bridge__list li::before {
+  content: "";
+  flex: none;
+  inline-size: 7px;
+  block-size: 7px;
+  border-radius: 50%;
+  background: var(--accent-light);
+  translate: 0 -1px;
+}
+.disc-bridge__list a {
+  color: var(--color-text);
+  text-decoration-color: var(--accent-light);
+}
+.disc-bridge__list a:hover {
+  color: var(--accent-light);
+}
+
+/* ---------- 04 · field log (empty state) ---------- */
+.disc-log-state {
+  display: grid;
+  gap: var(--space-2);
+}
+.disc-log-state__label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-text-tertiary);
+}
+.disc-log-empty {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: var(--space-5);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-md, 8px);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  color: var(--color-text-secondary);
+}
+.disc-log-empty i {
+  align-self: center;
+  inline-size: 7px;
+  block-size: 7px;
+  border-radius: 50%;
+  background: var(--accent-light);
+  flex: none;
+  animation: disc-log-pulse 2.2s var(--ease-out, ease-out) infinite;
+}
+@keyframes disc-log-pulse {
+  0% { box-shadow: 0 0 0 0 var(--accent-glow); }
+  70% { box-shadow: 0 0 0 7px rgba(45, 143, 71, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(45, 143, 71, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .disc-log-empty i { animation: none; }
+}
+
+/* ---------- 05 · the five other terrains ---------- */
+.disc-others {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.disc-other {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 10px var(--space-4);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md, 8px);
+  text-decoration: none;
+  color: var(--color-text);
+  background: color-mix(in oklab, var(--color-surface) 55%, transparent);
+  font-weight: 500;
+  font-size: var(--text-sm);
+  transition: border-color 0.2s var(--ease-out, ease-out), translate 0.2s var(--ease-out, ease-out);
+}
+.disc-other:hover {
+  border-color: var(--accent-light);
+  color: var(--color-text);
+  translate: 0 -2px;
+}
+.disc-other .no {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: var(--color-text-tertiary);
+}
+.disc-other:hover .no {
+  color: var(--accent-light);
+}
+.disc-others__more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin-block-start: 14px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+.disc-others__more a {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+}
+.disc-others__more a:hover {
+  color: var(--accent-light);
+}
+
+/* ---------- focus-visible (guarantee AA focus ring on this page) ---------- */
+.disc a:focus-visible,
+.disc .btn:focus-visible {
+  outline: 2px solid var(--accent-light);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ---------- reduced motion for the hover lift ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .disc-other { transition: border-color 0.2s var(--ease-out, ease-out); }
+  .disc-other:hover { translate: none; }
+}
+
+/* ---------- responsive ---------- */
+/* Single-column collapse at --bp-xl (900px): below it the two magazine columns
+   would each drop under about 430px. */
+@media (--bp-xl-down) {
+  .disc-field { grid-template-columns: 1fr; }
+  .disc-field__photos { position: static; }
+  .disc-field__photos .disc-photo--p1 .disc-photo__frame { aspect-ratio: 3 / 2; }
+  .disc-practice { grid-template-columns: 1fr; }
+  .disc-bridge { grid-template-columns: 1fr; }
+}
+@media (--bp-ml-down) {
+  .disc-photo--hero .disc-photo__frame { aspect-ratio: 4 / 3; }
+}

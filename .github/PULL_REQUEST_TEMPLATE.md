@@ -1,29 +1,16 @@
 ## Summary
 
-<!-- What does this PR do? Why is it needed? -->
-
-## Changes
-
-<!-- List the key changes made -->
-
--
+<!-- What does this change do, and why? -->
 
 ## Checklist
 
-- [ ] Tests added/updated
-- [ ] Quality gate passes locally
-- [ ] No new placeholders or TODOs
-- [ ] Documentation updated (if applicable)
-- [ ] Lighthouse scores verified on affected pages
+- [ ] The checks in the README pass locally (PHPStan, PHPUnit, Psalm taint analysis, built assets)
+- [ ] Tests cover the change
+- [ ] User-facing text exists in English, French, Dutch and German
+- [ ] Documentation updated where behaviour changed
 
-## Security impact
+## Security and performance impact
 
-<!-- Describe any security implications, or write "None" -->
-
-None
-
-## Performance impact
-
-<!-- Describe any performance implications, or write "None" -->
+<!-- Describe them, or write "None". -->
 
 None

@@ -1,0 +1,30 @@
+{
+  "name": "lennyobez.com",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Front-end build tooling for lennyobez.com, a multilingual personal website built on the Pulsar Framework.",
+  "scripts": {
+    "build:css": "node build-css.mjs",
+    "build:css:purge": "node build-css.mjs --purge",
+    "build:compress": "node build-precompress.mjs",
+    "build": "node build-css.mjs --purge && node build-precompress.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LennyObez/lennyobez.com.git"
+  },
+  "author": "Lenny Obez <pro@lennyobez.com>",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/LennyObez/lennyobez.com/issues"
+  },
+  "homepage": "https://lennyobez.com",
+  "devDependencies": {
+    "cssnano": "^8.0.2",
+    "postcss": "^8.5.15",
+    "postcss-custom-media": "^12.0.1",
+    "purgecss": "^8.0.0",
+    "terser": "^5.48.0"
+  }
+}

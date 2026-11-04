@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img">
+  <defs>
+    <radialGradient id="g" cx="80%" cy="18%" r="75%">
+      <stop offset="0" stop-color="#4D7AE8" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#4D7AE8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#0D0D1A"/>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <rect x="48" y="48" width="1504" height="904" rx="20" fill="none" stroke="#4D7AE8" stroke-opacity="0.18" stroke-width="2"/>
+  <g fill="none" stroke="#4D7AE8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <!-- the magnifying glass -->
+    <circle cx="760" cy="480" r="130"/>
+    <line x1="856" y1="576" x2="960" y2="680" stroke-width="9"/>
+    <!-- inside the glass: the check mark of the right answers -->
+    <path d="M700 485 l40 42 l80 -84" stroke-width="9"/>
+    <!-- the local marker: a map pin -->
+    <g stroke-opacity="0.5">
+      <path d="M1090 400 a 70 70 0 1 1 140 0 c 0 52 -70 130 -70 130 c 0 0 -70 -78 -70 -130 z"/>
+      <circle cx="1160" cy="400" r="26"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  # Only superseded pull-request runs are cancelled: every main commit keeps the CI result a release needs.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+# No CI job needs media content: checkouts keep LFS pointers; only the release build downloads the media.
+jobs:
+  php:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        with:
+          php-version: '8.5'
+          extensions: ctype, curl, intl, mbstring, pdo_pgsql, sodium, zip
+          coverage: none
+      - run: composer validate --strict
+      - run: composer install --no-interaction --no-progress --prefer-dist
+      - name: Lint
+        run: find app config database resources routes tests router.php public/index.php -name '*.php' -print0 | xargs -0 -n1 -P4 php -l > /dev/null
+      - name: PHPStan (level max, no baseline)
+        run: vendor/bin/phpstan analyse -c phpstan.neon.dist --no-progress
+      - name: PHPUnit
+        run: vendor/bin/phpunit
+      - name: Taint analysis (visitor input to SQL, HTML, redirects, mail headers)
+        run: vendor/bin/psalm -c psalm.xml.dist --taint-analysis --no-progress --threads=2
+
+  assets:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Every committed media file is an LFS pointer, and no binary is stored as a plain blob
+        run: |
+          bad=$(git ls-files -z | tr '\0' '\n' | grep -iE '\.(png|jpe?g|gif|webp|avif|pdf|ico|woff2?|ttf|mp4)$' \
+            | while read -r f; do git cat-file -p "HEAD:$f" | head -c 40 | grep -q '^version https://git-lfs' || echo "$f"; done)
+          binary=$(git ls-files --eol | awk -F '\t' '$1 ~ /^i\/-text / { print $2 }')
+          if [ -n "$bad$binary" ]; then echo "stored as plain blobs:"; echo "$bad"; echo "$binary"; exit 1; fi
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Built CSS/JS match their sources
+        run: |
+          node build-css.mjs --purge
+          git diff --exit-code -- public/assets
+      - name: Build script tests
+        run: node --test 'tests/build/*.test.mjs'
+
+  release-script:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: ShellCheck
+        run: shellcheck -S warning scripts/*.sh

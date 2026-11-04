@@ -1,9 +1,6 @@
-# Auto-detect text files and normalize line endings
-* text=auto
-
-# Ensure shell scripts use LF (required for bash/sh)
-*.sh text eol=lf
-scripts/* text eol=lf
+# Text files are stored and checked out with LF on every platform: the server, CI and every working copy see
+# identical bytes, so release manifests and drift checks never differ by line endings.
+* text=auto eol=lf
 
 # Binary files
 *.png binary
@@ -18,3 +15,22 @@ scripts/* text eol=lf
 *.ttf binary
 *.eot binary
 *.pdf binary
+*.zst binary
+
+# Generated image manifests (var_export output): marked generated, their spacing is the generator's.
+resources/import/images/deliveries/*.php linguist-generated=true -whitespace
+
+# Site media live in Git LFS (requires git-lfs before any commit, or they would be stored as plain blobs).
+# Any path and any letter case: a camera's IMG_0001.JPG must not slip in as a plain blob.
+*.[pP][nN][gG] filter=lfs diff=lfs merge=lfs -text
+*.[jJ][pP][gG] filter=lfs diff=lfs merge=lfs -text
+*.[jJ][pP][eE][gG] filter=lfs diff=lfs merge=lfs -text
+*.[gG][iI][fF] filter=lfs diff=lfs merge=lfs -text
+*.[wW][eE][bB][pP] filter=lfs diff=lfs merge=lfs -text
+*.[aA][vV][iI][fF] filter=lfs diff=lfs merge=lfs -text
+*.[pP][dD][fF] filter=lfs diff=lfs merge=lfs -text
+*.[iI][cC][oO] filter=lfs diff=lfs merge=lfs -text
+*.[wW][oO][fF][fF] filter=lfs diff=lfs merge=lfs -text
+*.[wW][oO][fF][fF]2 filter=lfs diff=lfs merge=lfs -text
+*.[tT][tT][fF] filter=lfs diff=lfs merge=lfs -text
+*.[mM][pP]4 filter=lfs diff=lfs merge=lfs -text

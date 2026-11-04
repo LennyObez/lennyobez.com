@@ -1,0 +1,37 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'dev_clients' => 'Genannte Kunden',
+    'dev_index' => 'Technik, die allem standhält',
+    'dev_projects' => 'Ausgewählte Arbeiten',
+    'dev_open_source' => 'Quelloffen',
+    'dev_services' => 'Wie ich arbeite',
+    'dev_migration' => 'Übernahme Ihrer Online-Präsenz',
+    'dev_support' => 'Ein Ansprechpartner, schnelle Antworten',
+    'dev_tech_stack' => 'Die Werkzeuge, und warum',
+    'dev_stack' => 'Die Technologien und Tools des Alltags',
+    'dev_uses' => 'Tägliche Werkzeuge',
+    'dev_articles' => 'Build-Notizen',
+    'photo_index' => 'Die Kunst des Lichts',
+    'photo_galleries' => 'Die Arbeiten, auf Schwarz',
+    'photo_bts' => 'Setups und Resultate',
+    'photo_services' => 'Shootings und Ergebnisse',
+    'quote_calculator' => 'Angebotsrechner',
+    'plans' => 'Pakete und Preise',
+    'photo_booking' => 'Buchungsanfrage',
+    'photo_articles' => 'Feld- und Studionotizen',
+    'explore_index' => 'Beherrschung des Unerwarteten',
+    'explore_articles' => 'Feldnotizen',
+    'explore_locations' => 'Erkundete Orte',
+    'explore_gear' => 'Was ich mitnehme',
+    'about' => 'Ein Kopf, drei Disziplinen',
+    'resume' => 'Lebenslauf',
+    'colophon' => 'Wie das gebaut ist',
+    'legal' => 'Datenschutz und Bedingungen',
+    'sitemap' => 'Alles an einem Ort',
+    'blog' => 'Notizen und Berichte',
+    'contact' => 'Sprechen wir',
+    'status' => 'Live-Betriebsstatus',
+];

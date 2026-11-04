@@ -1,0 +1,37 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'dev_index' => 'Battle-tested engineering',
+    'dev_projects' => 'Selected work',
+    'dev_clients' => 'Named clients',
+    'dev_open_source' => 'In the open',
+    'dev_services' => 'How I work',
+    'dev_migration' => 'Taking over your online presence',
+    'dev_support' => 'One contact, fast answers',
+    'dev_tech_stack' => 'The tools, and why',
+    'dev_stack' => 'The technologies and tools I use daily',
+    'dev_uses' => 'Daily drivers',
+    'dev_articles' => 'Build notes',
+    'photo_index' => 'The art of light',
+    'photo_galleries' => 'The work, on black',
+    'photo_bts' => 'Setups and finals',
+    'photo_services' => 'Shoots and deliverables',
+    'quote_calculator' => 'Quote calculator',
+    'plans' => 'Plans and pricing',
+    'photo_booking' => 'Booking enquiry',
+    'photo_articles' => 'Field and studio notes',
+    'explore_index' => 'Mastery of the unexpected',
+    'explore_articles' => 'Field notes',
+    'explore_locations' => 'Scouted spots',
+    'explore_gear' => 'What I carry',
+    'about' => 'One mind, three disciplines',
+    'resume' => 'Curriculum vitae',
+    'colophon' => 'How this is built',
+    'legal' => 'Privacy and terms',
+    'sitemap' => 'Everything, in one place',
+    'blog' => 'Notes and field reports',
+    'contact' => 'Let us talk',
+    'status' => 'Live operational status',
+];

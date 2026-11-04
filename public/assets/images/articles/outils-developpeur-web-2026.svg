@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img">
+  <defs>
+    <radialGradient id="g" cx="80%" cy="18%" r="75%">
+      <stop offset="0" stop-color="#4D7AE8" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#4D7AE8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#0D0D1A"/>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <rect x="48" y="48" width="1504" height="904" rx="20" fill="none" stroke="#4D7AE8" stroke-opacity="0.18" stroke-width="2"/>
+  <g fill="none" stroke="#4D7AE8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="560" y="360" width="300" height="280" rx="12" stroke-opacity="0.4"/>
+    <line x1="560" y1="408" x2="860" y2="408" stroke-opacity="0.4"/>
+    <circle cx="590" cy="384" r="7" stroke-opacity="0.4"/><circle cx="614" cy="384" r="7" stroke-opacity="0.4"/>
+    <g stroke-opacity="0.5" stroke-width="6"><path d="M604 452 l40 40 m0 -40 l-40 40"/><path d="M694 452 l40 40 m0 -40 l-40 40"/><path d="M604 542 l40 40 m0 -40 l-40 40"/></g>
+    <rect x="800" y="330" width="320" height="300" rx="12"/>
+    <line x1="800" y1="380" x2="1120" y2="380" stroke-opacity="0.6"/>
+    <line x1="840" y1="430" x2="980" y2="430" stroke-opacity="0.6"/>
+    <line x1="840" y1="472" x2="1060" y2="472" stroke-opacity="0.6"/>
+    <line x1="840" y1="514" x2="1000" y2="514" stroke-opacity="0.6"/>
+    <line x1="840" y1="556" x2="920" y2="556" stroke-width="9"/><line x1="936" y1="540" x2="936" y2="572" stroke-width="9"/>
+  </g>
+</svg>

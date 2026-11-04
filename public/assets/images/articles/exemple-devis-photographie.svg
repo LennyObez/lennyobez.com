@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img">
+  <defs>
+    <radialGradient id="g" cx="80%" cy="18%" r="75%">
+      <stop offset="0" stop-color="#4D7AE8" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#4D7AE8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="#0D0D1A"/>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <rect x="48" y="48" width="1504" height="904" rx="20" fill="none" stroke="#4D7AE8" stroke-opacity="0.18" stroke-width="2"/>
+  <g fill="none" stroke="#4D7AE8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <!-- the itemised quote -->
+    <rect x="520" y="280" width="360" height="440" rx="18"/>
+    <g stroke-opacity="0.5">
+      <line x1="576" y1="370" x2="824" y2="370"/>
+      <line x1="576" y1="434" x2="770" y2="434"/>
+      <line x1="576" y1="498" x2="800" y2="498"/>
+    </g>
+    <line x1="576" y1="640" x2="824" y2="640" stroke-width="9"/>
+    <!-- the camera: body, lens and shutter button -->
+    <rect x="950" y="440" width="330" height="230" rx="22"/>
+    <circle cx="1115" cy="555" r="70"/>
+    <circle cx="1115" cy="555" r="34" stroke-opacity="0.5"/>
+    <path d="M1010 440 l24 -40 h60 l24 40" stroke-opacity="0.5"/>
+    <line x1="1236" y1="486" x2="1252" y2="486" stroke-width="9"/>
+  </g>
+</svg>

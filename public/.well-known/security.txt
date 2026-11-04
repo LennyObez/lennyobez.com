@@ -1,0 +1,4 @@
+Contact: mailto:security@lennyobez.com
+Expires: 2027-06-25T00:00:00.000Z
+Preferred-Languages: en, fr, nl, de
+Canonical: https://lennyobez.com/.well-known/security.txt

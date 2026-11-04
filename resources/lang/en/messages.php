@@ -1,0 +1,35 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'skip_to_content' => 'Skip to content',
+    'cookie_consent_text' => 'This site uses cookies to improve your experience.',
+    'cookie_consent_accept' => 'Accept',
+    'cookie_consent_more' => 'Learn more',
+    'theme_dark' => 'Switch to dark mode',
+    'theme_light' => 'Switch to light mode',
+    'open_page' => 'Open this page',
+    'open_menu' => 'Open menu',
+    'close_menu' => 'Close menu',
+    'view_all' => 'View all',
+    'share' => 'Share',
+    'copy_link' => 'Copy link',
+    'related' => 'Related',
+    'pagination_prev' => 'Previous',
+    'pagination_next' => 'Next',
+    'all_rights_reserved' => 'All rights reserved',
+    'built_with' => 'Built with Pulsar Framework',
+    'download_pdf' => 'Download PDF',
+    'print' => 'Print',
+    'external_link' => 'Opens in a new tab',
+    'table_of_contents' => 'Table of contents',
+    'cal_selected' => 'Selected',
+    'cal_double_rate' => 'double rate',
+    'cal_standard_rate' => 'standard rate',
+    'cal_prev_month' => 'Previous month',
+    'cal_next_month' => 'Next month',
+    'cal_sunday_note' => 'Sunday / public holiday, charged x2',
+    'cal_too_soon' => 'Too soon: I cannot deliver a project inside :days days',
+'copyright' => '© :year Obez, Lenny Ind.',
+];

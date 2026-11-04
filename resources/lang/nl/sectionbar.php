@@ -1,0 +1,37 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'dev_clients' => 'Vermelde klanten',
+    'dev_index' => 'Engineering die alles doorstaat',
+    'dev_projects' => 'Geselecteerd werk',
+    'dev_open_source' => 'In de openbaarheid',
+    'dev_services' => 'Hoe ik werk',
+    'dev_migration' => 'Overname van uw online aanwezigheid',
+    'dev_support' => 'Eén aanspreekpunt, snelle antwoorden',
+    'dev_tech_stack' => 'De tools, en waarom',
+    'dev_stack' => 'De technologieën en tools van elke dag',
+    'dev_uses' => 'Dagelijks gebruik',
+    'dev_articles' => 'Bouwnotities',
+    'photo_index' => 'De kunst van het licht',
+    'photo_galleries' => 'Het werk, op zwart',
+    'photo_bts' => 'Opstellingen en resultaten',
+    'photo_services' => 'Shoots en opleveringen',
+    'quote_calculator' => 'Offertecalculator',
+    'plans' => 'Plannen en prijzen',
+    'photo_booking' => 'Reserveringsaanvraag',
+    'photo_articles' => 'Veld- en studionotities',
+    'explore_index' => 'Grip op het onverwachte',
+    'explore_articles' => 'Veldnotities',
+    'explore_locations' => 'Verkende plekken',
+    'explore_gear' => 'Wat ik meeneem',
+    'about' => 'Eén geest, drie disciplines',
+    'resume' => 'Curriculum vitae',
+    'colophon' => 'Hoe dit gebouwd is',
+    'legal' => 'Privacy en voorwaarden',
+    'sitemap' => 'Alles op één plek',
+    'blog' => 'Notities en verslagen',
+    'contact' => 'Laten we praten',
+    'status' => 'Live operationele status',
+];

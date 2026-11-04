@@ -1,0 +1,197 @@
+@charset "UTF-8";
+
+/* ------------------------------------------------------------------------
+   Utilities, the last layer of the cascade: build-css.mjs concatenates fonts -> theme ->
+   components -> screens -> utilities, so each class here beats a single-class component
+   rule by source order alone. Keep it last in GLOBALS; only page stylesheets load after it.
+   ------------------------------------------------------------------------ */
+
+/* --- Typography -------------------------------------------------------- */
+
+.text-xs {
+  font-size: var(--text-xs);
+}
+.text-base {
+  font-size: var(--text-base);
+}
+
+.text-tertiary {
+  color: var(--color-text-tertiary);
+}
+
+.font-semibold {
+  font-weight: var(--weight-semibold);
+}
+
+.uppercase {
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+}
+
+.lead {
+  color: var(--color-text-secondary);
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+}
+
+/* --- Layout ------------------------------------------------------------ */
+
+.container {
+  inline-size: 100%;
+  margin-inline: auto;
+  max-inline-size: var(--max-w-content);
+  padding-inline: var(--space-4);
+}
+
+@media (--bp-lg-up) {
+  .container {
+    padding-inline: var(--space-8);
+  }
+}
+
+.flex {
+  display: flex;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.grid {
+  display: grid;
+}
+
+/* --- Visibility -------------------------------------------------------- */
+
+.sr-only {
+  block-size: 1px;
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  inline-size: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (--bp-lg-down) {
+  /* Documented utility override: !important stays even here, because page stylesheets
+     ($styles) load after app.min.css and a same-specificity display rule there would
+     silently re-show the element. */
+  .hide-mobile {
+    display: none !important;
+  }
+}
+
+/* --- u-* helpers ------------------------------------------------------- */
+
+.u-mt-0 {
+  margin-block-start: 0;
+}
+.u-mt-2 {
+  margin-block-start: var(--space-2);
+}
+.u-mt-3 {
+  margin-block-start: var(--space-3);
+}
+.u-mt-4 {
+  margin-block-start: var(--space-4);
+}
+.u-mt-5 {
+  margin-block-start: var(--space-5);
+}
+.u-mt-6 {
+  margin-block-start: var(--space-6);
+}
+.u-mt-8 {
+  margin-block-start: var(--space-8);
+}
+.u-mt-12 {
+  margin-block-start: var(--space-12);
+}
+.u-mb-4 {
+  margin-block-end: var(--space-4);
+}
+.u-mb-6 {
+  margin-block-end: var(--space-6);
+}
+.u-mb-8 {
+  margin-block-end: var(--space-8);
+}
+.u-mb-12 {
+  margin-block-end: var(--space-12);
+}
+.u-my-6 {
+  margin-block: var(--space-6);
+}
+.u-my-16-8 {
+  margin-block: var(--space-16) var(--space-8);
+}
+/* u-m0 and u-pt-0 / u-pt-8 beat the screens.css .sec-head margin and .section padding
+   (both 0,1,0) by source order alone, so they need no !important; this holds only while
+   no higher-specificity rule sets those properties on the same elements. */
+.u-m0 {
+  margin: 0;
+}
+.u-pt-0 {
+  padding-block-start: 0;
+}
+.u-pt-8 {
+  padding-block-start: var(--space-8);
+}
+.u-pi-0 {
+  padding-inline: 0;
+}
+
+.u-ar-4x5 {
+  aspect-ratio: 4 / 5;
+}
+.u-ar-4x3 {
+  aspect-ratio: 4 / 3;
+}
+.u-ar-3x4 {
+  aspect-ratio: 3 / 4;
+}
+.u-ar-1x1 {
+  aspect-ratio: 1 / 1;
+}
+.u-ar-16x10 {
+  aspect-ratio: 16 / 10;
+}
+.u-ar-3x2 {
+  aspect-ratio: 3 / 2;
+}
+.u-ar-5x4 {
+  aspect-ratio: 5 / 4;
+}
+.u-self-stretch {
+  align-self: stretch;
+}
+
+.u-text-error {
+  color: var(--color-error);
+}
+.u-text-warning {
+  color: var(--color-warning);
+}
+.u-inline-flex {
+  display: inline-flex;
+}
+.u-grid-gap-4 {
+  display: grid;
+  gap: var(--space-4);
+}
+.u-mono-xs {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+.u-track-wide {
+  letter-spacing: var(--tracking-wide);
+}
+.u-text-center {
+  text-align: center;
+}

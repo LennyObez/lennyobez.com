@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Lenny Obez">
+  <rect width="1024" height="1024" fill="#0D0D1A"></rect>
+  <g transform="translate(512 512) scale(30) translate(-16.25 -15.5)">
+    <path fill="#0039CB" fill-rule="evenodd" d="M12.5 15.5A6.5 6.5 0 1 1 25.5 15.5A6.5 6.5 0 1 1 12.5 15.5Z M15.7 15.5A3.3 3.3 0 1 1 22.3 15.5A3.3 3.3 0 1 1 15.7 15.5Z"></path>
+    <path fill="#E2E8F0" d="M7 9H10.5V18.5H15V22H7Z"></path>
+  </g>
+</svg>

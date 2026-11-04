@@ -1,0 +1,1260 @@
+[
+    {
+        "slug": "baltus-beach",
+        "confidence": "partial",
+        "online": false,
+        "year": "2013-2018",
+        "tech": [],
+        "sources": [
+            "https://www.flickr.com/photos/92218439@N04/8382750999/",
+            "https://www.facebook.com/BaltusBeach/",
+            "https://www.lavenir.net/cnt/dmf20130706_00332939",
+            "https://www.lavenir.net/cnt/dmf20180716_01197171/c-etait-le-dernier-baltus-beach"
+        ],
+        "facts": [
+            {
+                "value": "Woody-Wood (Thomas Gillet)",
+                "labels": {
+                    "fr": "Organisateur",
+                    "en": "Organizer",
+                    "nl": "Organisator",
+                    "de": "Veranstalter"
+                }
+            },
+            {
+                "value": "La Roche-en-Ardenne, Belgique",
+                "labels": {
+                    "fr": "Lieu",
+                    "en": "Location",
+                    "nl": "Locatie",
+                    "de": "Ort"
+                }
+            },
+            {
+                "value": "16e édition, juillet 2018",
+                "labels": {
+                    "fr": "Dernière édition",
+                    "en": "Final edition",
+                    "nl": "Laatste editie",
+                    "de": "Letzte Ausgabe"
+                }
+            }
+        ],
+        "translations": {
+            "fr": {
+                "title": "Baltus Beach",
+                "excerpt": "Site web et visuels pour Baltus Beach, un événement de sports sur sable à La Roche-en-Ardenne organisé par Woody-Wood.",
+                "body": "<p>Baltus Beach était un événement de sports sur sable organisé chaque été à La Roche-en-Ardenne, en Belgique, par Woody-Wood (Thomas Gillet). Le programme réunissait beach-volley, pétanque, badminton et football, avec une entrée gratuite et une vocation familiale, et il est devenu l’un des principaux événements sur sable des provinces de Namur et de Luxembourg. La 11e édition s’est tenue en juillet 2013 et la 16e et dernière édition en juillet 2018.</p><p>Chez YnnovaSport, Lenny Obez a réalisé et entretenu le site web et les visuels de l’événement.</p>"
+            },
+            "en": {
+                "title": "Baltus Beach",
+                "excerpt": "Website and visual assets for Baltus Beach, a sand-sports event held in La Roche-en-Ardenne and organized by Woody-Wood.",
+                "body": "<p>Baltus Beach was a sand-sports event held each summer in La Roche-en-Ardenne, Belgium, organized by Woody-Wood (Thomas Gillet). The programme combined beach volleyball, petanque, badminton and football, with free admission and a family focus, and it grew into one of the main sand events in the Namur and Luxembourg provinces. The 11th edition ran in July 2013 and the 16th and final edition took place in July 2018.</p><p>At YnnovaSport, Lenny Obez built and maintained the event's website and visual assets.</p>"
+            },
+            "nl": {
+                "title": "Baltus Beach",
+                "excerpt": "Website en visuals voor Baltus Beach, een zandsportevenement in La Roche-en-Ardenne georganiseerd door Woody-Wood.",
+                "body": "<p>Baltus Beach was een zandsportevenement dat elke zomer in La Roche-en-Ardenne, België, werd georganiseerd door Woody-Wood (Thomas Gillet). Het programma combineerde beachvolleybal, petanque, badminton en voetbal, met gratis toegang en een familiale insteek, en groeide uit tot een van de grootste zandevenementen in de provincies Namen en Luxemburg. De 11e editie vond plaats in juli 2013 en de 16e en laatste editie in juli 2018.</p><p>Bij YnnovaSport bouwde en onderhield Lenny Obez de website en de visuals van het evenement.</p>"
+            },
+            "de": {
+                "title": "Baltus Beach",
+                "excerpt": "Website und visuelle Gestaltung für Baltus Beach, ein Sandsport-Event in La Roche-en-Ardenne, organisiert von Woody-Wood.",
+                "body": "<p>Baltus Beach war ein Sandsport-Event, das jeden Sommer in La Roche-en-Ardenne in Belgien von Woody-Wood (Thomas Gillet) veranstaltet wurde. Das Programm verband Beachvolleyball, Pétanque, Badminton und Fußball bei freiem Eintritt und mit familiärem Charakter und entwickelte sich zu einem der größten Sandevents in den Provinzen Namur und Luxemburg. Die 11. Ausgabe fand im Juli 2013 statt, die 16. und letzte Ausgabe im Juli 2018.</p><p>Bei YnnovaSport erstellte und pflegte Lenny Obez die Website und die visuellen Inhalte des Events.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "Woody-Wood"
+    },
+    {
+        "slug": "brussels-womens-waterpolo",
+        "confidence": "partial",
+        "online": false,
+        "year": "",
+        "tech": [],
+        "sources": [
+            "https://www.facebook.com/waterpolobrusselswomen/",
+            "https://www.sccwaterpolo.be/",
+            "https://www.scc.be/",
+            "https://sport.brussels/en/clubs/swimming-club-calypso-scc/",
+            "https://swim.brussels/en/calypso-2000-swimming-pool/"
+        ],
+        "facts": [
+            {
+                "value": "Swimming Club Calypso (SCC)",
+                "labels": {
+                    "fr": "Client",
+                    "en": "Client",
+                    "nl": "Klant",
+                    "de": "Kunde"
+                }
+            },
+            {
+                "value": "Watermael-Boitsfort, Bruxelles",
+                "labels": {
+                    "fr": "Lieu",
+                    "en": "Location",
+                    "nl": "Locatie",
+                    "de": "Standort"
+                }
+            },
+            {
+                "value": "Water-polo féminin",
+                "labels": {
+                    "fr": "Discipline",
+                    "en": "Discipline",
+                    "nl": "Discipline",
+                    "de": "Disziplin"
+                }
+            }
+        ],
+        "translations": {
+            "en": {
+                "title": "Waterpolo Brussels Women (Calypso)",
+                "excerpt": "Website and visual assets for the only women's water polo team in Brussels, part of Swimming Club Calypso.",
+                "body": "<p>Waterpolo Brussels Women is the women's water polo section of Swimming Club Calypso, presented as the only women's water polo team in Brussels. The club trains and plays at the Calypso 2000 pool in the Trois Tilleuls sports park in Watermael-Boitsfort.</p><p>At YnnovaSport, Lenny Obez built and maintained the team's website and visual assets.</p>"
+            },
+            "fr": {
+                "title": "Waterpolo Brussels Women (Calypso)",
+                "excerpt": "Site web et visuels pour la seule équipe féminine de water-polo de Bruxelles, au sein du Swimming Club Calypso.",
+                "body": "<p>Waterpolo Brussels Women est la section féminine de water-polo du Swimming Club Calypso, présentée comme la seule équipe féminine de water-polo de Bruxelles. Le club s'entraîne et joue à la piscine Calypso 2000, dans le parc sportif des Trois Tilleuls à Watermael-Boitsfort.</p><p>Chez YnnovaSport, Lenny Obez a réalisé et entretenu le site web et les visuels de l'équipe.</p>"
+            },
+            "nl": {
+                "title": "Waterpolo Brussels Women (Calypso)",
+                "excerpt": "Website en visuals voor het enige vrouwenwaterpoloteam van Brussel, onderdeel van Swimming Club Calypso.",
+                "body": "<p>Waterpolo Brussels Women is de vrouwelijke waterpoloafdeling van Swimming Club Calypso en wordt voorgesteld als het enige vrouwenwaterpoloteam van Brussel. De club traint en speelt in het zwembad Calypso 2000 in het sportpark Drie Linden in Watermaal-Bosvoorde.</p><p>Bij YnnovaSport bouwde en onderhield Lenny Obez de website en de visuals van het team.</p>"
+            },
+            "de": {
+                "title": "Waterpolo Brussels Women (Calypso)",
+                "excerpt": "Website und visuelle Inhalte für das einzige Frauen-Wasserballteam Brüssels, Teil des Swimming Club Calypso.",
+                "body": "<p>Waterpolo Brussels Women ist die Frauen-Wasserballabteilung des Swimming Club Calypso und gilt als das einzige Frauen-Wasserballteam in Brüssel. Der Club trainiert und spielt im Schwimmbad Calypso 2000 im Sportpark Trois Tilleuls in Watermael-Boitsfort.</p><p>Bei YnnovaSport erstellte und pflegte Lenny Obez die Website und die visuellen Inhalte des Teams.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "Swimming Club Calypso"
+    },
+    {
+        "slug": "castle-trail",
+        "confidence": "partial",
+        "online": true,
+        "year": "",
+        "tech": [],
+        "sources": [
+            "https://www.sportevents.eu/castle-trail-la-hulpe/",
+            "https://www.sportevents.eu/"
+        ],
+        "facts": [
+            {
+                "value": "La Hulpe, Belgium",
+                "labels": {
+                    "fr": "Lieu",
+                    "en": "Location",
+                    "nl": "Locatie",
+                    "de": "Ort"
+                }
+            },
+            {
+                "value": "Trail running",
+                "labels": {
+                    "fr": "Discipline",
+                    "en": "Discipline",
+                    "nl": "Discipline",
+                    "de": "Disziplin"
+                }
+            },
+            {
+                "value": "Sportevents",
+                "labels": {
+                    "fr": "Organisateur",
+                    "en": "Organizer",
+                    "nl": "Organisator",
+                    "de": "Veranstalter"
+                }
+            }
+        ],
+        "translations": {
+            "fr": {
+                "title": "Castle Trail",
+                "excerpt": "Site web et visuels du Castle Trail, une course de trail organisée par Sportevents à La Hulpe, en Belgique.",
+                "body": "<p>Castle Trail (Castle Trail La Hulpe) est une course de trail organisée par Sportevents à La Hulpe, en Belgique. Le parcours traverse le domaine Solvay autour du château de La Hulpe et la forêt de Soignes, avec départ et arrivée à l'Hotel Dolce.</p><p>Chez YnnovaSport, Lenny Obez a réalisé et entretenu le site web et les visuels de l'événement.</p>"
+            },
+            "en": {
+                "title": "Castle Trail",
+                "excerpt": "Website and visual assets for Castle Trail, a trail running event organized by Sportevents in La Hulpe, Belgium.",
+                "body": "<p>Castle Trail (Castle Trail La Hulpe) is a trail running event organized by Sportevents in La Hulpe, Belgium. The course runs through the Solvay estate around the La Hulpe castle and the Forêt de Soignes, starting and finishing at the Hotel Dolce.</p><p>While working at YnnovaSport, Lenny Obez built and maintained the event's website and visual assets.</p>"
+            },
+            "nl": {
+                "title": "Castle Trail",
+                "excerpt": "Website en visuals voor Castle Trail, een trailrun georganiseerd door Sportevents in La Hulpe, België.",
+                "body": "<p>Castle Trail (Castle Trail La Hulpe) is een trailrun georganiseerd door Sportevents in La Hulpe, België. Het parcours loopt door het Solvaydomein rond het kasteel van La Hulpe en het Zoniënwoud, met start en aankomst bij het Hotel Dolce.</p><p>Bij YnnovaSport bouwde en onderhield Lenny Obez de website en de visuals van het evenement.</p>"
+            },
+            "de": {
+                "title": "Castle Trail",
+                "excerpt": "Website und Bildmaterial für den Castle Trail, einen Traillauf von Sportevents in La Hulpe, Belgien.",
+                "body": "<p>Castle Trail (Castle Trail La Hulpe) ist ein Traillauf, der von Sportevents in La Hulpe, Belgien, veranstaltet wird. Die Strecke führt durch die Domäne Solvay rund um das Schloss von La Hulpe und den Sonienwald, mit Start und Ziel am Hotel Dolce.</p><p>Bei YnnovaSport erstellte und pflegte Lenny Obez die Website und das Bildmaterial der Veranstaltung.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "Sportevents"
+    },
+    {
+        "slug": "colloque-guy-namurois",
+        "confidence": "partial",
+        "online": false,
+        "year": "2022",
+        "tech": [],
+        "sources": [
+            "https://colloquegn.be/",
+            "https://events.uliege.be/sepaps2020/guynamurois/"
+        ],
+        "facts": [
+            {
+                "value": "Université de Liège",
+                "labels": {
+                    "fr": "Organisateur",
+                    "en": "Organiser",
+                    "nl": "Organisator",
+                    "de": "Veranstalter"
+                }
+            },
+            {
+                "value": "Liège, Belgique",
+                "labels": {
+                    "fr": "Lieu",
+                    "en": "Location",
+                    "nl": "Locatie",
+                    "de": "Ort"
+                }
+            },
+            {
+                "value": "Le sport au féminin, sport de demain (2022)",
+                "labels": {
+                    "fr": "5e édition",
+                    "en": "5th edition",
+                    "nl": "5e editie",
+                    "de": "5. Ausgabe"
+                }
+            }
+        ],
+        "translations": {
+            "fr": {
+                "title": "Colloque Guy Namurois",
+                "excerpt": "Site web et visuels du Colloque Guy Namurois, colloque sur les sciences du sport organisé par l'Université de Liège.",
+                "body": "<p>Le Colloque Guy Namurois est un colloque consacré à la préparation physique et aux sciences du sport, organisé par l'Université de Liège. Il se tient à Liège et réunit préparateurs physiques, entraîneurs, enseignants et étudiants en sciences de la motricité.</p><p>Chez YnnovaSport, j'ai réalisé et maintenu le site web de l'événement ainsi que ses visuels. La cinquième édition, en 2022, portait sur le thème « Le sport au féminin, sport de demain ». Le site n'est aujourd'hui plus en ligne.</p>"
+            },
+            "en": {
+                "title": "Colloque Guy Namurois",
+                "excerpt": "Website and visuals for the Colloque Guy Namurois, a sport science conference organised by the University of Liège.",
+                "body": "<p>The Colloque Guy Namurois is a conference on physical preparation and sport science, organised by the University of Liège. Held in Liège, it brings together strength and conditioning coaches, trainers, teachers and sport science students.</p><p>At YnnovaSport I built and maintained the event's website and its visual assets. The fifth edition, in 2022, focused on the theme « Women's sport, sport of tomorrow ». The site is no longer online.</p>"
+            },
+            "nl": {
+                "title": "Colloque Guy Namurois",
+                "excerpt": "Website en visuals voor het Colloque Guy Namurois, een sportwetenschappelijk congres van de Universiteit van Luik.",
+                "body": "<p>Het Colloque Guy Namurois is een congres over fysieke voorbereiding en sportwetenschap, georganiseerd door de Universiteit van Luik. Het vindt plaats in Luik en brengt fysieke trainers, coaches, leraren en studenten bewegingswetenschappen samen.</p><p>Bij YnnovaSport bouwde en onderhield ik de website van het evenement en de bijbehorende visuals. De vijfde editie, in 2022, had als thema « Vrouwensport, sport van morgen ». De website is niet langer online.</p>"
+            },
+            "de": {
+                "title": "Colloque Guy Namurois",
+                "excerpt": "Website und Visuals für das Colloque Guy Namurois, eine sportwissenschaftliche Tagung der Universität Lüttich.",
+                "body": "<p>Das Colloque Guy Namurois ist eine Tagung zu Athletiktraining und Sportwissenschaft, organisiert von der Universität Lüttich. Sie findet in Lüttich statt und bringt Athletiktrainer, Coaches, Lehrkräfte und Studierende der Bewegungswissenschaften zusammen.</p><p>Bei YnnovaSport habe ich die Website der Veranstaltung und ihre visuellen Elemente erstellt und gepflegt. Die fünfte Ausgabe im Jahr 2022 stand unter dem Motto « Frauensport, Sport von morgen ». Die Website ist nicht mehr online.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "Université de Liège"
+    },
+    {
+        "slug": "corrida-emmacralee",
+        "confidence": "minimal",
+        "online": false,
+        "year": "",
+        "tech": [],
+        "sources": [
+            "https://www.iscvise.be/",
+            "https://www.iscvise.be/vie-a-lecole/sports/",
+            "https://www.iscvise.be/?s=corrida"
+        ],
+        "translations": {
+            "fr": {
+                "title": "Corrida Emma Cralée",
+                "excerpt": "Site web et supports visuels de la Corrida Emma Cralée, une course à pied liée à l'Institut du Sacré-Coeur de Visé, réalisés chez YnnovaSport.",
+                "body": "<p>La Corrida Emma Cralée est une corrida, c'est-à-dire une course à pied populaire, liée à l'Institut du Sacré-Coeur de Visé, une école secondaire située à Visé, en Belgique. Chez YnnovaSport, Lenny Obez a construit et maintenu le site web de l'événement ainsi que ses supports visuels.</p><p>Les informations publiques sur cet événement sont limitées, les détails restent donc volontairement factuels.</p>"
+            },
+            "en": {
+                "title": "Corrida Emma Cralée",
+                "excerpt": "Website and visual materials for the Corrida Emma Cralée, a running event linked to the Institut du Sacré-Coeur de Visé, produced at YnnovaSport.",
+                "body": "<p>The Corrida Emma Cralée is a corrida, a popular running event, linked to the Institut du Sacré-Coeur de Visé, a secondary school in Visé, Belgium. At YnnovaSport, Lenny Obez built and maintained the event website and its visual assets.</p><p>Publicly available information about this event is limited, so the details listed here stay deliberately factual.</p>"
+            },
+            "nl": {
+                "title": "Corrida Emma Cralée",
+                "excerpt": "Website en visueel materiaal voor de Corrida Emma Cralée, een loopevenement verbonden aan het Institut du Sacré-Coeur de Visé, gemaakt bij YnnovaSport.",
+                "body": "<p>De Corrida Emma Cralée is een corrida, een populair loopevenement, verbonden aan het Institut du Sacré-Coeur de Visé, een secundaire school in Visé, België. Bij YnnovaSport bouwde en onderhield Lenny Obez de website van het evenement en het visuele materiaal.</p><p>Er is weinig publieke informatie over dit evenement beschikbaar, daarom blijven de gegevens bewust feitelijk.</p>"
+            },
+            "de": {
+                "title": "Corrida Emma Cralée",
+                "excerpt": "Website und visuelle Materialien für die Corrida Emma Cralée, ein Laufevent in Verbindung mit dem Institut du Sacré-Coeur de Visé, erstellt bei YnnovaSport.",
+                "body": "<p>Die Corrida Emma Cralée ist eine Corrida, also ein öffentliches Laufevent, in Verbindung mit dem Institut du Sacré-Coeur de Visé, einer Sekundarschule in Visé, Belgien. Bei YnnovaSport erstellte und pflegte Lenny Obez die Website des Events sowie dessen visuelle Materialien.</p><p>Öffentliche Informationen zu diesem Event sind begrenzt, daher bleiben die Angaben bewusst sachlich.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "Institut du Sacré-Coeur de Visé"
+    },
+    {
+        "slug": "eislek-gravel-luxembourg",
+        "confidence": "partial",
+        "online": true,
+        "year": "2025",
+        "tech": [],
+        "sources": [
+            "https://www.eislekgravelluxembourg.com/en/",
+            "https://www.eislekgravelluxembourg.com/en/organization/overview/",
+            "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2025/04-avril/28-thill-uci-gravel.html"
+        ],
+        "facts": [
+            {
+                "value": "Letz'Xplore (ASBL), Esch-sur-Sûre",
+                "labels": {
+                    "fr": "Organisateur",
+                    "en": "Organizer",
+                    "nl": "Organisator",
+                    "de": "Veranstalter"
+                }
+            },
+            {
+                "value": "Gravel (UCI Gravel World Series)",
+                "labels": {
+                    "fr": "Discipline",
+                    "en": "Discipline",
+                    "nl": "Discipline",
+                    "de": "Disziplin"
+                }
+            },
+            {
+                "value": "Vianden, Éislek, Luxembourg",
+                "labels": {
+                    "fr": "Lieu",
+                    "en": "Location",
+                    "nl": "Locatie",
+                    "de": "Ort"
+                }
+            },
+            {
+                "value": "21 juin 2025",
+                "labels": {
+                    "fr": "Première édition",
+                    "en": "First edition",
+                    "nl": "Eerste editie",
+                    "de": "Erste Austragung"
+                }
+            }
+        ],
+        "translations": {
+            "fr": {
+                "title": "Eislek Gravel Luxembourg",
+                "excerpt": "Site web et visuels pour une épreuve de gravel UCI à Vianden, au Luxembourg, organisée par Letz'Xplore.",
+                "body": "<p>Eislek Gravel Luxembourg est une compétition de gravel disputée à Vianden, dans la région de l'Éislek au Luxembourg, et inscrite à l'UCI Gravel World Series. La première édition s'est tenue le 21 juin 2025, organisée par l'association Letz'Xplore avec la Fédération du sport cycliste luxembourgeois (FSCL) et la commune de Vianden.</p><p>Chez YnnovaSport, Lenny Obez a travaillé sur le site web et les visuels de l'événement.</p>"
+            },
+            "en": {
+                "title": "Eislek Gravel Luxembourg",
+                "excerpt": "Website and visual assets for a UCI gravel cycling event in Vianden, Luxembourg, organised by Letz'Xplore.",
+                "body": "<p>Eislek Gravel Luxembourg is a gravel cycling competition held in Vianden, in the Éislek region of Luxembourg, and part of the UCI Gravel World Series. The first edition took place on 21 June 2025, organised by the Letz'Xplore association together with the Luxembourg cycling federation (FSCL) and the town of Vianden.</p><p>At YnnovaSport, Lenny Obez worked on the event's website and visual assets.</p>"
+            },
+            "nl": {
+                "title": "Eislek Gravel Luxembourg",
+                "excerpt": "Website en visuals voor een UCI-gravelwedstrijd in Vianden, Luxemburg, georganiseerd door Letz'Xplore.",
+                "body": "<p>Eislek Gravel Luxembourg is een gravelwedstrijd in Vianden, in de Éislek-regio in Luxemburg, en maakt deel uit van de UCI Gravel World Series. De eerste editie vond plaats op 21 juni 2025 en werd georganiseerd door de vereniging Letz'Xplore samen met de Luxemburgse wielerbond (FSCL) en de gemeente Vianden.</p><p>Bij YnnovaSport werkte Lenny Obez aan de website en de visuals van het evenement.</p>"
+            },
+            "de": {
+                "title": "Eislek Gravel Luxembourg",
+                "excerpt": "Website und visuelle Gestaltung für ein UCI-Gravel-Rennen in Vianden, Luxemburg, veranstaltet von Letz'Xplore.",
+                "body": "<p>Eislek Gravel Luxembourg ist ein Gravel-Radrennen in Vianden in der luxemburgischen Region Éislek und Teil der UCI Gravel World Series. Die erste Austragung fand am 21. Juni 2025 statt, veranstaltet vom Verein Letz'Xplore zusammen mit dem luxemburgischen Radsportverband (FSCL) und der Gemeinde Vianden.</p><p>Bei YnnovaSport arbeitete Lenny Obez an der Website und der visuellen Gestaltung der Veranstaltung.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "Letz'Xplore"
+    },
+    {
+        "slug": "esn-water-polo",
+        "confidence": "minimal",
+        "online": true,
+        "year": "",
+        "tech": [],
+        "sources": [
+            "https://www.esn-seraing.be/water-polo",
+            "https://www.esn-seraing.be/"
+        ],
+        "facts": [
+            {
+                "value": "Seraing, Belgium",
+                "labels": {
+                    "fr": "Lieu",
+                    "en": "Location",
+                    "nl": "Locatie",
+                    "de": "Ort"
+                }
+            },
+            {
+                "value": "Water-polo",
+                "labels": {
+                    "fr": "Discipline",
+                    "en": "Discipline",
+                    "nl": "Discipline",
+                    "de": "Disziplin"
+                }
+            },
+            {
+                "value": "École Seraing Natation (ESN)",
+                "labels": {
+                    "fr": "Club",
+                    "en": "Club",
+                    "nl": "Club",
+                    "de": "Verein"
+                }
+            }
+        ],
+        "translations": {
+            "fr": {
+                "title": "ESN Seraing water-polo",
+                "excerpt": "Site web et visuels de la section water-polo de l'École Seraing Natation, réalisés chez YnnovaSport.",
+                "body": "<p>L'École Seraing Natation (ESN) est un club de natation de Seraing, en Belgique, dont la section water-polo évolue dans les divisions nationales belges. Le travail mené chez YnnovaSport portait sur le site web et les visuels de la section, pour présenter l'équipe, son calendrier et ses résultats en ligne.</p>"
+            },
+            "en": {
+                "title": "ESN Seraing water-polo",
+                "excerpt": "Website and visual assets for the water-polo section of École Seraing Natation, produced at YnnovaSport.",
+                "body": "<p>École Seraing Natation (ESN) is a swimming club in Seraing, Belgium, with a water-polo section that competes in the Belgian national divisions. The work at YnnovaSport covered the section's website and visual assets, presenting the team, its schedule and its results online.</p>"
+            },
+            "nl": {
+                "title": "ESN Seraing waterpolo",
+                "excerpt": "Website en visuals voor de waterpolo-afdeling van École Seraing Natation, gemaakt bij YnnovaSport.",
+                "body": "<p>École Seraing Natation (ESN) is een zwemclub in Seraing, België, met een waterpolo-afdeling die in de Belgische nationale divisies uitkomt. Het werk bij YnnovaSport omvatte de website en de visuals van de afdeling, om het team, de kalender en de resultaten online te tonen.</p>"
+            },
+            "de": {
+                "title": "ESN Seraing Wasserball",
+                "excerpt": "Website und visuelle Elemente für die Wasserball-Abteilung der École Seraing Natation, erstellt bei YnnovaSport.",
+                "body": "<p>Die École Seraing Natation (ESN) ist ein Schwimmverein in Seraing, Belgien, dessen Wasserball-Abteilung in den belgischen nationalen Divisionen spielt. Die Arbeit bei YnnovaSport umfasste die Website und die visuellen Elemente der Abteilung, um das Team, den Spielplan und die Ergebnisse online darzustellen.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "École Seraing Natation"
+    },
+    {
+        "slug": "ghostrace",
+        "confidence": "partial",
+        "online": false,
+        "year": "",
+        "tech": [],
+        "sources": [
+            "https://ardenneaventures.com/en/",
+            "https://ghostrace.be/",
+            "http://www.lesboucles.be/event/ghost-race/",
+            "https://www.lavenir.net/regions/luxembourg/la-roche-en-ardenne/2019/06/25/dix-nouveaux-obstacles-pour-la-ghostrace-UT3VH4ROAFBTVALXTU6K3DCB4I/"
+        ],
+        "facts": [
+            {
+                "value": "La Roche-en-Ardenne, Belgique",
+                "labels": {
+                    "fr": "Lieu",
+                    "en": "Location",
+                    "nl": "Locatie",
+                    "de": "Ort"
+                }
+            },
+            {
+                "value": "Ardenne Aventures",
+                "labels": {
+                    "fr": "Organisateur",
+                    "en": "Organizer",
+                    "nl": "Organisator",
+                    "de": "Veranstalter"
+                }
+            },
+            {
+                "value": "Course d'obstacles",
+                "labels": {
+                    "fr": "Discipline",
+                    "en": "Discipline",
+                    "nl": "Discipline",
+                    "de": "Disziplin"
+                }
+            },
+            {
+                "value": "≈ 7 km par boucle, ≈ 20 obstacles",
+                "labels": {
+                    "fr": "Parcours",
+                    "en": "Course",
+                    "nl": "Parcours",
+                    "de": "Strecke"
+                }
+            }
+        ],
+        "translations": {
+            "fr": {
+                "title": "Ghostrace",
+                "excerpt": "Site web et visuels d'une course d'obstacles à La Roche-en-Ardenne, réalisés chez YnnovaSport.",
+                "body": "<p>Ghostrace est une course d'obstacles organisée à La Roche-en-Ardenne par Ardenne Aventures. Le parcours fait environ 7 km par boucle et compte une vingtaine d'obstacles, dont la traversée de l'Ourthe, un filet de falaise, un labyrinthe, des pneus et des rampes de boue.</p><p>Chez YnnovaSport, j'ai construit et maintenu le site web de l'événement ainsi que ses visuels. Le site d'origine n'est plus en ligne.</p>"
+            },
+            "en": {
+                "title": "Ghostrace",
+                "excerpt": "Website and visual assets for an obstacle course race in La Roche-en-Ardenne, produced at YnnovaSport.",
+                "body": "<p>Ghostrace is an obstacle course race held in La Roche-en-Ardenne, organised by Ardenne Aventures. The course is about 7 km per loop, runnable once or twice, with around twenty obstacles, including a crossing of the Ourthe river, cliff netting, a labyrinth, tyres and mud ramps.</p><p>At YnnovaSport, I built and maintained the event website and its visual assets. The original site is no longer online.</p>"
+            },
+            "nl": {
+                "title": "Ghostrace",
+                "excerpt": "Website en visuals voor een hindernisloop in La Roche-en-Ardenne, gemaakt bij YnnovaSport.",
+                "body": "<p>Ghostrace is een hindernisloop in La Roche-en-Ardenne, georganiseerd door Ardenne Aventures. Het parcours is ongeveer 7 km per ronde, een of twee keer te lopen, en telt een twintigtal hindernissen, waaronder een oversteek van de Ourthe, een klifnet, een doolhof, banden en modderhellingen.</p><p>Bij YnnovaSport bouwde en onderhield ik de website van het evenement en de bijbehorende visuals. De oorspronkelijke site is niet meer online.</p>"
+            },
+            "de": {
+                "title": "Ghostrace",
+                "excerpt": "Website und visuelle Gestaltung für einen Hindernislauf in La Roche-en-Ardenne, erstellt bei YnnovaSport.",
+                "body": "<p>Ghostrace ist ein Hindernislauf in La Roche-en-Ardenne, veranstaltet von Ardenne Aventures. Die Strecke ist pro Runde etwa 7 km lang, ein- oder zweimal zu laufen, und umfasst rund zwanzig Hindernisse, darunter eine Querung der Ourthe, ein Felsnetz, ein Labyrinth, Reifen und Schlammrampen.</p><p>Bei YnnovaSport habe ich die Website der Veranstaltung und ihre visuellen Elemente erstellt und gepflegt. Die ursprüngliche Website ist nicht mehr online.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "Ardenne Aventures"
+    },
+    {
+        "slug": "humundi-race",
+        "confidence": "partial",
+        "online": true,
+        "year": "",
+        "tech": [],
+        "sources": [
+            "https://www.humundi-race.be/",
+            "https://humundi.org/hunger-race-devient-humundi-race"
+        ],
+        "facts": [
+            {
+                "value": "Bouillon, Belgique (Ardennes)",
+                "labels": {
+                    "fr": "Lieu",
+                    "en": "Location",
+                    "nl": "Locatie",
+                    "de": "Ort"
+                }
+            },
+            {
+                "value": "Humundi (ex-SOS Faim)",
+                "labels": {
+                    "fr": "Organisateur",
+                    "en": "Organizer",
+                    "nl": "Organisator",
+                    "de": "Veranstalter"
+                }
+            }
+        ],
+        "translations": {
+            "fr": {
+                "title": "Humundi Race",
+                "excerpt": "Site web et visuels du défi sportif et solidaire Humundi Race, réalisés chez YnnovaSport.",
+                "body": "<p>Humundi Race (anciennement Hunger Race) est un défi sportif et solidaire organisé par l'ONG Humundi (ex-SOS Faim) à Bouillon, dans les Ardennes belges. En équipes de trois à six personnes, les participants enchaînent marche ou trail, kayak et une descente en death-ride depuis le château de Bouillon, les fonds récoltés finançant les projets de l'association.</p><p>Chez YnnovaSport, j'ai construit et maintenu le site web de l'événement ainsi que ses visuels.</p>"
+            },
+            "en": {
+                "title": "Humundi Race",
+                "excerpt": "Website and visual assets for the Humundi Race sport and solidarity challenge, produced at YnnovaSport.",
+                "body": "<p>Humundi Race (formerly Hunger Race) is a sport and solidarity challenge run by the NGO Humundi (formerly SOS Faim) in Bouillon, in the Belgian Ardennes. Teams of three to six people combine hiking or trail running, kayaking and a death-ride descent from Bouillon castle, with the funds raised going to the organisation's projects.</p><p>At YnnovaSport I built and maintained the event's website and its visual assets.</p>"
+            },
+            "nl": {
+                "title": "Humundi Race",
+                "excerpt": "Website en visuals voor de sportieve en solidaire uitdaging Humundi Race, gemaakt bij YnnovaSport.",
+                "body": "<p>Humundi Race (voorheen Hunger Race) is een sportieve en solidaire uitdaging van de ngo Humundi (voorheen SOS Faim) in Bouillon, in de Belgische Ardennen. Teams van drie tot zes deelnemers combineren wandelen of trail, kajak en een death-ride afdaling van het kasteel van Bouillon. De ingezamelde fondsen gaan naar de projecten van de organisatie.</p><p>Bij YnnovaSport bouwde en onderhield ik de website van het evenement en de bijbehorende visuals.</p>"
+            },
+            "de": {
+                "title": "Humundi Race",
+                "excerpt": "Website und visuelle Gestaltung für die sportliche und solidarische Herausforderung Humundi Race, erstellt bei YnnovaSport.",
+                "body": "<p>Humundi Race (früher Hunger Race) ist eine sportliche und solidarische Herausforderung der NGO Humundi (früher SOS Faim) in Bouillon in den belgischen Ardennen. Teams aus drei bis sechs Personen verbinden Wandern oder Trail, Kajak und eine Death-Ride-Abfahrt von der Burg Bouillon. Die gesammelten Spenden fließen in die Projekte der Organisation.</p><p>Bei YnnovaSport habe ich die Website der Veranstaltung und die zugehörigen visuellen Elemente erstellt und gepflegt.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "Humundi"
+    },
+    {
+        "slug": "ladies-league",
+        "confidence": "minimal",
+        "online": false,
+        "year": "",
+        "tech": [],
+        "sources": [
+            "http://www.fun2bfit.be/",
+            "https://www.facebook.com/Fun2bFit/",
+            "http://archive.org/wayback/available?url=fun2bfit.be"
+        ],
+        "translations": {
+            "fr": {
+                "title": "Ladies League",
+                "excerpt": "Site web et identité visuelle pour Ladies League, un événement FUN2BFIT, réalisés chez YnnovaSport.",
+                "body": "<p>Ladies League est un événement organisé sous la marque FUN2BFIT. En poste comme graphiste et web designer chez YnnovaSport, Lenny Obez a construit et entretenu le site web ainsi que les visuels de l'événement.</p><p>Le site de l'événement n'est plus en ligne et aucun autre détail public n'a pu être vérifié.</p>"
+            },
+            "en": {
+                "title": "Ladies League",
+                "excerpt": "Website and visual assets for Ladies League, a FUN2BFIT event, produced at YnnovaSport.",
+                "body": "<p>Ladies League is an event run under the FUN2BFIT brand. While working as graphic and web designer at YnnovaSport, Lenny Obez built and maintained the event's website and visual assets.</p><p>The event site is no longer online, and no further public details could be verified.</p>"
+            },
+            "nl": {
+                "title": "Ladies League",
+                "excerpt": "Website en visuele middelen voor Ladies League, een FUN2BFIT-evenement, gemaakt bij YnnovaSport.",
+                "body": "<p>Ladies League is een evenement onder het merk FUN2BFIT. Als grafisch en webontwerper bij YnnovaSport bouwde en onderhield Lenny Obez de website en de visuele middelen van het evenement.</p><p>De website van het evenement is niet langer online en er konden geen verdere publieke details worden geverifieerd.</p>"
+            },
+            "de": {
+                "title": "Ladies League",
+                "excerpt": "Website und visuelle Mittel für Ladies League, eine FUN2BFIT-Veranstaltung, erstellt bei YnnovaSport.",
+                "body": "<p>Ladies League ist eine Veranstaltung unter der Marke FUN2BFIT. Als Grafik- und Webdesigner bei YnnovaSport erstellte und pflegte Lenny Obez die Website und die visuellen Mittel der Veranstaltung.</p><p>Die Website der Veranstaltung ist nicht mehr online, und weitere öffentliche Details konnten nicht verifiziert werden.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "FUN2BFIT"
+    },
+    {
+        "slug": "les-boucles-ardennaises",
+        "confidence": "partial",
+        "online": true,
+        "year": "",
+        "tech": [],
+        "sources": [
+            "https://www.lesboucles.be/",
+            "https://www.lesboucles.be/fr/parcours-fr/"
+        ],
+        "facts": [
+            {
+                "value": "La Roche-en-Ardenne, Belgique",
+                "labels": {
+                    "fr": "Lieu",
+                    "en": "Location",
+                    "nl": "Locatie",
+                    "de": "Ort"
+                }
+            },
+            {
+                "value": "Ardenne Bikes et Sports Organisation",
+                "labels": {
+                    "fr": "Organisateur",
+                    "en": "Organiser",
+                    "nl": "Organisator",
+                    "de": "Veranstalter"
+                }
+            },
+            {
+                "value": "Trail",
+                "labels": {
+                    "fr": "Discipline",
+                    "en": "Discipline",
+                    "nl": "Discipline",
+                    "de": "Disziplin"
+                }
+            },
+            {
+                "value": "10 km, 21 km, 42 km",
+                "labels": {
+                    "fr": "Parcours",
+                    "en": "Courses",
+                    "nl": "Parcours",
+                    "de": "Strecken"
+                }
+            }
+        ],
+        "translations": {
+            "fr": {
+                "title": "Les Boucles Ardennaises",
+                "excerpt": "Site web et visuels pour un événement de trail à La Roche-en-Ardenne, réalisés chez YnnovaSport.",
+                "body": "<p>Les Boucles Ardennaises est un événement de trail organisé à La Roche-en-Ardenne, dans les Ardennes belges, par Ardenne Bikes et Sports Organisation. Le programme propose trois parcours à travers la vallée de l'Ourthe : un parcours de 10 km ouvert aux marcheurs, un semi-marathon trail de 21 km et un marathon trail de 42 km.</p><p>Chez YnnovaSport, le travail a porté sur le site web de l'événement et ses visuels. Le site reste en ligne sur lesboucles.be.</p>"
+            },
+            "en": {
+                "title": "Les Boucles Ardennaises",
+                "excerpt": "Website and visual assets for a trail running event in La Roche-en-Ardenne, built at YnnovaSport.",
+                "body": "<p>Les Boucles Ardennaises is a trail running event held in La Roche-en-Ardenne, in the Belgian Ardennes, organised by Ardenne Bikes et Sports Organisation. The programme covers three courses through the Ourthe valley: a 10 km route open to walkers, a 21 km semi-marathon trail and a 42 km marathon trail.</p><p>At YnnovaSport, the work covered the event website and its visual assets. The site remains online at lesboucles.be.</p>"
+            },
+            "nl": {
+                "title": "Les Boucles Ardennaises",
+                "excerpt": "Website en visuele assets voor een trailrunning-evenement in La Roche-en-Ardenne, gemaakt bij YnnovaSport.",
+                "body": "<p>Les Boucles Ardennaises is een trailrunning-evenement in La Roche-en-Ardenne, in de Belgische Ardennen, georganiseerd door Ardenne Bikes et Sports Organisation. Het programma omvat drie parcours door het Ourthedal: een route van 10 km die ook openstaat voor wandelaars, een halve marathon van 21 km en een marathontrail van 42 km.</p><p>Bij YnnovaSport omvatte het werk de website van het evenement en de visuele assets. De site staat nog online op lesboucles.be.</p>"
+            },
+            "de": {
+                "title": "Les Boucles Ardennaises",
+                "excerpt": "Website und visuelle Assets für ein Trailrunning-Event in La Roche-en-Ardenne, erstellt bei YnnovaSport.",
+                "body": "<p>Les Boucles Ardennaises ist ein Trailrunning-Event in La Roche-en-Ardenne in den belgischen Ardennen, organisiert von Ardenne Bikes et Sports Organisation. Das Programm umfasst drei Strecken durch das Ourthetal: eine 10-km-Strecke, die auch für Wanderer offen ist, einen 21-km-Halbmarathon-Trail und einen 42-km-Marathon-Trail.</p><p>Bei YnnovaSport umfasste die Arbeit die Website des Events und die visuellen Assets. Die Website ist weiterhin unter lesboucles.be erreichbar.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "Ardennes Bikes & Sports Organisation"
+    },
+    {
+        "slug": "lf-handball",
+        "confidence": "minimal",
+        "online": true,
+        "year": "",
+        "tech": [],
+        "sources": [
+            "https://www.handballbelgium.be/index.php/lfh/",
+            "https://fr.wikipedia.org/wiki/Ligue_francophone_de_handball",
+            "https://www.handballbelgium.be/"
+        ],
+        "facts": [
+            {
+                "value": "Handball",
+                "labels": {
+                    "fr": "Discipline",
+                    "en": "Discipline",
+                    "nl": "Discipline",
+                    "de": "Disziplin"
+                }
+            },
+            {
+                "value": "Belgique francophone",
+                "labels": {
+                    "fr": "Région",
+                    "en": "Region",
+                    "nl": "Regio",
+                    "de": "Region"
+                }
+            },
+            {
+                "value": "1977",
+                "labels": {
+                    "fr": "Fondation de la ligue",
+                    "en": "League founded",
+                    "nl": "Liga opgericht",
+                    "de": "Liga gegründet"
+                }
+            }
+        ],
+        "translations": {
+            "fr": {
+                "title": "Ligue Francophone de Handball",
+                "excerpt": "Site web et supports visuels pour la Ligue Francophone de Handball, l'aile francophone de la fédération belge de handball, réalisés chez YnnovaSport.",
+                "body": "<p>La Ligue Francophone de Handball (LFH) est l'aile francophone de l'Union Royale Belge de Handball. Fondée en 1977, elle organise les compétitions de handball des clubs de la Belgique francophone, dont les divisions de Liège et du Brabant-Hainaut.</p><p>Chez YnnovaSport, j'ai travaillé sur le site web et les supports visuels de la ligue en tant que graphiste et web designer.</p>"
+            },
+            "en": {
+                "title": "Ligue Francophone de Handball",
+                "excerpt": "Website and visual assets for the Ligue Francophone de Handball, the French-speaking wing of the Belgian handball federation, produced at YnnovaSport.",
+                "body": "<p>The Ligue Francophone de Handball (LFH) is the French-speaking wing of the Union Royale Belge de Handball. Founded in 1977, it organises handball competitions for clubs across francophone Belgium, including the Liège and Brabant-Hainaut divisions.</p><p>At YnnovaSport, I worked on the league's website and visual assets as graphic and web designer.</p>"
+            },
+            "nl": {
+                "title": "Ligue Francophone de Handball",
+                "excerpt": "Website en visuele middelen voor de Ligue Francophone de Handball, de Franstalige vleugel van de Belgische handbalfederatie, gemaakt bij YnnovaSport.",
+                "body": "<p>De Ligue Francophone de Handball (LFH) is de Franstalige vleugel van de Union Royale Belge de Handball. Opgericht in 1977, organiseert ze handbalcompetities voor clubs in Franstalig België, waaronder de divisies Luik en Brabant-Henegouwen.</p><p>Bij YnnovaSport werkte ik als grafisch en webdesigner aan de website en de visuele middelen van de liga.</p>"
+            },
+            "de": {
+                "title": "Ligue Francophone de Handball",
+                "excerpt": "Website und visuelle Materialien für die Ligue Francophone de Handball, den frankophonen Zweig des belgischen Handballverbands, erstellt bei YnnovaSport.",
+                "body": "<p>Die Ligue Francophone de Handball (LFH) ist der frankophone Zweig der Union Royale Belge de Handball. Sie wurde 1977 gegründet und organisiert Handballwettbewerbe für Vereine im frankophonen Belgien, darunter die Divisionen Lüttich und Brabant-Hennegau.</p><p>Bei YnnovaSport arbeitete ich als Grafik- und Webdesigner an der Website und den visuellen Materialien der Liga.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "Union Royale Belge de Handball"
+    },
+    {
+        "slug": "liege-virtual-week",
+        "confidence": "partial",
+        "online": true,
+        "year": "",
+        "tech": [],
+        "sources": [
+            "https://liege.virtualweeks.com/",
+            "https://liege.virtualweeks.com/a-propos/"
+        ],
+        "facts": [
+            {
+                "value": "Stereopsia",
+                "labels": {
+                    "fr": "Organisateur",
+                    "en": "Organizer",
+                    "nl": "Organisator",
+                    "de": "Veranstalter"
+                }
+            },
+            {
+                "value": "Liège, Belgium",
+                "labels": {
+                    "fr": "Lieu",
+                    "en": "Location",
+                    "nl": "Locatie",
+                    "de": "Ort"
+                }
+            },
+            {
+                "value": "Immersive technologies (AR / VR / XR)",
+                "labels": {
+                    "fr": "Discipline",
+                    "en": "Discipline",
+                    "nl": "Discipline",
+                    "de": "Disziplin"
+                }
+            }
+        ],
+        "translations": {
+            "fr": {
+                "title": "Liège Virtual Week",
+                "excerpt": "Site web et visuels de la Liège Virtual Week, un événement gratuit dédié aux technologies immersives organisé à Liège par Stereopsia.",
+                "body": "<p>La Liège Virtual Week est un événement gratuit ouvert au grand public autour des technologies immersives, réalité augmentée, réalité virtuelle et XR, organisé à Liège par Stereopsia. Le concept est né en 2017 et s'est décliné en plusieurs éditions, la sixième s'étant tenue au centre B3 en avril 2024.</p><p>Chez YnnovaSport, Lenny Obez est intervenu sur le site web et les visuels de l'événement en tant que graphiste et web designer.</p>"
+            },
+            "en": {
+                "title": "Liège Virtual Week",
+                "excerpt": "Website and visual assets for Liège Virtual Week, a free public immersive technology event organised by Stereopsia in Liège.",
+                "body": "<p>Liège Virtual Week is a free public event around immersive technologies, augmented reality, virtual reality and XR, organised in Liège by Stereopsia. The concept started in 2017 and has run across several editions, with the sixth held at the B3 centre in April 2024.</p><p>At YnnovaSport, Lenny Obez worked on the event's website and visual assets as graphic and web designer.</p>"
+            },
+            "nl": {
+                "title": "Liège Virtual Week",
+                "excerpt": "Website en visuele middelen voor de Liège Virtual Week, een gratis publieksevenement rond immersieve technologie in Luik, georganiseerd door Stereopsia.",
+                "body": "<p>De Liège Virtual Week is een gratis publieksevenement rond immersieve technologieën, augmented reality, virtual reality en XR, georganiseerd in Luik door Stereopsia. Het concept ontstond in 2017 en kende verschillende edities, met de zesde in het B3-centrum in april 2024.</p><p>Bij YnnovaSport werkte Lenny Obez als grafisch en webdesigner aan de website en de visuele middelen van het evenement.</p>"
+            },
+            "de": {
+                "title": "Liège Virtual Week",
+                "excerpt": "Website und visuelle Elemente für die Liège Virtual Week, eine kostenlose öffentliche Veranstaltung rund um immersive Technologien in Lüttich, organisiert von Stereopsia.",
+                "body": "<p>Die Liège Virtual Week ist eine kostenlose, öffentliche Veranstaltung rund um immersive Technologien, Augmented Reality, Virtual Reality und XR, die in Lüttich von Stereopsia organisiert wird. Das Konzept entstand 2017 und hatte mehrere Ausgaben, die sechste fand im April 2024 im B3-Zentrum statt.</p><p>Bei YnnovaSport arbeitete Lenny Obez als Grafik- und Webdesigner an der Website und den visuellen Elementen der Veranstaltung.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "Stereopsia"
+    },
+    {
+        "slug": "thares-team-trail",
+        "confidence": "minimal",
+        "online": true,
+        "year": "",
+        "tech": [],
+        "sources": [
+            "https://www.latharee-trail.be/",
+            "https://www.latharee-trail.be/concept",
+            "https://www.latharee-trail.be/pratique",
+            "https://latharee.be/fr/activites"
+        ],
+        "facts": [
+            {
+                "value": "Rettigny, Gouvy, Belgique",
+                "labels": {
+                    "fr": "Lieu",
+                    "en": "Location",
+                    "nl": "Locatie",
+                    "de": "Ort"
+                }
+            },
+            {
+                "value": "Trail (course à pied nature)",
+                "labels": {
+                    "fr": "Discipline",
+                    "en": "Discipline",
+                    "nl": "Discipline",
+                    "de": "Disziplin"
+                }
+            },
+            {
+                "value": "Les THArés de Gouvy ASBL",
+                "labels": {
+                    "fr": "Organisateur",
+                    "en": "Organiser",
+                    "nl": "Organisator",
+                    "de": "Veranstalter"
+                }
+            }
+        ],
+        "translations": {
+            "fr": {
+                "title": "Trail La THArée",
+                "excerpt": "Site web et supports visuels pour le Trail La THArée, une course de trail organisée à Rettigny (Gouvy), en Ardenne belge.",
+                "body": "<p>Le Trail La THArée est un événement de trail organisé par l'ASBL Les THArés de Gouvy, dans le Parc naturel des Deux-Ourthes, en Haute Ardenne. La course se distingue par son format « stop ou encore », où les participants choisissent à plusieurs embranchements de rentrer ou de poursuivre.</p><p>Réalisé chez YnnovaSport, le travail a porté sur le site web et les supports visuels de l'événement.</p>"
+            },
+            "en": {
+                "title": "Trail La THArée",
+                "excerpt": "Website and visual assets for Trail La THArée, a trail-running event held in Rettigny (Gouvy), in the Belgian Ardenne.",
+                "body": "<p>Trail La THArée is a trail-running event organised by the non-profit Les THArés de Gouvy, in the Deux-Ourthes Nature Park, in the Belgian Haute Ardenne. The race uses a distinctive \"stop or continue\" format, where runners decide at several junctions whether to turn back or keep going.</p><p>Carried out at YnnovaSport, the work covered the event website and its visual assets.</p>"
+            },
+            "nl": {
+                "title": "Trail La THArée",
+                "excerpt": "Website en visuele dragers voor Trail La THArée, een trailloop in Rettigny (Gouvy), in de Belgische Ardennen.",
+                "body": "<p>Trail La THArée is een trailloop georganiseerd door de vzw Les THArés de Gouvy, in het Natuurpark Deux-Ourthes in de Belgische Hoge Ardennen. De wedstrijd kent een eigen formule « stoppen of doorgaan », waarbij lopers op meerdere kruispunten kiezen om terug te keren of verder te lopen.</p><p>Uitgevoerd bij YnnovaSport: de website en de visuele dragers van het evenement.</p>"
+            },
+            "de": {
+                "title": "Trail La THArée",
+                "excerpt": "Website und visuelle Materialien für den Trail La THArée, einen Traillauf in Rettigny (Gouvy), in den belgischen Ardennen.",
+                "body": "<p>Der Trail La THArée ist ein Traillauf, organisiert vom gemeinnützigen Verein Les THArés de Gouvy, im Naturpark Deux-Ourthes in den belgischen Hochardennen. Das Rennen nutzt ein eigenes Format „Stopp oder weiter\", bei dem die Läufer an mehreren Abzweigungen entscheiden, ob sie umkehren oder weiterlaufen.</p><p>Umgesetzt bei YnnovaSport: die Website und die visuellen Materialien der Veranstaltung.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "La THArée"
+    },
+    {
+        "slug": "transardenne-biking-heroes",
+        "confidence": "partial",
+        "online": false,
+        "year": "2019",
+        "tech": [],
+        "sources": [
+            "https://www.handisport.be/calendrier/transardenne-biking-heroes-team-challenge/",
+            "https://www.rtbf.be/info/regions/liege/detail_neupre-cedric-truy-prepare-le-transardenne-biking-heroes-challenge-avec-toute-son-equipe?id=10212079",
+            "https://cap2sports.be/evenements/",
+            "https://www.transardennebikingheroes.com/"
+        ],
+        "facts": [
+            {
+                "value": "2019",
+                "labels": {
+                    "fr": "Édition",
+                    "en": "Edition",
+                    "nl": "Editie",
+                    "de": "Ausgabe"
+                }
+            },
+            {
+                "value": "Esneux (BE) to Luxembourg, ~220 km, 3 stages",
+                "labels": {
+                    "fr": "Parcours",
+                    "en": "Route",
+                    "nl": "Parcours",
+                    "de": "Strecke"
+                }
+            },
+            {
+                "value": "Cap2Sports & Back to Sport",
+                "labels": {
+                    "fr": "Organisateurs",
+                    "en": "Organizers",
+                    "nl": "Organisatoren",
+                    "de": "Veranstalter"
+                }
+            },
+            {
+                "value": "Inclusive adaptive cycling",
+                "labels": {
+                    "fr": "Discipline",
+                    "en": "Discipline",
+                    "nl": "Discipline",
+                    "de": "Disziplin"
+                }
+            }
+        ],
+        "translations": {
+            "fr": {
+                "title": "TransArdenne Biking Heroes",
+                "excerpt": "Site web et visuels d'un défi cycliste inclusif organisé par Cap2Sports.",
+                "body": "<p>TransArdenne Biking Heroes était un défi cycliste inclusif en équipes réunissant des cyclistes valides et des participants à mobilité réduite sur handbikes et vélos adaptés. L'édition 2019 reliait Esneux, près du centre de revalidation du CHU de Liège, au Rehazenter de Luxembourg sur environ 220 km en trois étapes, et était organisée conjointement par Cap2Sports et Back to Sport.</p><p>Chez YnnovaSport, j'ai réalisé et maintenu le site web de l'événement ainsi que ses visuels. Le site d'origine n'est plus en ligne.</p>"
+            },
+            "en": {
+                "title": "TransArdenne Biking Heroes",
+                "excerpt": "Website and visual assets for an inclusive cycling challenge organized by Cap2Sports.",
+                "body": "<p>TransArdenne Biking Heroes was an inclusive, team-based cycling challenge that brought together able-bodied cyclists and riders with reduced mobility on handbikes and adapted bicycles. The 2019 edition ran roughly 220 km in three stages from Esneux, near the CHU de Liège rehabilitation centre, to the Rehazenter in Luxembourg, and was organized jointly by Cap2Sports and Back to Sport.</p><p>At YnnovaSport I built and maintained the event's website and visual assets. The original event site is no longer online.</p>"
+            },
+            "nl": {
+                "title": "TransArdenne Biking Heroes",
+                "excerpt": "Website en visuals voor een inclusieve fietsuitdaging georganiseerd door Cap2Sports.",
+                "body": "<p>TransArdenne Biking Heroes was een inclusieve fietsuitdaging in teams, waarbij valide renners samen met deelnemers met beperkte mobiliteit op handbikes en aangepaste fietsen reden. De editie van 2019 verbond Esneux, bij het revalidatiecentrum van het CHU de Liège, met het Rehazenter in Luxemburg over ongeveer 220 km in drie etappes, en werd samen georganiseerd door Cap2Sports en Back to Sport.</p><p>Bij YnnovaSport bouwde en onderhield ik de website en de visuals van het evenement. De oorspronkelijke website is niet langer online.</p>"
+            },
+            "de": {
+                "title": "TransArdenne Biking Heroes",
+                "excerpt": "Website und visuelle Gestaltung für eine inklusive Radsport-Challenge von Cap2Sports.",
+                "body": "<p>TransArdenne Biking Heroes war eine inklusive Radsport-Challenge im Team, bei der Radfahrer ohne Behinderung gemeinsam mit Teilnehmern mit eingeschränkter Mobilität auf Handbikes und angepassten Rädern fuhren. Die Ausgabe 2019 führte über rund 220 km in drei Etappen von Esneux beim Reha-Zentrum des CHU de Liège zum Rehazenter in Luxemburg und wurde gemeinsam von Cap2Sports und Back to Sport organisiert.</p><p>Bei YnnovaSport erstellte und pflegte ich die Website und die visuellen Elemente der Veranstaltung. Die ursprüngliche Website ist nicht mehr online.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "Cap2Sports"
+    },
+    {
+        "slug": "velomediane",
+        "confidence": "minimal",
+        "online": true,
+        "year": "",
+        "tech": [],
+        "sources": [
+            "https://www.velomediane.com/",
+            "https://www.velomediane.com/en/front-page-en-2/"
+        ],
+        "facts": [
+            {
+                "value": "La Roche-en-Ardenne, Belgium",
+                "labels": {
+                    "fr": "Lieu",
+                    "en": "Location",
+                    "nl": "Locatie",
+                    "de": "Ort"
+                }
+            },
+            {
+                "value": "Cyclosportive (road and gravel)",
+                "labels": {
+                    "fr": "Discipline",
+                    "en": "Discipline",
+                    "nl": "Discipline",
+                    "de": "Disziplin"
+                }
+            },
+            {
+                "value": "Ardenne Bikes & Sports Organisation",
+                "labels": {
+                    "fr": "Organisateur",
+                    "en": "Organiser",
+                    "nl": "Organisator",
+                    "de": "Veranstalter"
+                }
+            }
+        ],
+        "translations": {
+            "fr": {
+                "title": "Vélomédiane Claudy Criquiélion",
+                "excerpt": "Travail web et visuel pour la Vélomédiane Claudy Criquiélion, une cyclosportive belge à La Roche-en-Ardenne.",
+                "body": "<p>La Vélomédiane Claudy Criquiélion est une cyclosportive organisée par Ardenne Bikes & Sports Organisation à La Roche-en-Ardenne, au cœur de l'Ardenne belge. L'événement propose plusieurs parcours route et gravel dans la région des vallées de l'Ourthe et de l'Aisne.</p><p>Chez YnnovaSport, Lenny Obez a participé au travail web et visuel lié à l'événement.</p>"
+            },
+            "en": {
+                "title": "Vélomédiane Claudy Criquiélion",
+                "excerpt": "Web and visual work for the Vélomédiane Claudy Criquiélion, a Belgian cyclosportive in La Roche-en-Ardenne.",
+                "body": "<p>The Vélomédiane Claudy Criquiélion is a cyclosportive organised by Ardenne Bikes & Sports Organisation in La Roche-en-Ardenne, in the heart of the Belgian Ardennes. The event offers several road and gravel routes across the Ourthe and Aisne valleys.</p><p>At YnnovaSport, Lenny Obez contributed web and visual work for the event.</p>"
+            },
+            "nl": {
+                "title": "Vélomédiane Claudy Criquiélion",
+                "excerpt": "Web- en visueel werk voor de Vélomédiane Claudy Criquiélion, een Belgische cyclosportieve in La Roche-en-Ardenne.",
+                "body": "<p>De Vélomédiane Claudy Criquiélion is een cyclosportieve georganiseerd door Ardenne Bikes & Sports Organisation in La Roche-en-Ardenne, in het hart van de Belgische Ardennen. Het evenement biedt verschillende weg- en gravelroutes door de valleien van de Ourthe en de Aisne.</p><p>Bij YnnovaSport werkte Lenny Obez mee aan het web- en visuele werk voor het evenement.</p>"
+            },
+            "de": {
+                "title": "Vélomédiane Claudy Criquiélion",
+                "excerpt": "Web- und Gestaltungsarbeit für die Vélomédiane Claudy Criquiélion, eine belgische Radmarathon-Veranstaltung in La Roche-en-Ardenne.",
+                "body": "<p>Die Vélomédiane Claudy Criquiélion ist eine Radmarathon-Veranstaltung, die von Ardenne Bikes & Sports Organisation in La Roche-en-Ardenne im Herzen der belgischen Ardennen organisiert wird. Das Event bietet mehrere Straßen- und Gravel-Strecken durch die Täler der Ourthe und der Aisne.</p><p>Bei YnnovaSport wirkte Lenny Obez an der Web- und Gestaltungsarbeit für die Veranstaltung mit.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "Ardennes Bikes & Sports Organisation"
+    },
+    {
+        "slug": "visit-ardenne",
+        "confidence": "minimal",
+        "online": true,
+        "year": "",
+        "tech": [],
+        "sources": [
+            "https://www.visitardenne.com/en",
+            "https://pro.visitardenne.com/qui-sommes-nous/"
+        ],
+        "facts": [
+            {
+                "value": "France, Belgium, Luxembourg (cross-border Ardenne)",
+                "labels": {
+                    "fr": "Région",
+                    "en": "Region",
+                    "nl": "Regio",
+                    "de": "Region"
+                }
+            },
+            {
+                "value": "GEIE Destination Ardenne",
+                "labels": {
+                    "fr": "Organisateur",
+                    "en": "Organizer",
+                    "nl": "Organisator",
+                    "de": "Organisator"
+                }
+            }
+        ],
+        "translations": {
+            "fr": {
+                "title": "Visit Ardenne",
+                "excerpt": "Charte de marque et éditions pour la marque touristique transfrontalière de l'Ardenne, réalisées chez YnnovaSport.",
+                "body": "<p>Visit Ardenne est la marque touristique officielle de l'Ardenne, une destination transfrontalière répartie entre la France, la Belgique et le Luxembourg. Elle est coordonnée par le GEIE Destination Ardenne, un groupement européen d'intérêt économique créé en 2014 pour promouvoir la région sous la marque Ardenne.</p><p>Chez YnnovaSport, Lenny Obez a réalisé la conception éditoriale de la marque : le guide de marque du GEIE Destination Ardenne, une vingtaine de pages, et le livret Ambassadors, vers 2017.</p>"
+            },
+            "en": {
+                "title": "Visit Ardenne",
+                "excerpt": "Brand guidelines and editorial design for the cross-border Ardenne tourism brand, produced at YnnovaSport.",
+                "body": "<p>Visit Ardenne is the official tourism brand for the Ardenne, a cross-border destination spread across France, Belgium and Luxembourg. It is coordinated by GEIE Destination Ardenne, a European Economic Interest Grouping created in 2014 to promote the region under the Ardenne brand.</p><p>At YnnovaSport, Lenny Obez produced the editorial design for the brand: the GEIE Destination Ardenne brand guide, around twenty pages, and the Ambassadors booklet, around 2017.</p>"
+            },
+            "nl": {
+                "title": "Visit Ardenne",
+                "excerpt": "Merkgids en editorial design voor het grensoverschrijdende toeristische merk van de Ardennen, gemaakt bij YnnovaSport.",
+                "body": "<p>Visit Ardenne is het officiële toeristische merk van de Ardennen, een grensoverschrijdende bestemming verspreid over Frankrijk, België en Luxemburg. Het wordt gecoördineerd door GEIE Destination Ardenne, een Europees economisch samenwerkingsverband dat in 2014 werd opgericht om de regio onder het merk Ardenne te promoten.</p><p>Bij YnnovaSport verzorgde Lenny Obez het editorial design van het merk: de merkgids van GEIE Destination Ardenne, een twintigtal pagina's, en het Ambassadors-boekje, rond 2017.</p>"
+            },
+            "de": {
+                "title": "Visit Ardenne",
+                "excerpt": "Markenrichtlinien und Editorial Design für die grenzüberschreitende Tourismusmarke der Ardennen, entstanden bei YnnovaSport.",
+                "body": "<p>Visit Ardenne ist die offizielle Tourismusmarke der Ardennen, einer grenzüberschreitenden Destination, die sich über Frankreich, Belgien und Luxemburg erstreckt. Sie wird von GEIE Destination Ardenne koordiniert, einer Europäischen Wirtschaftlichen Interessenvereinigung, die 2014 gegründet wurde, um die Region unter der Marke Ardenne zu bewerben.</p><p>Bei YnnovaSport gestaltete Lenny Obez das Editorial Design der Marke: den Markenleitfaden des GEIE Destination Ardenne, rund zwanzig Seiten, und das Ambassadors-Heft, um 2017.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "GEIE Destination Ardenne"
+    },
+    {
+        "slug": "zeebroek-race",
+        "confidence": "partial",
+        "online": true,
+        "year": "",
+        "tech": [],
+        "sources": [
+            "https://www.wanterlaf.lu/",
+            "https://www.foyer.lu/en/blog/reidener-wanterlaf-powered-by-foyer/"
+        ],
+        "facts": [
+            {
+                "value": "Redange-sur-Attert, Luxembourg",
+                "labels": {
+                    "en": "Location",
+                    "fr": "Lieu",
+                    "nl": "Locatie",
+                    "de": "Ort"
+                }
+            },
+            {
+                "value": "Réidener Wanterlaf a.s.b.l.",
+                "labels": {
+                    "en": "Organizer",
+                    "fr": "Organisateur",
+                    "nl": "Organisator",
+                    "de": "Veranstalter"
+                }
+            }
+        ],
+        "translations": {
+            "en": {
+                "title": "Réidener Wanterlaf",
+                "excerpt": "Website and visual assets for a charity winter run and walk in Redange-sur-Attert, Luxembourg, produced at YnnovaSport.",
+                "body": "<p>The Réidener Wanterlaf is a non-competitive winter event in Redange-sur-Attert, Luxembourg, where participants run or walk several routes at their own pace. Registration fees go to charities such as Télévie, Fondation Kriibskrank Kanner and Make a Wish.</p><p>At YnnovaSport, I built and maintained the event website (wanterlaf.lu) and its visual assets.</p>"
+            },
+            "fr": {
+                "title": "Réidener Wanterlaf",
+                "excerpt": "Site web et éléments visuels d'une course et marche hivernale caritative à Redange-sur-Attert (Luxembourg), réalisés chez YnnovaSport.",
+                "body": "<p>La Réidener Wanterlaf est un événement hivernal non chronométré à Redange-sur-Attert, au Luxembourg, où les participants courent ou marchent sur plusieurs parcours à leur rythme. Les frais d'inscription sont reversés à des associations caritatives comme Télévie, la Fondation Kriibskrank Kanner et Make a Wish.</p><p>Chez YnnovaSport, j'ai conçu et entretenu le site web de l'événement (wanterlaf.lu) ainsi que ses visuels.</p>"
+            },
+            "nl": {
+                "title": "Réidener Wanterlaf",
+                "excerpt": "Website en visuals voor een liefdadige winterloop en -wandeling in Redange-sur-Attert (Luxemburg), gemaakt bij YnnovaSport.",
+                "body": "<p>De Réidener Wanterlaf is een niet-gechronometreerd winterevenement in Redange-sur-Attert in Luxemburg, waar deelnemers verschillende parcours op hun eigen tempo lopen of wandelen. De inschrijvingsgelden gaan naar goede doelen zoals Télévie, Fondation Kriibskrank Kanner en Make a Wish.</p><p>Bij YnnovaSport bouwde en onderhield ik de website van het evenement (wanterlaf.lu) en de bijbehorende visuals.</p>"
+            },
+            "de": {
+                "title": "Réidener Wanterlaf",
+                "excerpt": "Website und visuelle Elemente für eine wohltätige winterliche Lauf- und Wanderveranstaltung in Redange-sur-Attert (Luxemburg), erstellt bei YnnovaSport.",
+                "body": "<p>Der Réidener Wanterlaf ist eine nicht gewertete Winterveranstaltung in Redange-sur-Attert in Luxemburg, bei der die Teilnehmer mehrere Strecken in ihrem eigenen Tempo laufen oder gehen. Die Anmeldegebühren gehen an wohltätige Organisationen wie Télévie, Fondation Kriibskrank Kanner und Make a Wish.</p><p>Bei YnnovaSport habe ich die Website der Veranstaltung (wanterlaf.lu) und ihre visuellen Elemente erstellt und gepflegt.</p>"
+            }
+        },
+        "kind": "event",
+        "client": "Réidener Wanterlaf"
+    },
+    {
+        "slug": "prestashop-translation",
+        "confidence": "partial",
+        "online": true,
+        "year": "",
+        "tech": [
+            "PrestaShop",
+            "Crowdin"
+        ],
+        "sources": [
+            "https://translators.prestashop-project.org/"
+        ],
+        "facts": [
+            {
+                "value": "607 (French)",
+                "labels": {
+                    "fr": "Mots traduits (français)",
+                    "en": "Words translated (French)",
+                    "nl": "Vertaalde woorden (Frans)",
+                    "de": "Übersetzte Wörter (Französisch)"
+                }
+            }
+        ],
+        "translations": {
+            "fr": {
+                "title": "Contribution à la traduction de PrestaShop",
+                "excerpt": "Traduction bénévole vers le français pour la plateforme e-commerce open source PrestaShop.",
+                "body": "<p>PrestaShop est une plateforme e-commerce libre et open source. En tant que contributeur indépendant (Obez, Lenny Ind.), Lenny Obez a participé à la traduction communautaire de PrestaShop vers le français via la plateforme Crowdin.</p><p>Son nom figure dans l’annuaire public des traducteurs PrestaShop.</p>"
+            },
+            "en": {
+                "title": "PrestaShop translation contribution",
+                "excerpt": "Volunteer French-language translation work for the open-source PrestaShop e-commerce platform.",
+                "body": "<p>PrestaShop is a free and open-source e-commerce platform. As an independent contributor (Obez, Lenny Ind.), Lenny Obez took part in the community translation of PrestaShop into French through the Crowdin platform.</p><p>His name appears in the public PrestaShop translators directory.</p>"
+            },
+            "nl": {
+                "title": "Bijdrage aan de vertaling van PrestaShop",
+                "excerpt": "Vrijwillige vertaling naar het Frans voor het opensource e-commerceplatform PrestaShop.",
+                "body": "<p>PrestaShop is een vrij en opensource e-commerceplatform. Als zelfstandige bijdrager (Obez, Lenny Ind.) nam Lenny Obez deel aan de gemeenschapsvertaling van PrestaShop naar het Frans via het Crowdin-platform.</p><p>Zijn naam staat in de openbare lijst van PrestaShop-vertalers.</p>"
+            },
+            "de": {
+                "title": "Beitrag zur Übersetzung von PrestaShop",
+                "excerpt": "Ehrenamtliche Übersetzung ins Französische für die Open-Source-E-Commerce-Plattform PrestaShop.",
+                "body": "<p>PrestaShop ist eine freie und quelloffene E-Commerce-Plattform. Als selbstständiger Mitwirkender (Obez, Lenny Ind.) beteiligte sich Lenny Obez über die Plattform Crowdin an der Community-Übersetzung von PrestaShop ins Französische.</p><p>Sein Name ist im öffentlichen Verzeichnis der PrestaShop-Übersetzer aufgeführt.</p>"
+            }
+        },
+        "kind": "freelance",
+        "client": "PrestaShop"
+    },
+    {
+        "slug": "squareasy",
+        "status": "draft",
+        "confidence": "minimal",
+        "online": false,
+        "year": "",
+        "tech": [],
+        "sources": [
+            "https://www.squareasy.com/",
+            "https://www.facebook.com/FrgTrading"
+        ],
+        "translations": {
+            "fr": {
+                "title": "Squareasy",
+                "excerpt": "Projet web réalisé en freelance pour FRG-Trading SARL sous le nom Squareasy.",
+                "body": "<p>Squareasy était un projet web mené en freelance pour le client FRG-Trading SARL, pris en charge de façon indépendante sous Obez, Lenny Ind.</p><p>Le domaine squareasy.com reste enregistré, mais il n'affiche aujourd'hui qu'une page d'attente de l'hébergeur et non un site en ligne. Aucun autre détail public n'est disponible sur le projet.</p>"
+            },
+            "en": {
+                "title": "Squareasy",
+                "excerpt": "Freelance web project delivered for FRG-Trading SARL under the Squareasy name.",
+                "body": "<p>Squareasy was a freelance web project carried out for the client FRG-Trading SARL, handled independently under Obez, Lenny Ind.</p><p>The squareasy.com domain remains registered, but it currently serves only a hosting placeholder page rather than a live site, and no further public details about the project are available.</p>"
+            },
+            "nl": {
+                "title": "Squareasy",
+                "excerpt": "Webproject als freelancer uitgevoerd voor FRG-Trading SARL onder de naam Squareasy.",
+                "body": "<p>Squareasy was een webproject dat als freelancer werd uitgevoerd voor de klant FRG-Trading SARL, zelfstandig opgenomen onder Obez, Lenny Ind.</p><p>Het domein squareasy.com blijft geregistreerd, maar toont momenteel enkel een placeholderpagina van de hostingprovider en geen live site. Er zijn geen verdere publieke details over het project beschikbaar.</p>"
+            },
+            "de": {
+                "title": "Squareasy",
+                "excerpt": "Freiberufliches Webprojekt für FRG-Trading SARL unter dem Namen Squareasy.",
+                "body": "<p>Squareasy war ein freiberufliches Webprojekt für den Kunden FRG-Trading SARL, eigenständig umgesetzt unter Obez, Lenny Ind.</p><p>Die Domain squareasy.com ist weiterhin registriert, zeigt derzeit aber nur eine Platzhalterseite des Hosting-Anbieters und keine Live-Website. Weitere öffentliche Details zum Projekt liegen nicht vor.</p>"
+            }
+        },
+        "kind": "freelance",
+        "client": "FRG-Trading SARL"
+    },
+    {
+        "slug": "star-citizen-evocati",
+        "confidence": "partial",
+        "online": true,
+        "year": "",
+        "tech": [],
+        "sources": [
+            "https://robertsspaceindustries.com/en/citizens/LennyObez",
+            "https://lennyobez.com/",
+            "https://starcitizen.tools/Evocati_Test_Flight"
+        ],
+        "facts": [
+            {
+                "value": "LennyObez (HypeBreaker)",
+                "labels": {
+                    "fr": "Pseudonyme RSI",
+                    "en": "RSI handle",
+                    "nl": "RSI-handle",
+                    "de": "RSI-Handle"
+                }
+            },
+            {
+                "value": "26 November 2015",
+                "labels": {
+                    "fr": "Inscrit (RSI)",
+                    "en": "Enlisted (RSI)",
+                    "nl": "Ingeschreven (RSI)",
+                    "de": "Registriert (RSI)"
+                }
+            }
+        ],
+        "translations": {
+            "en": {
+                "title": "Star Citizen Evocati Test Flight",
+                "excerpt": "Volunteer participation in Cloud Imperium Games' closed Evocati test program for Star Citizen.",
+                "body": "<p>The Evocati Test Flight is a closed group of volunteers, bound by a non-disclosure agreement, who test in-progress builds of Star Citizen before they reach the wider Public Test Universe. Cloud Imperium Games treats the group as an extension of its QA department and invites members based on their testing contributions.</p><p>Lenny Obez is a long-standing backer of the game (Roberts Space Industries handle LennyObez, moniker HypeBreaker, enlisted in November 2015) and took part in this volunteer test program. It was an independent, unpaid contribution rather than a commercial project.</p>"
+            },
+            "fr": {
+                "title": "Star Citizen Evocati Test Flight",
+                "excerpt": "Participation bénévole au programme de test fermé Evocati de Cloud Imperium Games pour Star Citizen.",
+                "body": "<p>L'Evocati Test Flight est un groupe fermé de bénévoles, soumis à un accord de confidentialité, qui testent les versions en cours de développement de Star Citizen avant leur passage dans le Public Test Universe plus large. Cloud Imperium Games considère ce groupe comme une extension de son service QA et invite ses membres selon leurs contributions de test.</p><p>Lenny Obez soutient le jeu de longue date (pseudonyme Roberts Space Industries LennyObez, alias HypeBreaker, inscrit en novembre 2015) et a pris part à ce programme de test bénévole. Il s'agissait d'une contribution indépendante et non rémunérée, et non d'un projet commercial.</p>"
+            },
+            "nl": {
+                "title": "Star Citizen Evocati Test Flight",
+                "excerpt": "Vrijwillige deelname aan het besloten Evocati-testprogramma van Cloud Imperium Games voor Star Citizen.",
+                "body": "<p>De Evocati Test Flight is een besloten groep vrijwilligers, gebonden aan een geheimhoudingsovereenkomst, die builds van Star Citizen in ontwikkeling testen voordat ze naar het bredere Public Test Universe gaan. Cloud Imperium Games beschouwt de groep als een verlengstuk van zijn QA-afdeling en nodigt leden uit op basis van hun testbijdragen.</p><p>Lenny Obez ondersteunt het spel al lang (Roberts Space Industries-handle LennyObez, alias HypeBreaker, ingeschreven in november 2015) en nam deel aan dit vrijwillige testprogramma. Het ging om een onafhankelijke, onbetaalde bijdrage en niet om een commercieel project.</p>"
+            },
+            "de": {
+                "title": "Star Citizen Evocati Test Flight",
+                "excerpt": "Ehrenamtliche Teilnahme am geschlossenen Evocati-Testprogramm von Cloud Imperium Games für Star Citizen.",
+                "body": "<p>Der Evocati Test Flight ist eine geschlossene Gruppe von Freiwilligen, die einer Geheimhaltungsvereinbarung unterliegen und in Entwicklung befindliche Builds von Star Citizen testen, bevor diese in das breitere Public Test Universe gelangen. Cloud Imperium Games betrachtet die Gruppe als Erweiterung seiner QA-Abteilung und lädt Mitglieder auf Basis ihrer Testbeiträge ein.</p><p>Lenny Obez unterstützt das Spiel seit Langem (Roberts-Space-Industries-Handle LennyObez, Beiname HypeBreaker, registriert im November 2015) und nahm an diesem freiwilligen Testprogramm teil. Es handelte sich um einen unabhängigen, unbezahlten Beitrag und nicht um ein kommerzielles Projekt.</p>"
+            }
+        },
+        "kind": "freelance",
+        "client": "Cloud Imperium Games"
+    }
+]

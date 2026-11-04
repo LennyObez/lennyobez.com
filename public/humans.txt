@@ -1,0 +1,20 @@
+/* TEAM */
+Developer: Lenny Obez
+Contact: contact@lennyobez.com
+Location: Huy, Belgium
+
+/* SITE */
+Framework: Pulsar Framework (PHP 8.5+)
+Language: HTML5, CSS3, JavaScript (ES2025)
+Standards: WCAG 2.1 AA, GDPR
+Tools: PHPStan, Psalm, PHPUnit
+
+/* FONTS */
+Headings: Montserrat, self-hosted
+Body: Red Hat Text, self-hosted
+Code: JetBrains Mono, self-hosted
+License: SIL Open Font License 1.1 (https://openfontlicense.org)
+
+/* THANKS */
+Coffee: Too much
+Bugs found: Not enough (probably)

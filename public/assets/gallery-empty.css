@@ -1,0 +1,148 @@
+@charset "UTF-8";
+/* ============================================================
+   PRECISION NOIR · Galleries empty state, "contact sheet in development".
+   The skeleton lives INSIDE the standard .gallery / .gallery__grid
+   containers, so real gallery items drop in later without relayout.
+   ============================================================ */
+
+/* ---------- section rhythm ---------- */
+.sec--sheet { padding-block: clamp(28px, 4vw, 48px) clamp(48px, 6vw, 80px); }
+.sec--routes { padding-block-start: clamp(48px, 6vw, 80px); }
+
+/* ---------- system-status readout ---------- */
+.dev-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 26px;
+  padding: 15px var(--space-5);
+  margin-block-end: var(--space-6);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 12px;
+  background: color-mix(in oklab, var(--color-surface) 55%, transparent);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.08em;
+  color: var(--color-text-secondary);
+}
+.dev-status__title {
+  color: var(--color-text-tertiary);
+  letter-spacing: 0.16em;
+}
+.dev-status__title::after { content: " //"; }
+.dev-status__item { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+.dev-status__item b { font-weight: 500; color: var(--color-text); }
+.dev-status__item .k { text-transform: uppercase; letter-spacing: 0.14em; color: var(--color-text-tertiary); }
+
+.ds-dot { inline-size: 7px; block-size: 7px; border-radius: 50%; flex: none; }
+.ds-dot--zero { background: transparent; border: 1.5px solid var(--color-text-tertiary); }
+.ds-dot--pending { background: var(--accent); animation: ds-pulse 2.2s var(--ease-out) infinite; }
+.ds-dot--ready { background: var(--color-success); }
+@keyframes ds-pulse {
+  0% { box-shadow: 0 0 0 0 var(--accent-glow); }
+  70% { box-shadow: 0 0 0 7px rgba(212, 168, 67, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(212, 168, 67, 0); }
+}
+@media (prefers-reduced-motion: reduce) { .ds-dot--pending { animation: none; } }
+
+/* while the sheet is empty the band keeps the site background;
+   removing the modifier restores the pure-black photo surface */
+.gallery--pending { background: transparent; }
+
+/* ---------- skeleton contact-sheet frames ----------
+   Same .gallery__item slot as the real grid; the modifier only
+   adds the frame chrome and disables the zoom affordance. */
+.gallery__grid .pend { cursor: default; border: 1px solid var(--color-border-subtle); border-radius: var(--radius-sm); overflow: hidden; }
+.gallery__grid .pend:hover .ph { opacity: 1; }
+.gallery__grid .pend .ph { position: relative; }
+
+.pend__no {
+  position: absolute;
+  inset-block-start: 9px;
+  inset-inline-start: 11px;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.16em;
+  color: rgba(255, 255, 255, 0.3);
+}
+.pend__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px var(--space-3);
+  padding: var(--space-2) 11px;
+  border-block-start: 1px dashed var(--color-border-subtle);
+  background: #0a0a0a;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+.pend__genre { color: var(--accent-light); }
+.pend__state { color: var(--color-text-tertiary); }
+
+/* ---------- reroute cards ---------- */
+.route-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+.route {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: clamp(18px, 2vw, var(--space-6));
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 12px;
+  background: linear-gradient(180deg, var(--color-surface-raised), var(--color-surface));
+  color: var(--color-text);
+  text-decoration: none;
+  transition: border-color 0.25s var(--ease-out), transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
+}
+.route:hover,
+.route:focus-visible {
+  border-color: color-mix(in oklab, var(--accent-light) 62%, var(--color-border));
+  transform: translateY(-3px);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 22px 44px -30px rgba(212, 168, 67, 0.4);
+}
+.route__no {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  color: var(--accent-light);
+}
+.route__title {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  margin: 0;
+}
+.route__line {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--color-text-secondary);
+}
+.route__go {
+  margin-block-start: auto;
+  padding-block-start: var(--space-3);
+  border-block-start: 1px solid var(--color-border-subtle);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--color-text-secondary);
+  transition: color 0.2s var(--ease-out);
+}
+.route__go .arr { display: inline-block; transition: transform 0.25s var(--ease-out); }
+.route:hover .route__go { color: var(--accent-light); }
+.route:hover .route__go .arr { transform: translateX(4px); }
+
+/* ---------- responsive ---------- */
+@media (--bp-xl-down) {
+  .route-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .dev-status { gap: 8px 18px; padding: 13px 16px; }
+  .dev-status__title { inline-size: 100%; }
+}

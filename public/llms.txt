@@ -1,0 +1,40 @@
+# Lenny Obez
+
+> Senior full-stack developer, professional photographer and explorer based in Huy, Belgium. Eleven years building for the web (Belgian national election platforms, enterprise clients, and the Pulsar PHP framework), professional photography (portrait, corporate, automobile, product, reportage, aerial), and outdoor location work. Available across Belgium, Luxembourg and France, in English, French, Dutch and German.
+
+## Development
+- [Development overview](https://lennyobez.com/development): full-stack web engineering, services and approach.
+- [Case studies](https://lennyobez.com/development/case-studies): selected client projects, filterable.
+- [Services](https://lennyobez.com/development/services): audits, full builds, retainers and engagement types.
+- [Plans and pricing](https://lennyobez.com/development/plans): service families, starting prices and a live project estimator.
+- [Free migration](https://lennyobez.com/development/free-migration): moving your existing site, content and email over, free of charge.
+- [Support](https://lennyobez.com/development/support): direct, single-contact support with same-day replies.
+- [Stack and tools](https://lennyobez.com/development/stack): the languages, frameworks, infrastructure and hardware used, and why.
+- [Open source](https://lennyobez.com/development/open-source): the Pulsar PHP framework and contributions.
+
+## Photography
+- [Photography overview](https://lennyobez.com/photography): portrait, corporate, automobile, product, reportage and aerial.
+- [Galleries](https://lennyobez.com/photography/galleries): selected photographic work.
+- [Behind the scenes](https://lennyobez.com/photography/behind-the-scenes): setups and gear.
+- [Photography services](https://lennyobez.com/photography/services): shoot types, pricing and booking.
+
+## Exploration
+- [Exploration overview](https://lennyobez.com/explore): location scouting, climbing and action work.
+- [Locations](https://lennyobez.com/explore/locations): scouted spots.
+- [Gear](https://lennyobez.com/explore/gear): the outdoor and capture kit carried.
+
+## Blog
+- [Blog](https://lennyobez.com/blog): articles on web development, photography and exploration, in four languages.
+- [RSS feed](https://lennyobez.com/feed.xml): subscribe to new articles.
+
+## More
+- [Clients](https://lennyobez.com/clients): companies and institutions worked with, grouped by sector.
+- [About](https://lennyobez.com/about): background and the three disciplines.
+- [Press kit](https://lennyobez.com/press): bios, fact sheet, logos and editorial guidelines.
+- [FAQ](https://lennyobez.com/frequently-asked-questions): common questions answered directly.
+- [Contact](https://lennyobez.com/contact): get in touch.
+
+## Contact
+- Email: contact@lennyobez.com
+- Phone: +32 495 73 31 36
+- Based in Huy, Belgium. Serving Belgium, Luxembourg, France and remote.

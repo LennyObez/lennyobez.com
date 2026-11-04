@@ -1,0 +1,42 @@
+<?php
+
+declare(strict_types=1);
+
+// Client testimonials (faithful FR source -> EN/NL/DE). Authors/roles in App\Support\Testimonials.
+return [
+    'heading' => 'Wat anderen zeggen',
+    'rating_score' => '4,3 / 5',
+    'rating_aria' => 'Beoordeeld 4,3 op 5, 3 reviews op Pages d\'Or, externe link',
+    'rating_google_score' => '4,8 / 5',
+    'rating_google_word' => 'reviews op Google',
+    'rating_word' => 'reviews op Pages d\'Or',
+    'rating_google_aria' => '4,8 / 5, 17 reviews op Google, externe link',
+    't_gallez' => 'Ik heb met Lenny Obez mogen samenwerken bij de ontwikkeling van verschillende websites toen hij webmaster was bij YnnovaSport. We waren zeer tevreden over zijn werk en de resultaten van deze samenwerking. We waardeerden zijn reactiviteit en zijn goede kennis van de webomgeving en brand marketing. Ik beveel hem dan ook aan bij zijn zoektocht naar een nieuwe baan.',
+    't_grignard' => 'Lenny is zonder twijfel een must-have in een team. Lachend, dynamisch en joviaal, met zijn eigenzinnige stijl weet hij een positieve impact op je business te hebben. Door zich in webdev te storten in nauwe samenwerking met de andere afdelingen, toonde Lenny teamgeest en een bijzonder waardevolle creativiteit. Met tal van bijkomende vaardigheden is hij een echte digitale duizendpoot. Sociale media hebben geen geheimen voor hem en hij maakt zelf video-content, de toekomst van communicatie.',
+    't_lefebvre' => 'Lenny heeft een neiging tot efficiëntie en creativiteit, met respect voor de briefings en de identiteit van zijn klanten. Ik beveel zijn kwaliteiten als webmaster en zijn persoonlijke inzet in zijn opdracht van harte aan.',
+    't_rousselle' => 'Zeer blij met deze samenwerking met de heer Lenny Obez. Prachtig werk!',
+    't_didot' => 'In mijn laatste studiejaar aan de Haute École Albert Jacquard liep ik stage bij YnnovaSport.be. Ik werd voor een gesprek met de werkgever ontvangen in het gezelschap van Lenny, die me informeerde over de tools en werkmethoden voor mijn functie als grafisch vormgever. Gedurende de hele stage begeleidde Lenny mijn werk, verbeterde en verklaarde hij mijn fouten en gaf hij me tips om efficiënter te werken, voordat hij me enkele verantwoordelijkheden toevertrouwde waarmee ik zelfstandig kon werken. Hij zorgde er ook voor dat ik professioneel dacht en me tijdens conflicten niet liet meeslepen door emoties. Ik ben Lenny zeer dankbaar dat hij me heeft opgeleid en mijn vaardigheden heeft bevestigd.',
+    't_tricot' => 'Competent, gewetensvol, creatief: drie woorden die Lenny in zijn werk vertegenwoordigen.',
+    't_gooris' => 'Lenny staat aan de basis van de visuele identiteit van het bier La THArée. Jong, getalenteerd en zeer veelbelovend! Professioneel en gewetensvol, ik beveel Lenny aan voor de echte vaardigheden die hij naar voren brengt.',
+    't_libert' => 'Lenny heeft creatie- en opmaakwerk uitgevoerd voor het project Visit Ardenne. Dit werk werd snel en doeltreffend uitgevoerd. Het ging om het creëren van tools voor toerismeprofessionals. Naast de vormgeving toonde Lenny ook begrip voor de uitdagingen en verwachtingen van ons project!',
+    't_vandeneede' => 'Lenny heeft mijn professionele logo ontworpen. Ik contacteerde hem met twee ontwerpen die ik haastig had geschetst tijdens een oudejaarsavond. Lenny nam de tijd om naar me te luisteren en verzorgde de uitwerking van dit logo, rekening houdend met mijn wensen en met zijn persoonlijke en professionele toets; het resultaat is verbluffend, alles wat ik wenste zit erin. Veel mensen hebben me gecomplimenteerd met mijn logo, en dat heb ik aan hem te danken. Dankzij Lenny heeft POM SUPPORT een visuele identiteit gevonden en dit logo heeft me helpen bekend worden in bepaalde professionele kringen. Ik beveel zijn vaardigheden van harte aan.',
+    't_morleghem' => 'Voor een bedrijfsfilm zochten we een locatie om onze scènes op te nemen. Lenny werd ons via mond-tot-mondreclame aanbevolen; we schakelden hem in voor een locatieverkenning. Naast het vinden van de geschikte locatie voor ons project leidde hij ons over het hele terrein en adviseerde hij ons over bepaalde opnames; bovendien zorgde hij ervoor dat geen enkel personeelslid de opnames stoorde, wat veel meer was dan wat we hem hadden gevraagd. Het ontbrak hem op geen enkel moment aan motivatie voor het slagen van ons project. Ik dank hem ook dat hij ons een batterij leende die compatibel was met onze drone, waardoor we extra beelden konden maken.',
+    't_guiot' => 'Aangenaam om een beroep te doen op een professional die meteen de visie heeft van wat zijn klanten zoeken. Voor de ontwikkeling hoefde ik maar een grote lijn te geven en het resultaat was er meteen, met functies die ik niet eens had durven hopen. Voor de fotografie voelde ik me meteen op mijn gemak bij iemand met een sterk oog voor detail, die zijn model efficiënt weet te sturen voor de mooiste foto\'s. Ik ben even trots om mijn prachtige foto\'s te tonen als mijn gloednieuwe website voor mijn zelfstandige activiteit.',
+    't_sawalda' => 'Ik heb meerdere shoots met hem gedaan en bewaar er een heel goede herinnering aan. Hij is professioneel, luistert goed en stelt je snel op je gemak, wat zorgt voor natuurlijke en kwalitatieve foto\'s. Zijn creatieve blik en oog voor detail maken echt het verschil. Ik raad hem aan iedereen aan die een serieuze, gepassioneerde fotograaf zoekt.',
+    't_schmitz' => 'Prachtige foto\'s en enorme vriendelijkheid. Bedankt om me een ochtend lang uit mijn comfortzone te halen voor een shoot, iets wat ik nog nooit had gedaan.',
+    't_deghislage' => 'Ik heb meerdere keren met Lenny gewerkt. Ongelooflijke foto\'s, altijd perfect, nooit teleurgesteld. Ik beveel hem oprecht aan.',
+    't_wilmet' => 'Ik beveel kwalitatief en zeer professioneel werk aan.',
+    't_pascolo' => 'Echt professioneel en hartelijk. Hij ging vlot om met mijn nogal drukke zoon. Nogmaals bedankt.',
+    't_andries' => 'Nogmaals bedankt voor dit prachtige werk. Ik zal zeker opnieuw een beroep op je doen en je aanbevelen in mijn omgeving.',
+    't_colpin' => 'Lenny heeft me ingewijd in de fotografie en me de basis geleerd, en veel meer. Als je er niets van kent, is hij echt heel didactisch: hij helpt je prachtige foto\'s van allerlei aard te maken. Aanbevolen.',
+    't_pierre' => 'Wat een talent. Bedankt voor de prachtige foto\'s.',
+    't_samson' => 'Na meerdere samenwerkingen met Lenny, op foto-, video-, web- en verkenningsprojecten, kan ik alleen maar het opmerkelijke werk vaststellen. Echte technische nauwkeurigheid, volledig respect voor het onderwerp en de locatie. Ik beveel hem zonder aarzelen aan.',
+    't_rossoux' => 'Heel serieus werk, topkwaliteit, sympathiek, een superprofessionele shoot.',
+    't_vanransbeeck' => 'Lenny is zeer ervaren, professioneel en efficiënt in zijn werk. Ik beveel hem van harte aan.',
+    'kicker' => 'referenties',
+    'page_lead' => 'Een decennium werk laat sporen na. Dit is wat klanten, leidinggevenden en medewerkers schreven, ongewijzigd.',
+    'see_all' => 'Alle getuigenissen bekijken',
+    'cta_heading' => 'Zin om de volgende referentie te zijn?',
+    'cta_text' => 'Vertel me over je project en laten we iets maken dat het vermelden waard is.',
+    'cta_button' => 'Een gesprek starten',
+];

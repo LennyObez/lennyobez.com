@@ -1,0 +1,96 @@
+@charset "UTF-8";
+
+/* Self-hosted variable fonts (SIL OFL 1.1); latin + latin-ext cover EN/FR/NL/DE.
+   format('woff2'), NOT 'woff2-variations': that dropped draft token makes a browser
+   that does not know it skip the whole src. A variable woff2 is still just woff2. */
+
+/* Montserrat (headings), variable wght 100..900 */
+@font-face {
+  font-display: swap;
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 100 900;
+  src: url('fonts/montserrat-var.woff2') format('woff2');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 100 900;
+  src: url('fonts/montserrat-var-ext.woff2') format('woff2');
+  unicode-range:
+    U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF,
+    U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* Red Hat Text (body), variable wght 300..700 */
+@font-face {
+  font-display: swap;
+  font-family: 'Red Hat Text';
+  font-style: normal;
+  font-weight: 300 700;
+  src: url('fonts/redhattext-var.woff2') format('woff2');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Red Hat Text';
+  font-style: normal;
+  font-weight: 300 700;
+  src: url('fonts/redhattext-var-ext.woff2') format('woff2');
+  unicode-range:
+    U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF,
+    U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* JetBrains Mono (code), variable wght 400..700 */
+@font-face {
+  font-display: swap;
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400 700;
+  src: url('fonts/jetbrains-mono-var.woff2') format('woff2');
+}
+
+/* Metric-compensated local fallbacks: a scaled, re-metered local font fills the web font's
+   box during the swap, so CLS stays near zero. Values from Capsize createFontStack 4.1.3
+   (https://github.com/seek-oss/capsize); a stack must list them right after the web font. */
+
+/* Montserrat vs Arial: Montserrat's average character is ~13% wider, hence
+   size-adjust above 100%; the vertical overrides are already divided by it. */
+@font-face {
+  font-family: 'Montserrat Fallback';
+  src: local('Arial'), local('ArialMT');
+  size-adjust: 112.8307%;
+  ascent-override: 85.7923%;
+  descent-override: 22.2457%;
+  line-gap-override: 0%;
+}
+
+/* Red Hat Text vs Arial: advance widths are nearly identical (size-adjust
+   ~100%), only the vertical metrics need compensation. */
+@font-face {
+  font-family: 'Red Hat Text Fallback';
+  src: local('Arial'), local('ArialMT');
+  size-adjust: 100.269%;
+  ascent-override: 101.5269%;
+  descent-override: 30.4182%;
+  line-gap-override: 0%;
+}
+
+/* JetBrains Mono vs Courier New: both have a 0.6em monospace advance, so size-adjust is
+   100%; the vertical overrides come from JetBrains Mono's OS/2 typo metrics via fontTools
+   (unitsPerEm 1000, ascent 1020, descent -300, USE_TYPO_METRICS set). */
+@font-face {
+  font-family: 'JetBrains Mono Fallback';
+  src: local('Courier New'), local('CourierNewPSMT');
+  size-adjust: 100%;
+  ascent-override: 102%;
+  descent-override: 30%;
+  line-gap-override: 0%;
+}
