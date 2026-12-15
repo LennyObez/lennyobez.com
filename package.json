@@ -21,7 +21,7 @@
   },
   "homepage": "https://lennyobez.com",
   "devDependencies": {
-    "cssnano": "^8.0.2",
+    "cssnano": "^10.1.1",
     "postcss": "^8.5.15",
     "postcss-custom-media": "^12.0.1",
     "purgecss": "^8.0.0",
